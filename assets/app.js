@@ -42,7 +42,7 @@ async function render() {
     const people = members.filter(member => member.group === group);
     if (selected && selected !== group) return '';
 
-    const profiles = people.map(member => {
+    const profile = member => {
       const photo = safeUrl(member.photo);
       const initials = member.name.trim().split(/\s+/).slice(0, 2).map(word => word[0]).join('');
       return `<article class="member-profile professor-copy">
@@ -57,11 +57,27 @@ async function render() {
           ${member.research ? `<div class="info-block"><h4>${group === 'Alumni' ? 'Affiliation' : 'Research interests'}</h4><p>${esc(member.research)}</p></div>` : ''}
         </div>
       </article>`;
-    });
+    };
+
+    let content = people.map(profile).join('');
+    if (group === 'Alumni' && people.length) {
+      const categories = [
+        ['Ph.D. Alumni', member => /^Ph\.D/i.test(member.degree || '')],
+        ['M.S. Alumni', member => /^M\.?S\.?\s/i.test(member.degree || '')],
+        ['Honorary Alumni', member => !/^(Ph\.D|M\.?S\.?\s)/i.test(member.degree || '')]
+      ];
+      content = categories.map(([label, matches]) => {
+        const entries = people.filter(matches).sort((a, b) => {
+          const year = member => Number((member.degree || '').match(/\b(?:19|20)\d{2}\b/)?.[0] || 0);
+          return year(b) - year(a);
+        });
+        return entries.length ? `<div class="alumni-category"><h3>${label}</h3>${entries.map(profile).join('')}</div>` : '';
+      }).join('');
+    }
 
     return `<section class="content-group">
       <div class="group-title"><h2>${labels[group] || group}</h2></div>
-      ${profiles.join('') || empty('Member profiles will be added after verification.')}
+      ${content || empty('Member profiles will be added after verification.')}
     </section>`;
   });
 
