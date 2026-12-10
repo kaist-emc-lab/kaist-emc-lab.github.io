@@ -1,1 +1,94 @@
-[]
+[
+  {
+    "name": "Sanguk Lee",
+    "group": "Ph.D. Students",
+    "degree": "Ph.D. 4",
+    "email": "sang960326@kaist.ac.kr",
+    "research": "EMC component modeling and measurement; VRM behavior modeling",
+    "photo": "https://emc.kaist.ac.kr/files/thumbnails/979/008/150x180.crop.jpg"
+  },
+  {
+    "name": "Hyunwoo Kim",
+    "group": "Ph.D. Students",
+    "degree": "Ph.D. 3",
+    "email": "kimhyunwoo@kaist.ac.kr",
+    "research": "Signal and power integrity",
+    "photo": "https://emc.kaist.ac.kr/files/thumbnails/653/009/150x180.crop.jpg"
+  },
+  {
+    "name": "Hyunsoo Lee",
+    "group": "Ph.D. Students",
+    "degree": "Ph.D. 2 · Student Representative",
+    "email": "hyunsoolee@kaist.ac.kr",
+    "research": "Wireless power transfer system design; human exposure to EMF from 5G/6G mobile antennas",
+    "photo": "https://emc.kaist.ac.kr/files/thumbnails/445/010/150x180.crop.jpg"
+  },
+  {
+    "name": "Jinwook Lee",
+    "group": "Ph.D. Students",
+    "degree": "Ph.D. 1",
+    "email": "jwlee98@kaist.ac.kr",
+    "research": "Signal and power integrity",
+    "photo": "https://emc.kaist.ac.kr/files/thumbnails/452/011/150x180.crop.jpg"
+  },
+  {
+    "name": "Kangmin Choi",
+    "group": "Ph.D. Students",
+    "degree": "Ph.D. 1",
+    "email": "kangminchoi@kaist.ac.kr",
+    "research": "Wireless power transfer system design; design for EMC",
+    "photo": "https://emc.kaist.ac.kr/files/thumbnails/456/011/150x180.crop.jpg"
+  },
+  {
+    "name": "Yuchul Jung",
+    "group": "Ph.D. Students",
+    "degree": "Ph.D. 1",
+    "email": "rightoil_fe@kaist.ac.kr",
+    "research": "Signal and power integrity",
+    "photo": "https://emc.kaist.ac.kr/files/thumbnails/912/011/150x180.crop.jpg"
+  },
+  {
+    "name": "Youbin Jun",
+    "group": "M.S. Students",
+    "degree": "M.S. 2",
+    "email": "youbinjun@kaist.ac.kr",
+    "research": "Wireless power transfer system design; energy harvesting",
+    "photo": "https://emc.kaist.ac.kr/files/thumbnails/467/010/150x180.crop.jpg"
+  },
+  {
+    "name": "Junhyeok Park",
+    "group": "M.S. Students",
+    "degree": "M.S. 2",
+    "email": "junhyeokpark@kaist.ac.kr",
+    "research": "Signal and power integrity; AI-based prediction of EMF from 5G base stations",
+    "photo": "https://emc.kaist.ac.kr/files/thumbnails/018/011/150x180.crop.jpg"
+  },
+  {
+    "name": "Youseop Lee",
+    "group": "M.S. Students",
+    "degree": "M.S. 1",
+    "email": "youseoplee@kaist.ac.kr",
+    "photo": "https://emc.kaist.ac.kr/files/thumbnails/425/011/150x180.crop.jpg"
+  },
+  {
+    "name": "Beomgyu Kim",
+    "group": "M.S. Students",
+    "degree": "M.S. 1",
+    "email": "beomgyukim@kaist.ac.kr",
+    "photo": "https://emc.kaist.ac.kr/files/thumbnails/904/011/150x180.crop.jpg"
+  },
+  {
+    "name": "Minji Kim",
+    "group": "M.S. Students",
+    "degree": "M.S. 1",
+    "email": "minji.kim2319@kaist.ac.kr",
+    "photo": "https://emc.kaist.ac.kr/files/thumbnails/910/011/150x180.crop.jpg"
+  },
+  {
+    "name": "Jimin Jeong",
+    "group": "M.S. Students",
+    "degree": "M.S. 1 · 철도표준모빌리티프로그램",
+    "email": "stopmean@kaist.ac.kr",
+    "photo": "https://emc.kaist.ac.kr/files/thumbnails/463/011/150x180.crop.jpg"
+  }
+]
