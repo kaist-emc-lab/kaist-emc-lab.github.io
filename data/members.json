@@ -90,5 +90,291 @@
     "degree": "M.S. 1 · 철도표준모빌리티프로그램",
     "email": "stopmean@kaist.ac.kr",
     "photo": "https://emc.kaist.ac.kr/files/thumbnails/463/011/150x180.crop.jpg"
+  },
+  {
+    "name": "Seonghi Lee",
+    "group": "Alumni",
+    "degree": "Ph.D · 2026",
+    "research": "Samsung Electronics"
+  },
+  {
+    "name": "Changmin Lee",
+    "group": "Alumni",
+    "degree": "Ph.D · 2026",
+    "research": "Samsung Electronics"
+  },
+  {
+    "name": "Seunghun Ryu",
+    "group": "Alumni",
+    "degree": "Ph.D · 2026",
+    "research": "Samsung Electronics"
+  },
+  {
+    "name": "Jaewon Rhee",
+    "group": "Alumni",
+    "degree": "Ph.D · 2025",
+    "research": "Prof. at Chungbuk National University"
+  },
+  {
+    "name": "Dongryul Park",
+    "group": "Alumni",
+    "degree": "Ph.D. · 2025",
+    "research": "Post Doc. at Missouri S&T"
+  },
+  {
+    "name": "Seongho Woo",
+    "group": "Alumni",
+    "degree": "Ph.D · 2025",
+    "research": "Prof. at Keimyung University"
+  },
+  {
+    "name": "Sungryul Huh",
+    "group": "Alumni",
+    "degree": "Ph.D · 2024",
+    "research": "CEO at COILS"
+  },
+  {
+    "name": "Hyunwoong Kim",
+    "group": "Alumni",
+    "degree": "Ph.D · 2024",
+    "research": "Samsung Electronics"
+  },
+  {
+    "name": "Haerim Kim",
+    "group": "Alumni",
+    "degree": "Ph.D · 2023",
+    "research": "Samsung Electronics"
+  },
+  {
+    "name": "Yujun Shin",
+    "group": "Alumni",
+    "degree": "Ph.D · 2022",
+    "research": "Prof. at Keimyung University"
+  },
+  {
+    "name": "Jangyong Ahn",
+    "group": "Alumni",
+    "degree": "Ph.D · 2022",
+    "research": "ETRI"
+  },
+  {
+    "name": "Kyunghwan Song",
+    "group": "Alumni",
+    "degree": "Ph.D · 2022",
+    "research": "Samsung Electronics"
+  },
+  {
+    "name": "Bumjin Park",
+    "group": "Alumni",
+    "degree": "Ph.D · 2022",
+    "research": "Prof. at Gyeongkuk National University"
+  },
+  {
+    "name": "Jedok Kim",
+    "group": "Alumni",
+    "degree": "Ph.D · 2022",
+    "research": "Samsung Electronics"
+  },
+  {
+    "name": "Jongwook Kim",
+    "group": "Alumni",
+    "degree": "Ph.D · 2021",
+    "research": "SK Hynix"
+  },
+  {
+    "name": "Suna Choi",
+    "group": "Alumni",
+    "degree": "Ph.D · 2020",
+    "research": "ETRI"
+  },
+  {
+    "name": "Jaehyoung Park",
+    "group": "Alumni",
+    "degree": "Ph.D · 2020",
+    "research": "Samsung Electronics"
+  },
+  {
+    "name": "Dongwook Kim",
+    "group": "Alumni",
+    "degree": "Ph.D · 2019",
+    "research": "Prof. at Tech University of Korea"
+  },
+  {
+    "name": "Jaeyong Cho",
+    "group": "Alumni",
+    "degree": "Ph.D · 2019",
+    "research": "CTO at Huwin"
+  },
+  {
+    "name": "Kibeom Kim",
+    "group": "Alumni",
+    "degree": "Ph.D · 2019",
+    "research": "Prof. at Soonchunhyang University"
+  },
+  {
+    "name": "Karam Hwang",
+    "group": "Alumni",
+    "degree": "Ph.D · 2018",
+    "research": "Samsung Electronics"
+  },
+  {
+    "name": "Eunyoung Mun",
+    "group": "Alumni",
+    "degree": "MS · 2026",
+    "research": "KORAIL"
+  },
+  {
+    "name": "Pilhoo Jeong",
+    "group": "Alumni",
+    "degree": "MS · 2026",
+    "research": "KORAIL"
+  },
+  {
+    "name": "Dongkyun Kim",
+    "group": "Alumni",
+    "degree": "MS · 2026"
+  },
+  {
+    "name": "Seungmin Ha",
+    "group": "Alumni",
+    "degree": "MS · 2026",
+    "research": "Hyundai Motors"
+  },
+  {
+    "name": "Gagyeong Park",
+    "group": "Alumni",
+    "degree": "MS · 2023",
+    "research": "Ph.D at KAIST (Department of. Aerospace Engineering)"
+  },
+  {
+    "name": "Semin Choi",
+    "group": "Alumni",
+    "degree": "MS · 2022",
+    "research": "Samsung Electronics"
+  },
+  {
+    "name": "Andrés S. Brito Calderón",
+    "group": "Alumni",
+    "degree": "MS · 2020",
+    "research": "Ph.D at SUTD (Electrical Engineering)"
+  },
+  {
+    "name": "Seokhyeon Son",
+    "group": "Alumni",
+    "degree": "MS · 2022",
+    "research": "Hyundai Motors"
+  },
+  {
+    "name": "Nguyen Minh Nghiem (Neil)",
+    "group": "Alumni",
+    "degree": "MS · 2021",
+    "research": "Vinfast"
+  },
+  {
+    "name": "Dawon Jeong",
+    "group": "Alumni",
+    "degree": "MS · 2021",
+    "research": "Samsung Electronics"
+  },
+  {
+    "name": "Kiwon Hwang",
+    "group": "Alumni",
+    "degree": "MS · 2013",
+    "research": "ASML"
+  },
+  {
+    "name": "Sunghwan Kim",
+    "group": "Alumni",
+    "degree": "MS · 2014",
+    "research": "Hyundai Motors Group"
+  },
+  {
+    "name": "Sungkyu Kim",
+    "group": "Alumni",
+    "degree": "MS · 2014",
+    "research": "LG Electronics, CTO"
+  },
+  {
+    "name": "Hwansoo Moon",
+    "group": "Alumni",
+    "degree": "MS · 2015",
+    "research": "Hyundai Motors Group"
+  },
+  {
+    "name": "Minho Kim",
+    "group": "Alumni",
+    "degree": "MS · 2015",
+    "research": "Mando, Global R&D Center"
+  },
+  {
+    "name": "Jesung Yoo",
+    "group": "Alumni",
+    "degree": "MS · 2015",
+    "research": "LG Chemical, R&D Center"
+  },
+  {
+    "name": "Hongkyun Kim",
+    "group": "Alumni",
+    "degree": "MS · 2018",
+    "research": "Synopsys, Portugal"
+  },
+  {
+    "name": "Chungjae Choe",
+    "group": "Alumni",
+    "degree": "MS · 2020",
+    "research": "KETI"
+  },
+  {
+    "name": "Chanjun Park",
+    "group": "Alumni",
+    "degree": "MS · 2020",
+    "research": "Samsung Electronics"
+  },
+  {
+    "name": "Kiback Jung",
+    "group": "Alumni",
+    "degree": "MS · 2020",
+    "research": "Deepscent"
+  },
+  {
+    "name": "Junsung Choi",
+    "group": "Alumni",
+    "degree": "Postdoctoral researcher / Research professor · 2023",
+    "research": "Prof. at Chungbuk National University"
+  },
+  {
+    "name": "Amirhossein Hajiaghajani",
+    "group": "Alumni",
+    "degree": "Research Intern · 2018",
+    "research": "Apple"
+  },
+  {
+    "name": "Ki-Cheol Yoon",
+    "group": "Alumni",
+    "degree": "Postdoctoral researcher · 2018",
+    "research": "Gacheon University Gil Medical Center"
+  },
+  {
+    "name": "Yangbae Chun",
+    "group": "Researchers",
+    "email": "ybchun@kaist.ac.kr",
+    "research": "Wireless Power Transfer; Development of Absorber for Electromagnetic Anechoic"
+  },
+  {
+    "name": "Hongseok Kim",
+    "group": "Researchers",
+    "email": "kimhongseok@kaist.ac.kr",
+    "research": "Power electronics EMC"
+  },
+  {
+    "name": "Sungryul Huh",
+    "group": "Researchers",
+    "email": "tjdfuf2397@kaist.ac.kr",
+    "research": "Wireless Power Transfer"
+  },
+  {
+    "name": "김영주",
+    "group": "Staff",
+    "email": "dudwno@kaist.ac.kr"
   }
 ]
