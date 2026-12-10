@@ -35,10 +35,12 @@ async function render() {
     return;
   }
 
-  const groups = ['Professor', 'Ph.D. Students', 'M.S. Students', 'Alumni'];
+  const groups = ['Visiting Professor', 'Researchers', 'Ph.D. Students', 'M.S. Students', 'Alumni', 'Staff'];
+  const labels = {'Ph.D. Students': 'Ph.D. Candidates', 'M.S. Students': 'M.S. Candidates'};
+  const selected = new URLSearchParams(location.search).get('group');
   const sections = groups.map(group => {
     const people = members.filter(member => member.group === group);
-    if (!people.length) return '';
+    if (selected && selected !== group) return '';
 
     const profiles = people.map(member => {
       const photo = safeUrl(member.photo);
@@ -52,14 +54,14 @@ async function render() {
           <p class="eyebrow blue">${esc(member.degree || group)}</p>
           <h3>${esc(member.name)}</h3>
           ${member.email ? `<p class="lead"><a href="mailto:${esc(member.email)}">${esc(member.email)}</a></p>` : ''}
-          ${member.research ? `<div class="info-block"><h4>Research interests</h4><p>${esc(member.research)}</p></div>` : ''}
+          ${member.research ? `<div class="info-block"><h4>${group === 'Alumni' ? 'Affiliation' : 'Research interests'}</h4><p>${esc(member.research)}</p></div>` : ''}
         </div>
       </article>`;
     });
 
     return `<section class="content-group">
-      <div class="group-title"><h2>${group}</h2></div>
-      ${profiles.join('')}
+      <div class="group-title"><h2>${labels[group] || group}</h2></div>
+      ${profiles.join('') || empty('Member profiles will be added after verification.')}
     </section>`;
   });
 
