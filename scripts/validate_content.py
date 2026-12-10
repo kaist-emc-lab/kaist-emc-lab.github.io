@@ -9,7 +9,7 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 TYPES = {'International Journal Papers', 'International Conference Papers', 'Domestic Publications', 'Patents'}
-GROUPS = {'Professor', 'Ph.D. Students', 'M.S. Students', 'Alumni'}
+GROUPS = {'Professor', 'Visiting Professor', 'Researchers', 'Ph.D. Students', 'M.S. Students', 'Alumni', 'Staff'}
 STATUSES = {'Ongoing Projects', 'Completed Projects'}
 
 def validate(root):
