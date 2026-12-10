@@ -28,7 +28,45 @@ async function render() {
   main.innerHTML=`<section class="wrap professor-layout"><div class="portrait-placeholder"><span>PROFILE / 01</span><div>SA</div><small>PHOTO TO BE ADDED</small></div><div class="professor-copy"><p class="eyebrow blue">PRINCIPAL INVESTIGATOR</p><h2>Prof. Seungyoung Ahn</h2><p class="lead"><strong>IEEE Fellow</strong><br>Cho Chun Shik Graduate School of Mobility, KAIST<br>T. <a href="tel:+82423501263">+82-42-350-1263</a><br>M. <a href="mailto:sahn@kaist.ac.kr">sahn@kaist.ac.kr</a> <button type="button" aria-label="Copy email address" title="Copy email address" style="display:inline-flex;align-items:center;vertical-align:middle;padding:4px;margin-left:4px;border:0;background:transparent;color:inherit;cursor:pointer" onclick="if(!navigator.clipboard){this.nextElementSibling.textContent='Copy unavailable';return} navigator.clipboard.writeText('sahn@kaist.ac.kr').then(()=>{this.style.backgroundColor='#dce8f7';setTimeout(()=>{this.style.backgroundColor='transparent'},400);this.nextElementSibling.setAttribute('aria-label','Email copied')}).catch(()=>{this.nextElementSibling.textContent='Copy failed'})"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg></button><span aria-live="polite" style="font-size:0.8em;margin-left:4px"></span></p><div class="info-block"><h3>Professional Activities</h3><p>• Fellow, IEEE (2027–)<br>• Member, ICNIRP Scientific Expert Group (2020–)<br>• Chair, IEEE EMC Society Daejeon–Seoul Joint Chapter (2019–)<br>• Distinguished Lecturer, IEEE EMC Society (2019–2020)<br>• Senior Member, IEEE (2016–2026)</p></div><div class="info-block"><h3>Editorial Activities</h3><p>• Associate Editor, IEEE Transactions on Components, Packaging and Manufacturing Technology (2019–)<br>• Associate Editor, IET Electronics Letters (2018–2021)<br>• Topic Editor / Guest Editor, Energies (2019–)</p></div><div class="info-block"><h3>Honors and Awards</h3><p>• Minister&#39;s Commendation, Ministry of Land, Infrastructure and Transport, Korea (2026)<br>• Technical Achievement Award, IEEE EMC Society (2024)<br>• Motahisa Kanda Award, IEEE EMC Society (2021)<br>• Certificate of Appreciation, IEEE EMC Society (2021)<br>• Young Scientist Award, KIEES (2015)<br>• Certificate of Appreciation, IEEE MTT-S (2014)</p></div><div class="info-block"><h3>Affiliation</h3><p>• Professor, Cho Chun Shik Graduate School of Mobility, KAIST<br>• Adjunct Professor, Department of Electrical Engineering, KAIST<br>• Adjunct Professor, Division of Future Vehicle, KAIST</p></div><div class="info-block"><h3>Education</h3><p>• Ph.D. in Electrical Engineering, KAIST (2005)<br>• M.S. in Electrical Engineering, KAIST (2000)<br>• B.S. in Electrical Engineering, KAIST (1998)</p></div><div class="info-block"><h3>Work Experience</h3><p>• Research Professor, KAIST (2009–2011)<br>• Senior Engineer, Samsung Electronics (2005–2009)<br>• Visiting Associate Research Fellow, SIMTech, Singapore (2001–2002)</p></div><div class="info-block"><h3>Research interests</h3><p>Electromagnetic compatibility, signal integrity, power integrity, advanced semiconductor packaging, and wireless power transfer.</p></div><div class="info-block"><h3>Selected publications</h3><p>Representative publications will be added after verification.</p><a class="text-link" href="publications.html">Explore publications ${arrow}</a></div></div></section>`;
  } else if(page==='members') {
   main.innerHTML=intro('Members','The people behind<br><em>the research.</em>','Meet the people of KAIST EMC Lab.')+`<section class="wrap content-section"><div id="members-list"></div></section>`;
-  const data=await getData('members'); const el=document.querySelector('#members-list'); if(!data){el.innerHTML=unavailable();return} const groups=['Professor','Ph.D. Students','M.S. Students','Alumni']; el.innerHTML=groups.map(group=>{const list=data.filter(x=>x.group===group); return `<div class="content-group"><div class="group-title"><h2>${group}</h2><span>${String(list.length).padStart(2,'0')}</span></div>${list.length?`<div class="member-grid">${list.map(x=>`<article class="member-card"><div class="member-photo">${safeUrl(x.photo)?`<img src="${safeUrl(x.photo)}" alt="${esc(x.name)}" loading="lazy">`:'<span>PHOTO TO BE ADDED</span>'}</div><p class="eyebrow blue">${esc(x.degree || group)}</p><h3>${esc(x.name)}</h3><p>${esc(x.research || '')}</p>${x.email?`<a href="mailto:${esc(x.email)}">${esc(x.email)}</a>`:''}</article>`).join('')}</div>`:empty('Member profiles will be added after verification.')}</div>`}).join('');
+  const list = document.querySelector('#members-list');
+  const members = await getData('members');
+  if (!members) {
+    list.innerHTML = unavailable();
+    return;
+  }
+
+  const groups = ['Professor', 'Ph.D. Students', 'M.S. Students', 'Alumni'];
+  const sections = groups.map(group => {
+    const people = members.filter(member => member.group === group);
+    if (!people.length) return '';
+
+    const profiles = people.map(member => {
+      const photo = safeUrl(member.photo);
+      const initials = member.name.trim().split(/\s+/).slice(0, 2).map(word => word[0]).join('');
+      return `<article class="member-profile professor-copy">
+        <div class="member-photo">
+          <span aria-hidden="true">${esc(initials)}</span>
+          ${photo ? `<img src="${photo}" alt="" loading="lazy">` : ''}
+        </div>
+        <div>
+          <p class="eyebrow blue">${esc(member.degree || group)}</p>
+          <h3>${esc(member.name)}</h3>
+          ${member.email ? `<p class="lead"><a href="mailto:${esc(member.email)}">${esc(member.email)}</a></p>` : ''}
+          ${member.research ? `<div class="info-block"><h4>Research interests</h4><p>${esc(member.research)}</p></div>` : ''}
+        </div>
+      </article>`;
+    });
+
+    return `<section class="content-group">
+      <div class="group-title"><h2>${group}</h2></div>
+      ${profiles.join('')}
+    </section>`;
+  });
+
+  list.addEventListener('error', event => {
+    if (event.target instanceof HTMLImageElement) event.target.remove();
+  }, { capture: true });
+  list.innerHTML = sections.join('') || empty('No member profiles are available yet.');
  } else if(page==='publications') {
   main.innerHTML=intro('Publications','Research in<br><em>the record.</em>','Explore journal papers, conference papers, domestic publications, and patents.')+`<section class="wrap content-section"><div class="filters"><label>SEARCH<input id="search" type="search" placeholder="Search title, author, or venue"></label><label>YEAR<select id="year"><option value="">All years</option></select></label><label>TYPE<select id="type"><option value="">All types</option><option>International Journal Papers</option><option>International Conference Papers</option><option>Domestic Publications</option><option>Patents</option></select></label></div><p class="result-count" aria-live="polite"></p><div id="publication-list"></div></section>`;
   const data=await getData('publications'), el=document.querySelector('#publication-list'); if(!data){el.innerHTML=unavailable();return} const year=document.querySelector('#year'), type=document.querySelector('#type'), search=document.querySelector('#search'); [...new Set(data.map(x=>String(x.year||'')).filter(Boolean))].sort((a,b)=>b.localeCompare(a)).forEach(y=>year.add(new Option(y,y))); function update(){const q=search.value.toLowerCase().trim(); const list=data.filter(x=>(!year.value||String(x.year)===year.value)&&(!type.value||x.type===type.value)&&(!q||[x.title,x.authors,x.venue,x.doi].join(' ').toLowerCase().includes(q))).sort((a,b)=>Number(b.year||0)-Number(a.year||0)); document.querySelector('.result-count').textContent=`${list.length} ${list.length===1?'RESULT':'RESULTS'}`; el.innerHTML=list.length?list.map(x=>{let doi=String(x.doi||'').trim().replace(/^https?:\/\/(dx\.)?doi\.org\//i,''); let link=/^10\.\d{4,9}\/[\S]+$/i.test(doi)?`https://doi.org/${encodeURI(doi)}`:'';return `<article class="publication"><span class="pub-year">${esc(x.year || '—')}</span><div><p class="eyebrow blue">${esc(x.type || '')}</p><h3>${esc(x.title)}</h3><p>${esc(x.authors || '')}</p><p class="muted">${esc(x.venue || '')}</p>${link?`<a class="text-link" href="${esc(link)}" target="_blank" rel="noopener noreferrer">DOI: ${esc(doi)} ${arrow}</a>`:''}</div></article>`}).join(''):empty(data.length?'No publications match your filters.':'Publication records will be added after verification.');} [year,type,search].forEach(x=>x.addEventListener('input',update)); update();
