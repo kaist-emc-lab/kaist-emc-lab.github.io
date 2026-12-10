@@ -92,7 +92,7 @@ content:
         type: select
         required: true
         options:
-          values: [Professor, Ph.D. Students, M.S. Students, Alumni]
+          values: [Professor, Visiting Professor, Researchers, Ph.D. Students, M.S. Students, Alumni, Staff]
       - name: name
         label: 이름
         type: string
