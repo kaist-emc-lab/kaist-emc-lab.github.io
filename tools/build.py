@@ -165,7 +165,7 @@ def build_home():
     body += sec(f'''<div class="omni-section-head"><div><h2>Research themes</h2><p>Three connected areas, from electromagnetic compatibility of electronic systems to high-speed packaging and wireless power.</p></div><a class="omni-more" href="/research/">All research →</a></div>
 <div class="omni-theme-cards emc-three">{cards}</div>''', dark=True)
     stats = [('international_journal', 'International journal papers'), ('international_conference', 'International conference papers'),
-             ('domestic_journal', 'Domestic journal papers'), ('domestic_conference', 'Domestic conference papers'), ('patent', 'Patents')]
+             ('domestic_journal', 'Domestic journal papers'), ('domestic_conference', 'Domestic conference papers'), ('patent', 'Registered patents')]
     sh = ''.join(f'<a class="emc-stat" href="/publications/#{k}"><b data-count="{k}">{len(PUBS[k])}</b><span>{t}</span></a>' for k, t in stats)
     latest = PUBS['international_journal'][:4]
     lp = ''.join(f'<li class="emc-pub"><span class="emc-pub-no">{e(r["year"])}</span><div><span class="emc-pub-title">{e(r["title"])}</span><div class="emc-pub-meta">{e(r["authors"])}{" · <em>"+e(r["venue"])+"</em>" if r["venue"] else ""}</div></div></li>' for r in latest)
@@ -274,7 +274,7 @@ def build_people():
 
 # ---------------------------------------------------------------- publications (rendered in the browser from Google Sheets)
 def build_publications():
-    body = intro('Publications', 'Journals, conferences and patents', 'Newest first. Pick a category, jump to a year or search by title, author or venue.')
+    body = intro('Publications', 'Journals, conferences and registered patents', 'Newest first. Pick a category, jump to a year or search by title, author or venue.')
     body += sec('''<div class="emc-tabs" role="tablist" id="pub-tabs"></div>
 <div class="omni-pub-toolbar"><div class="search-box omni-search"><input type="text" class="search-input" id="pub-search" placeholder="Search title, author or venue" aria-label="Search publications"></div></div>
 <div class="omni-pub-layout"><div class="omni-year-nav" role="navigation" aria-label="Jump to year" id="pub-years"><span class="omni-label">Year</span></div><div id="pub-list"><p class="emc-empty">Loading publications…</p></div></div>

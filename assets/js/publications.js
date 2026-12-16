@@ -10,7 +10,7 @@
     domestic_journal: "Domestic Journal",
     international_conference: "International Conference",
     domestic_conference: "Domestic Conference",
-    patent: "Patent",
+    patent: "Registered Patent",
   };
   const KEYS = Object.keys(LABELS);
   // sheet header -> field
