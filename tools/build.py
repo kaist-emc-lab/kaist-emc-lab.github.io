@@ -55,10 +55,6 @@ def page(path, title, body, desc='', scripts=''):
 </main>
 <footer class="omni-footer" data-dark="true">
   <div class="omni-wrap">
-    <div class="omni-funders">
-      <span class="omni-label">Research alliance</span>
-      <div class="omni-funders-logos">{partners}</div>
-    </div>
     <div class="omni-footer-cols">
       <div>
         <span class="omni-footer-title">KAIST EMC Lab</span>
