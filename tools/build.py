@@ -188,6 +188,25 @@ def build_home():
     page('', '', body, scripts='<script src="/assets/js/sheet-config.js"></script><script src="/assets/js/publications.js"></script><script src="/assets/js/banner.js"></script>')
 
 # ---------------------------------------------------------------- research
+def fig_rows(figs, alt):
+    """wide figures get a full row; the others share rows of equal-height cells"""
+    def fig(f, cls=''):
+        cap = f'<figcaption>{e(f["caption"])}</figcaption>' if f['caption'] else ''
+        return f'<figure class="{cls}"><span class="emc-fig-img"><img src="{e(f["img"])}" alt="{e(f["caption"] or alt)}" width="{f.get("w", "")}" height="{f.get("h", "")}" loading="lazy"></span>{cap}</figure>'
+    out, row = '', []
+    def flush():
+        nonlocal out, row
+        if row: out += f'<div class="emc-figs emc-figs-{min(len(row), 3)}">' + ''.join(fig(f) for f in row) + '</div>'
+        row = []
+    for f in figs:
+        if f.get('w') and f.get('h') and f['w'] / f['h'] >= 2.2:
+            flush(); out += '<div class="emc-figs emc-figs-1">' + fig(f, 'emc-fig-wide') + '</div>'
+        else:
+            row.append(f)
+            if len(row) == 3: flush()
+    flush()
+    return out
+
 def build_research():
     themes = [r for r in RES if r['slug'] != 'overview']
     ov = next(r for r in RES if r['slug'] == 'overview')
@@ -215,8 +234,8 @@ def build_research():
 <div class="omni-crumbs"><a href="/research/">Research</a> / {e(r['title'])}</div></div><div class="omni-media"><img src="{e(fig)}" alt="{e(r['title'])}" style="width:100%;border-radius:12px;background:#fff;display:block"></div></div>'''
         topics = ''
         for s in r['sections']:
-            figs = ''.join(f'<figure><img src="{e(f["img"])}" alt="{e(f["caption"] or s["title"])}" loading="lazy">{"<figcaption>"+e(f["caption"])+"</figcaption>" if f["caption"] else ""}</figure>' for f in s['figures'] if f['img'])
-            topics += f'<div class="emc-topic"><h2>{e(s["title"])}</h2>{"<div class=\"emc-figs\">"+figs+"</div>" if figs else ""}{"".join("<p>"+e(t)+"</p>" for t in s["text"])}</div>'
+            figs = fig_rows([f for f in s['figures'] if f['img']], s['title'])
+            topics += f'<div class="emc-topic"><h2>{e(s["title"])}</h2>{figs}{"".join("<p>"+e(t)+"</p>" for t in s["text"])}</div>'
         others = ''.join(f'<a class="omni-more" href="/research/{o["slug"]}/" style="margin-right:28px">{e(o["title"])} →</a>' for o in themes if o is not r)
         body = sec(hero, dark=True) + sec(f'<div style="text-align:left">{topics}</div>', size='page') + sec(f'<div class="omni-left"><h3 style="margin:0 0 12px">Other themes</h3>{others}</div>', tone='soft', size='tight')
         page(f'research/{r["slug"]}', r['title'], body, desc=meta['desc'])

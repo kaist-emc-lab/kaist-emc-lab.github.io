@@ -8,7 +8,9 @@
     "figures": [
      {
       "img": "/files/files/attach/images/6853/859/006/373d6f16132a8688e2f6f44557d300b3.jpg",
-      "caption": ""
+      "caption": "",
+      "w": 1000,
+      "h": 724
      }
     ],
     "text": []
@@ -24,15 +26,21 @@
     "figures": [
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0101.jpg",
-      "caption": "EMC Mechanism"
+      "caption": "EMC Mechanism",
+      "w": 1400,
+      "h": 383
      },
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0102.jpg",
-      "caption": "EMI Classification"
+      "caption": "EMI Classification",
+      "w": 800,
+      "h": 488
      },
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0103.jpg",
-      "caption": "EMC and Noise Coupling Mechanisms"
+      "caption": "EMC and Noise Coupling Mechanisms",
+      "w": 800,
+      "h": 488
      }
     ],
     "text": [
@@ -45,11 +53,15 @@
     "figures": [
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0104.jpg",
-      "caption": "EMF Evaluation Method from EV Wireless Charging System"
+      "caption": "EMF Evaluation Method from EV Wireless Charging System",
+      "w": 1730,
+      "h": 476
      },
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0105.jpg",
-      "caption": "EMF Measurement Setup and Evaluation Method Generated from Mobile Devices"
+      "caption": "EMF Measurement Setup and Evaluation Method Generated from Mobile Devices",
+      "w": 1728,
+      "h": 460
      }
     ],
     "text": [
@@ -62,11 +74,15 @@
     "figures": [
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0106.jpg",
-      "caption": "Electromagnetic Inteference Measurement and Analysis"
+      "caption": "Electromagnetic Inteference Measurement and Analysis",
+      "w": 1732,
+      "h": 376
      },
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0107.jpg",
-      "caption": "Research of Electromangetic Pulse (EMP)"
+      "caption": "Research of Electromangetic Pulse (EMP)",
+      "w": 1733,
+      "h": 442
      }
     ],
     "text": [
@@ -80,11 +96,15 @@
     "figures": [
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0108.jpg",
-      "caption": "MLCC and EMI Choke Impedance Measurement and Modeling"
+      "caption": "MLCC and EMI Choke Impedance Measurement and Modeling",
+      "w": 1729,
+      "h": 452
      },
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0109.jpg",
-      "caption": "3D modeling and analysis of EMI filter and MLCC"
+      "caption": "3D modeling and analysis of EMI filter and MLCC",
+      "w": 1732,
+      "h": 366
      }
     ],
     "text": [
@@ -98,11 +118,15 @@
     "figures": [
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0110.jpg",
-      "caption": "AI-based EMC Design for E-Vehicle"
+      "caption": "AI-based EMC Design for E-Vehicle",
+      "w": 1732,
+      "h": 594
      },
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0111.jpg",
-      "caption": "Human Exposure Prediction based on AI and GIS Data"
+      "caption": "Human Exposure Prediction based on AI and GIS Data",
+      "w": 1729,
+      "h": 466
      }
     ],
     "text": [
@@ -121,11 +145,15 @@
     "figures": [
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0201.jpg",
-      "caption": "Signal Integrity Issue in High-Speed Channel"
+      "caption": "Signal Integrity Issue in High-Speed Channel",
+      "w": 1731,
+      "h": 403
      },
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0202.jpg",
-      "caption": "Power Integrity Issue in Package Structure"
+      "caption": "Power Integrity Issue in Package Structure",
+      "w": 1729,
+      "h": 452
      }
     ],
     "text": [
@@ -138,11 +166,15 @@
     "figures": [
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0203.jpg",
-      "caption": "Modeling of DRAM Package Component"
+      "caption": "Modeling of DRAM Package Component",
+      "w": 1728,
+      "h": 595
      },
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0204.jpg",
-      "caption": "Signal Integrity Modeling of Through-silicon via(TSV) and Tab-Routing"
+      "caption": "Signal Integrity Modeling of Through-silicon via(TSV) and Tab-Routing",
+      "w": 1728,
+      "h": 375
      }
     ],
     "text": [
@@ -155,11 +187,15 @@
     "figures": [
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0205.jpg",
-      "caption": "High Speed Channel Improvement through Impedance Compensation"
+      "caption": "High Speed Channel Improvement through Impedance Compensation",
+      "w": 1727,
+      "h": 413
      },
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0206.jpg",
-      "caption": "High Speed and Low Power Through-Silicon Via Enabler for HBM"
+      "caption": "High Speed and Low Power Through-Silicon Via Enabler for HBM",
+      "w": 1724,
+      "h": 583
      }
     ],
     "text": [
@@ -172,11 +208,15 @@
     "figures": [
      {
       "img": "/files/files/attach/images/9306/312/009/918e87cc2c567a73f5447f6ab24f6670.jpg",
-      "caption": "Decoupling Capacitor Optimization for Multi-Power Domain"
+      "caption": "Decoupling Capacitor Optimization for Multi-Power Domain",
+      "w": 1731,
+      "h": 622
      },
      {
       "img": "/files/files/attach/images/9306/312/009/25b03f8dd04facfc780ab543ce8614ce.jpg",
-      "caption": "Power Integrity Optimization of Package Substrate for 3D-ICs"
+      "caption": "Power Integrity Optimization of Package Substrate for 3D-ICs",
+      "w": 1633,
+      "h": 497
      }
     ],
     "text": [
@@ -195,7 +235,9 @@
     "figures": [
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0301.jpg",
-      "caption": "Overview of Wireless Power Transfer"
+      "caption": "Overview of Wireless Power Transfer",
+      "w": 1729,
+      "h": 923
      }
     ],
     "text": [
@@ -209,11 +251,15 @@
     "figures": [
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0302.jpg",
-      "caption": "Wireless Power Transfer System Design for Diverse Application"
+      "caption": "Wireless Power Transfer System Design for Diverse Application",
+      "w": 1728,
+      "h": 442
      },
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0303.jpg",
-      "caption": "Wireless Power Transfer System Design Optimization"
+      "caption": "Wireless Power Transfer System Design Optimization",
+      "w": 1726,
+      "h": 443
      }
     ],
     "text": [
@@ -227,11 +273,15 @@
     "figures": [
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0304.jpg",
-      "caption": "EMF/EMI Reduction using Reactive Shiedling Coil in Wireless Power Transfer System"
+      "caption": "EMF/EMI Reduction using Reactive Shiedling Coil in Wireless Power Transfer System",
+      "w": 1730,
+      "h": 502
      },
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0305.jpg",
-      "caption": "EMF/EMI Reduction through Controlling Power Electronics Circuit"
+      "caption": "EMF/EMI Reduction through Controlling Power Electronics Circuit",
+      "w": 1731,
+      "h": 425
      }
     ],
     "text": [
@@ -246,11 +296,15 @@
     "figures": [
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0306.jpg",
-      "caption": "Object Detection using WPT System"
+      "caption": "Object Detection using WPT System",
+      "w": 1731,
+      "h": 494
      },
      {
       "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0307.jpg",
-      "caption": "Train Position Tracking System using WPT System"
+      "caption": "Train Position Tracking System using WPT System",
+      "w": 1727,
+      "h": 450
      }
     ],
     "text": [
