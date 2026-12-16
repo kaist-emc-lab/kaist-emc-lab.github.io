@@ -32,3 +32,7 @@ Publications 페이지는 방문할 때마다 구글 시트에서 실적을 읽�
 ```
 
 수정 후 `python tools/build.py` → 커밋 → 푸시하면 반영됩니다.
+
+## 출처
+
+디자인은 [Oxford OMNI Lab 웹사이트](https://github.com/oxford-omni-lab/oxford-omni-lab.github.io)를 바탕으로 했고, 그 사이트는 Greene Lab의 [Lab Website Template](https://github.com/greenelab/lab-website-template)(BSD 3-Clause)로 만들어졌습니다. 라이선스 전문은 `LICENSE-lab-website-template.md`에 있습니다.

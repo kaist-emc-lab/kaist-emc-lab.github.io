@@ -19,6 +19,9 @@
 (() => {
   const bar = document.getElementById("emc-ptabs");
   if (!bar) return;
+  const header = document.querySelector("header");
+  const size = () => document.documentElement.style.setProperty("--emc-header-h", (header ? header.offsetHeight : 0) + "px");
+  size(); window.addEventListener("resize", size);
   const update = () => bar.classList.toggle("is-on", window.scrollY > 240);
   window.addEventListener("scroll", update, { passive: true });
   update();
