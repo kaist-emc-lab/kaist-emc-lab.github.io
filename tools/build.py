@@ -338,14 +338,14 @@ def build_contact():
     P = PEOPLE['professor']
     depts = ' / '.join(e(d) for d in CFG.get('recruit_depts', []))
     rows = [
-        ('Address', f'<strong>KAIST EMC Lab</strong><br>{e(CFG["address_line1"])}<br>{e(CFG["address_line2"])}<br><a class="omni-link" href="https://www.google.com/maps/search/?api=1&query=KAIST+Munji+Campus+Daejeon" target="_blank" rel="noopener">Open in Google Maps ↗</a>'),
+        ('Address', f'<strong>KAIST EMC Lab</strong><br>{e(CFG["address_line1"])}<br>{e(CFG["address_line2"])}<br><a class="omni-link" href="https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C+%EC%9C%A0%EC%84%B1%EA%B5%AC+%EB%AC%B8%EC%A7%80%EB%A1%9C+193" target="_blank" rel="noopener">Open in Google Maps ↗</a>'),
         ('Professor', f'<strong>{e(P["name"])}</strong><br>' + '<br>'.join(mailify(c) for c in P['contact'])),
         ('Prospective students<br>신입생 모집', f'{e(CFG["recruit_ko"])}<br><span class="emc-dim">({depts})</span><br><strong>{e(CFG["recruit_role"])}: {e(CFG["recruit_person"])}</strong> · {mail_btn(CFG["recruit_email"], "emc-copy emc-copy-inline")}'),
     ]
     dl = ''.join(f'<div class="emc-contact-row"><dt>{k}</dt><dd>{v}</dd></div>' for k, v in rows)
     body = intro('Contact', 'Get in touch', 'We are at the Cho Chun Shik Graduate School of Mobility, KAIST Munji Campus, Daejeon.')
     body += sec(f'''<div class="emc-contact"><dl class="emc-contact-list">{dl}</dl>
-<div class="emc-map"><iframe title="Map of KAIST Munji Campus" src="https://www.google.com/maps?q=KAIST+Munji+Campus+Daejeon&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div></div>''', size='page')
+<div class="emc-map"><iframe title="Map: 193 Munji-ro, Yuseong-gu, Daejeon" src="https://www.google.com/maps?q=%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C+%EC%9C%A0%EC%84%B1%EA%B5%AC+%EB%AC%B8%EC%A7%80%EB%A1%9C+193&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div></div>''', size='page')
     page('contact', 'Contact', body)
 
 if __name__ == '__main__':
