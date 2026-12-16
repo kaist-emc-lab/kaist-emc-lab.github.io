@@ -88,3 +88,4 @@ table.emc-table th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;
 .omni-row .omni-media img,.omni-theme-hero .omni-media img{object-fit:contain;height:auto;position:static}
 .omni-brand{flex:0 0 auto}
 @media (max-width:1150px){.omni-lab-name{display:none}header.omni-header nav{gap:4px 20px}}
+.emc-logo-img{display:block;height:33px;width:auto;max-height:none}
