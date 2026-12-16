@@ -317,13 +317,17 @@ def build_gallery():
     post_pages(GAL, 'gallery', 'Gallery', 'Gallery')
 
 def build_contact():
+    P = PEOPLE['professor']
+    depts = ' / '.join(e(d) for d in CFG.get('recruit_depts', []))
+    rows = [
+        ('Address', f'<strong>KAIST EMC Lab</strong><br>{e(CFG["address_line1"])}<br>{e(CFG["address_line2"])}<br><a class="omni-link" href="https://www.google.com/maps/search/?api=1&query=KAIST+Munji+Campus+Daejeon" target="_blank" rel="noopener">Open in Google Maps ↗</a>'),
+        ('Professor', f'<strong>{e(P["name"])}</strong><br>' + '<br>'.join(mailify(c) for c in P['contact'])),
+        ('Prospective students<br>신입생 모집', f'{e(CFG["recruit_ko"])}<br><span class="emc-dim">({depts})</span><br><strong>{e(CFG["recruit_role"])}: {e(CFG["recruit_person"])}</strong> · {mail_btn(CFG["recruit_email"], "emc-copy emc-copy-inline")}'),
+    ]
+    dl = ''.join(f'<div class="emc-contact-row"><dt>{k}</dt><dd>{v}</dd></div>' for k, v in rows)
     body = intro('Contact', 'Get in touch', 'We are at the Cho Chun Shik Graduate School of Mobility, KAIST Munji Campus, Daejeon.')
-    body += sec(f'''<div class="omni-contact"><div class="omni-contact-cards">
-<div class="omni-aside-card"><span class="omni-label">Address</span><address class="omni-address">KAIST EMC Lab<br>{e(CFG['address_line1'])}<br>{e(CFG['address_line2'])}</address></div>
-<div class="omni-aside-card"><span class="omni-label">Professor</span><p>{e(PEOPLE['professor']['name'])}<br>{'<br>'.join(mailify(c) for c in PEOPLE['professor']['contact'])}</p></div>
-<div class="omni-aside-card"><span class="omni-label">Prospective students · 신입생 모집 안내</span><p>{e(CFG['recruit_ko'])} ({' / '.join(e(d) for d in CFG.get('recruit_depts', []))})</p><p>{e(CFG['recruit_role'])}: {e(CFG['recruit_person'])} · {mail_btn(CFG['recruit_email'], 'emc-copy emc-copy-inline')}</p></div>
-</div><div class="omni-contact-map"><h3>Getting here</h3><p>{e(CFG['address_line1'])}, {e(CFG['address_line2'])}</p>
-<a class="omni-link" href="https://www.google.com/maps/search/?api=1&query=KAIST+Munji+Campus" target="_blank" rel="noopener">Open in Maps ↗</a></div></div>''', size='page')
+    body += sec(f'''<div class="emc-contact"><dl class="emc-contact-list">{dl}</dl>
+<div class="emc-map"><iframe title="Map of KAIST Munji Campus" src="https://www.google.com/maps?q=KAIST+Munji+Campus+Daejeon&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div></div>''', size='page')
     page('contact', 'Contact', body)
 
 if __name__ == '__main__':
