@@ -208,3 +208,4 @@ table.emc-table th{font-size:13px}
 .omni-row.emc-row-wide{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
 .omni-row.emc-row-wide:not(.omni-flip){grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
 @media (max-width:900px){.omni-row.emc-row-wide,.omni-row.emc-row-wide:not(.omni-flip){grid-template-columns:1fr}}
+a.omni-theme-card > img{object-fit:contain;background:#fff;aspect-ratio:2/1;padding:14px;box-sizing:border-box}
