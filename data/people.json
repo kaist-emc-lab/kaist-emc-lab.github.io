@@ -437,14 +437,6 @@
   },
   {
    "section": "MS",
-   "name": "Andrés S. Brito Calderón",
-   "degree": "MS",
-   "year": "2020",
-   "position": "Ph.D at SUTD (Electrical Engineering)",
-   "photo": "/files/files/thumbnails/618/008/150x180.crop.jpg"
-  },
-  {
-   "section": "MS",
    "name": "Seokhyeon Son",
    "degree": "MS",
    "year": "2022",
@@ -469,27 +461,43 @@
   },
   {
    "section": "MS",
-   "name": "Kiwon Hwang",
+   "name": "Andrés S. Brito Calderón",
    "degree": "MS",
-   "year": "2013",
-   "position": "ASML",
-   "photo": "/files/files/thumbnails/148/007/150x180.crop.jpg"
+   "year": "2020",
+   "position": "Ph.D at SUTD (Electrical Engineering)",
+   "photo": "/files/files/thumbnails/618/008/150x180.crop.jpg"
   },
   {
    "section": "MS",
-   "name": "Sunghwan Kim",
+   "name": "Chungjae Choe",
    "degree": "MS",
-   "year": "2014",
-   "position": "Hyundai Motors Group",
-   "photo": "/files/files/thumbnails/146/007/150x180.crop.jpg"
+   "year": "2020",
+   "position": "KETI",
+   "photo": "/files/files/thumbnails/121/007/150x180.crop.jpg"
   },
   {
    "section": "MS",
-   "name": "Sungkyu Kim",
+   "name": "Chanjun Park",
    "degree": "MS",
-   "year": "2014",
-   "position": "LG Electronics, CTO",
-   "photo": "/files/files/thumbnails/144/007/150x180.crop.jpg"
+   "year": "2020",
+   "position": "Samsung Electronics",
+   "photo": "/files/files/thumbnails/115/007/150x180.crop.jpg"
+  },
+  {
+   "section": "MS",
+   "name": "Kiback Jung",
+   "degree": "MS",
+   "year": "2020",
+   "position": "Deepscent",
+   "photo": "/files/files/thumbnails/113/007/150x180.crop.jpg"
+  },
+  {
+   "section": "MS",
+   "name": "Hongkyun Kim",
+   "degree": "MS",
+   "year": "2018",
+   "position": "Synopsys, Portugal",
+   "photo": "/files/files/thumbnails/130/007/150x180.crop.jpg"
   },
   {
    "section": "MS",
@@ -517,35 +525,27 @@
   },
   {
    "section": "MS",
-   "name": "Hongkyun Kim",
+   "name": "Sunghwan Kim",
    "degree": "MS",
-   "year": "2018",
-   "position": "Synopsys, Portugal",
-   "photo": "/files/files/thumbnails/130/007/150x180.crop.jpg"
+   "year": "2014",
+   "position": "Hyundai Motors Group",
+   "photo": "/files/files/thumbnails/146/007/150x180.crop.jpg"
   },
   {
    "section": "MS",
-   "name": "Chungjae Choe",
+   "name": "Sungkyu Kim",
    "degree": "MS",
-   "year": "2020",
-   "position": "KETI",
-   "photo": "/files/files/thumbnails/121/007/150x180.crop.jpg"
+   "year": "2014",
+   "position": "LG Electronics, CTO",
+   "photo": "/files/files/thumbnails/144/007/150x180.crop.jpg"
   },
   {
    "section": "MS",
-   "name": "Chanjun Park",
+   "name": "Kiwon Hwang",
    "degree": "MS",
-   "year": "2020",
-   "position": "Samsung Electronics",
-   "photo": "/files/files/thumbnails/115/007/150x180.crop.jpg"
-  },
-  {
-   "section": "MS",
-   "name": "Kiback Jung",
-   "degree": "MS",
-   "year": "2020",
-   "position": "Deepscent",
-   "photo": "/files/files/thumbnails/113/007/150x180.crop.jpg"
+   "year": "2013",
+   "position": "ASML",
+   "photo": "/files/files/thumbnails/148/007/150x180.crop.jpg"
   },
   {
    "section": "Honorary Alumni",

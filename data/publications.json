@@ -3,7 +3,7 @@
   {
    "no": 161,
    "year": 2026,
-   "authors": "Ilkka Laakso, Margarethus Marius Paulides, Sachiko Kodera, Seungyoung Ahn, Christopher L Brace, Marta Cavagnaro, Ji Chen, Zhi-De Deng, Valerio De Santis, Yinliang Diao, Lourdes Farrugia, Mauro Feliziani, Serena Fiocchi, Francesco Fioranelli, Takashi Hikage, Sergey Makaroff, Maya Mizuno, Alexander Opitz, Emma Pickwell-MacPherson, Punit Prakash, Dario B Rodrigues, Kensuke Sasaki, Takuya Sakamoto, Zachary Taylor, Hubregt J Visser, Desmond T B Yeo and Akimasa Hirata",
+   "authors": "Ilkka Laakso, Margarethus Marius Paulides, Sachiko Kodera, Seungyoung Ahn, Christopher L Brace, Marta Cavagnaro, Ji Chen, Zhi-De Deng, Valerio De Santis, Yinliang Diao, Lourdes Farrugia, Mauro Feliziani, Serena Fiocchi, Francesco Fioranelli, Takashi Hikage, Sergey Makaroff, Maya Mizuno, Alexander Opitz, Emma Pickwell-MacPherson, Punit Prakash, Dario B Rodrigues, Kensuke Sasaki, Takuya Sakamoto, Zachary Taylor, Hubregt J Visser, Desmond T B Yeo, Akimasa Hirata",
    "title": "Roadmap towards personalized approaches and safety considerations in non-ionizing radiation: from dosimetry to therapeutic and diagnostic applications",
    "venue": "Physics in Medicine and Biology",
    "volume": "",
@@ -27,7 +27,7 @@
   {
    "no": 159,
    "year": 2026,
-   "authors": "Yujun Shin, Seongho Woo, Hyunwoong Kim and Seungyoung Ahn",
+   "authors": "Yujun Shin, Seongho Woo, Hyunwoong Kim, Seungyoung Ahn",
    "title": "Accurate Inductance Extraction Methodology for a Wireless Charging System for Electric Vehicles",
    "venue": "IEEE Transactions on Transportation Electrification",
    "volume": "",
@@ -63,7 +63,7 @@
   {
    "no": 156,
    "year": 2026,
-   "authors": "이성희, 이상욱, 김현우, 박동렬, 류승훈, 이진욱, 김현식, 김덕수, 안승영",
+   "authors": "Seonghi Lee, Sanguk Lee, Hyunwoo Kim, Dongryul Park, Seunghun Ryu, Jinwook Lee, Hyunsik Kim, Duksoo Kim, Seungyoung Ahn",
    "title": "VCVS-Based Reflection Wave Decomposition Method for Analysis of Multi-Loading Transmission-Line Channels",
    "venue": "IEEE Transactions on Microwave Theory and Techniques",
    "volume": "",
@@ -75,7 +75,7 @@
   {
    "no": 155,
    "year": 2026,
-   "authors": "S. Lee, S. Lee, Z. Yang, S. Ahn and C. Hwang",
+   "authors": "Seonghi Lee, Sanguk Lee, Zhiping Yang, Seungyoung Ahn, Chulsoon Hwang",
    "title": "A Transformer-based IBIS-AMI Modeling Method for High-Speed Nonlinear Buffers",
    "venue": "IEEE Transactions on Signal and Power Integrity",
    "volume": "",
@@ -135,7 +135,7 @@
   {
    "no": 150,
    "year": 2026,
-   "authors": "Seungmin Ha, Jaewon Rhee, Sanguk Lee, Jiseong Kim, and Seungyoung Ahn",
+   "authors": "Seungmin Ha, Jaewon Rhee, Sanguk Lee, Jiseong Kim, Seungyoung Ahn",
    "title": "Design and Analysis of a Gate Driver Power Supply Architecture for Common-Mode Current Reduction",
    "venue": "IEEE Access",
    "volume": "",
@@ -171,7 +171,7 @@
   {
    "no": 147,
    "year": 2026,
-   "authors": "Changmin Lee, Jaewon Rhee, Seongho Woo, Seungmin Ha",
+   "authors": "Changmin Lee, Jaewon Rhee, Seongho Woo, Seungmin Ha, Seungyoung Ahn",
    "title": "Magnetically Coupled Resonant Circuit Design for Low Power Loss EMI Suppression in EV Wireless Power Transfer System",
    "venue": "IEEE Transactions on Power Electronics",
    "volume": "",
@@ -183,7 +183,7 @@
   {
    "no": 146,
    "year": 2026,
-   "authors": "Ji Hong Kim, Haerim Kim, Jaewon Rhee, Joo Sung Kim, Hanbin Choi, Won Hyuk Choi, Seungyoung Ahn, and Do Hwan Kim",
+   "authors": "Ji Hong Kim, Haerim Kim, Jaewon Rhee, Joo Sung Kim, Hanbin Choi, Won Hyuk Choi, Seungyoung Ahn, Do Hwan Kim",
    "title": "Low-frequency ionic-electronic coupling for energy-efficient noise-resilient wireless bioelectronics",
    "venue": "Nature communications",
    "volume": "",
@@ -207,8 +207,8 @@
   {
    "no": 144,
    "year": 2026,
-   "authors": "Hyunsoo Lee, Seongho Woo, Sungryul Huh, Sanguk Lee, Jaewon Rhee, Changmin Lee, Minseok Kang, and Seungyoung Ahn",
-   "title": "An Efficient EMI Reduction Method through Harmonic Magnetic Field Balancing in Electric Vehicle Wireless Power Transfer System,",
+   "authors": "Hyunsoo Lee, Seongho Woo, Sungryul Huh, Sanguk Lee, Jaewon Rhee, Changmin Lee, Minseok Kang, Seungyoung Ahn",
+   "title": "An Efficient EMI Reduction Method through Harmonic Magnetic Field Balancing in Electric Vehicle Wireless Power Transfer System",
    "venue": "IEEE Transactions on Electromagnetic Compatibility",
    "volume": "",
    "issue": "",
@@ -291,7 +291,7 @@
   {
    "no": 137,
    "year": 2025,
-   "authors": "Dongryul Park, Seonghi Lee, Seunghun Ryu, Hyunwoo Kim, Duksoo Kim, Hyunsik Kim, Jongwook Kim, and Seungyoung Ahn",
+   "authors": "Dongryul Park, Seonghi Lee, Seunghun Ryu, Hyunwoo Kim, Duksoo Kim, Hyunsik Kim, Jongwook Kim, Seungyoung Ahn",
    "title": "Scalable and Fast Electrical Modeling Method for Bonding-Wire Memory Packages",
    "venue": "IEEE Access",
    "volume": "",
@@ -303,7 +303,7 @@
   {
    "no": 136,
    "year": 2025,
-   "authors": "Seonghi Lee, Seunghun Ryu, Sanguk Lee, Hyunwoong Kim, Seongho Woo, Dongryul Park, Hyunwoo Kim, Jiyoung Park, Yongho Lee, Seungki Nam, Sungwook Moon, Jiseong Kim and Seungyoung Ahn",
+   "authors": "Seonghi Lee, Seunghun Ryu, Sanguk Lee, Hyunwoong Kim, Seongho Woo, Dongryul Park, Hyunwoo Kim, Jiyoung Park, Yongho Lee, Seungki Nam, Sungwook Moon, Jiseong Kim, Seungyoung Ahn",
    "title": "A Fast SerDes Equalizer Effect-Included Worst Eye Diagram Estimation Method for High-Speed Serial Links",
    "venue": "IEEE Transactions on Components, Packaging and Manufacturing Technology",
    "volume": "",
@@ -316,7 +316,7 @@
    "no": 135,
    "year": 2025,
    "authors": "Seongho Woo, Yujun Shin, Jaewon Rhee, Sungryul Huh, Seungyoung Ahn",
-   "title": "Design of Resonant Circuit Components to Suppress both EMF and EMI in Wireless Power Transfer Systems for Electrics Vehicles",
+   "title": "Design of Resonant Circuit Components to Suppress both EMF and EMI in Wireless Power Transfer Systems for Electric Vehicles",
    "venue": "IEEE Journal of Emerging and Selected Topics in Power Electronics",
    "volume": "",
    "issue": "",
@@ -327,7 +327,7 @@
   {
    "no": 134,
    "year": 2025,
-   "authors": "Francesca Maradei, Seungyoung Ahn, Tommaso Campi, Grant Covic, Silvano Cruciani, Akimasa Hirata, Shuo Wang, and Mauro Feliziani",
+   "authors": "Francesca Maradei, Seungyoung Ahn, Tommaso Campi, Grant Covic, Silvano Cruciani, Akimasa Hirata, Shuo Wang, Mauro Feliziani",
    "title": "EMC and EMF Safety Aspects of Wireless Power Transfer Systems for e-Mobility",
    "venue": "IEEE Electromagnetic Compatibility Magazine",
    "volume": "",
@@ -339,7 +339,7 @@
   {
    "no": 133,
    "year": 2024,
-   "authors": "Seongho Woo, Yujun Shin, Jaewon Rhee, Hyunsoo Lee, Hongseok Kim and Seungyoung Ahn",
+   "authors": "Seongho Woo, Yujun Shin, Jaewon Rhee, Hyunsoo Lee, Hongseok Kim, Seungyoung Ahn",
    "title": "Frequency Selective Suppression Method of Harmonic Magnetic Field for Double-Sided LCC Wireless Power Transfer Systems",
    "venue": "IEEE Transactions on Power Electronics",
    "volume": "",
@@ -351,7 +351,7 @@
   {
    "no": 132,
    "year": 2024,
-   "authors": "Seunghun Ryu, Dongryul Park, Hyunwoong Kim, Seonghi Lee, Sanguk Lee, Hyunwoo Kim, Seongho Woo, Seokbeom Yong, Sangsub Song, and Seungyoung Ahn",
+   "authors": "Seunghun Ryu, Dongryul Park, Hyunwoong Kim, Seonghi Lee, Sanguk Lee, Hyunwoo Kim, Seongho Woo, Seokbeom Yong, Sangsub Song, Seungyoung Ahn",
    "title": "Optimization of the Power/Ground Ball Map in 3D-IC BGA Packages with Multiple Power Domains using Deep Reinforcement Learning",
    "venue": "IEEE Transactions on Components, Packaging and Manufacturing Technology",
    "volume": "",
@@ -363,7 +363,7 @@
   {
    "no": 131,
    "year": 2024,
-   "authors": "Yujun Shin, Jaewon Rhee and Seongho Woo",
+   "authors": "Yujun Shin, Jaewon Rhee, Seongho Woo",
    "title": "Resonance Capacitance Selection Method for Minimizing Leakage Magnetic Fields and Achieving Zero Phase Angles in Wireless Power Transfer Systems",
    "venue": "Electronics",
    "volume": "13",
@@ -387,7 +387,7 @@
   {
    "no": 129,
    "year": 2024,
-   "authors": "Jaewon Rhee, Sanguk Lee, Changmin Lee, Seongho Woo, Hongseok Kim, Jiseong Kim and Seungyoung Ahn",
+   "authors": "Jaewon Rhee, Sanguk Lee, Changmin Lee, Seongho Woo, Hongseok Kim, Jiseong Kim, Seungyoung Ahn",
    "title": "One-step Method of Dynamic Capacitances Extraction from a SiC Power MOSFET in a Half-Bridge Package for EMI Analysis",
    "venue": "IEEE Transactions on Power Electronics",
    "volume": "40",
@@ -399,7 +399,7 @@
   {
    "no": 128,
    "year": 2024,
-   "authors": "Changmin Lee, Jaewon Rhee, Hyukchoon Kwon, Yongho Park and Seungyoung Ahn",
+   "authors": "Changmin Lee, Jaewon Rhee, Hyukchoon Kwon, Yongho Park, Seungyoung Ahn",
    "title": "A Reduction Method of Phantom Shell Effects for APD Extraction Using Negative Permittivity Material",
    "venue": "IEEE Access",
    "volume": "12",
@@ -411,7 +411,7 @@
   {
    "no": 127,
    "year": 2024,
-   "authors": "Youbin Jun, Jedok Kim, Sanguk Lee, Jaewon Rhee, Seongho Woo, Sungryul Huh, Changmin Lee, Seunghun Ryu, Hyunsoo Lee and Seungyoung Ahn",
+   "authors": "Youbin Jun, Jedok Kim, Sanguk Lee, Jaewon Rhee, Seongho Woo, Sungryul Huh, Changmin Lee, Seunghun Ryu, Hyunsoo Lee, Seungyoung Ahn",
    "title": "Multiple-Split Transmitting Coils for Stable Output Power in Wireless Power Transfer System with Variable Airgaps",
    "venue": "Energies",
    "volume": "17",
@@ -423,7 +423,7 @@
   {
    "no": 126,
    "year": 2024,
-   "authors": "Jaewon Rhee, Sanguk Lee, Hongseok Kim, Jiseong Kim and Seungyoung Ahn",
+   "authors": "Jaewon Rhee, Sanguk Lee, Hongseok Kim, Jiseong Kim, Seungyoung Ahn",
    "title": "A Simple Characterization Method for Parasitic Capacitances Extraction of SiC Power MOSFETs Integrated Half-bridge Configuration",
    "venue": "IEEE Journal of Emerging and Selected Topics in Power Electronics",
    "volume": "",
@@ -435,7 +435,7 @@
   {
    "no": 125,
    "year": 2024,
-   "authors": "Jaewon Rhee, Seongho Woo, Changmin Lee and Seungyoung Ahn",
+   "authors": "Jaewon Rhee, Seongho Woo, Changmin Lee, Seungyoung Ahn",
    "title": "Selection of Ferrite Depending on Permeability and Weight to Enhance Power Transfer Efficiency in Low-Power Wireless Power Transfer Systems",
    "venue": "Energies",
    "volume": "17",
@@ -471,7 +471,7 @@
   {
    "no": 122,
    "year": 2024,
-   "authors": "Seongho Woo, Yujun Shin, Changmin Lee, Jungick Moon, Hyunwoong Kim, Hongseok Kim, Sungryul Huh and Seungyoung Ahn",
+   "authors": "Seongho Woo, Yujun Shin, Changmin Lee, Jungick Moon, Hyunwoong Kim, Hongseok Kim, Sungryul Huh, Seungyoung Ahn",
    "title": "Design and Analysis of LCC-S Wireless Power Transfer Systems Considering Load-Dependent Leakage Magnetic Field",
    "venue": "IEEE Transactions on Electromagnetic Compatibility",
    "volume": "66",
@@ -483,7 +483,7 @@
   {
    "no": 121,
    "year": 2024,
-   "authors": "Jaewon Rhee, Hyunwoong Kim. Kwanguk Chu and Seungyoung Ahn",
+   "authors": "Jaewon Rhee, Hyunwoong Kim. Kwanguk Chu, Seungyoung Ahn",
    "title": "Methodology for Extracting Low-frequency Input Impedance of Personal Computer (PC) during Operation using Dual Current Probes Method",
    "venue": "IEEE Transaction on Electromagnetic Compatibility",
    "volume": "66",
@@ -495,7 +495,7 @@
   {
    "no": 120,
    "year": 2023,
-   "authors": "Sungryul Huh, Ja-il Koo, Okhyun Jeong, and Seungyoung Ahn",
+   "authors": "Sungryul Huh, Ja-il Koo, Okhyun Jeong, Seungyoung Ahn",
    "title": "Maximizing Output Power Using a Magnetic Energy Harvesting System Considering the Relationship between Harvesting Time and Induced Voltage due to a Change of Airgap",
    "venue": "IEEE Access",
    "volume": "12",
@@ -507,7 +507,7 @@
   {
    "no": 119,
    "year": 2023,
-   "authors": "Hyunwoong Kim, Jongchoel Park, Sanguk Lee, Jongwook Kim and Seungyoung Ahn",
+   "authors": "Hyunwoong Kim, Jongchoel Park, Sanguk Lee, Jongwook Kim, Seungyoung Ahn",
    "title": "Signal Integrity Analysis of Through-Silicon-Via (TSV) with Passive Equalizer to Separate Return Path and Mitigate the Inter-Symbol Interference (ISI) for Next Generation High Bandwidth Memory",
    "venue": "IEEE Transactions on Components, Packaging and Manufacturing Technology",
    "volume": "13",
@@ -519,7 +519,7 @@
   {
    "no": 118,
    "year": 2023,
-   "authors": "Jungsung Choi, and Seungyoung Ahn",
+   "authors": "Jungsung Choi, Seungyoung Ahn",
    "title": "A 5.9 GHz Channel Characterization at Railroad Crossings for Train-to-Infrastructure (T2I) Communications",
    "venue": "Electronics",
    "volume": "12",
@@ -531,7 +531,7 @@
   {
    "no": 117,
    "year": 2023,
-   "authors": "Hyunwoong Kim, Seonghi Lee, Jongcheol Park, Yujun Shin, Seongho Woo, Jongwook Kim, Jaeyong Cho, and Seungyoung Ahn",
+   "authors": "Hyunwoong Kim, Seonghi Lee, Jongcheol Park, Yujun Shin, Seongho Woo, Jongwook Kim, Jaeyong Cho, Seungyoung Ahn",
    "title": "Signal Integrity Analysis of Through-Silicon Via (TSV) with a Silicon Dioxide Well to Reduce Leakage Current for High-Bandwidth Memory Interface",
    "venue": "IEEE Transactions on Components, Packaging and Manufacturing Technology",
    "volume": "13",
@@ -543,7 +543,7 @@
   {
    "no": 116,
    "year": 2023,
-   "authors": "Haerim Kim, Jongwook Kim, Jangyong Ahn, Yujun Shin, Bumjin Park, Sungryul Huh, Semin Choi, Jaehyoung Park, and Seungyoung Ahn",
+   "authors": "Haerim Kim, Jongwook Kim, Jangyong Ahn, Yujun Shin, Bumjin Park, Sungryul Huh, Semin Choi, Jaehyoung Park, Seungyoung Ahn",
    "title": "Determination of Compensation Capacitor Considering the Dead-time Characteristics for ZVS in Wireless Power Transfer System",
    "venue": "IEEE Journal of Emerging and Selected Topics in Power Electronics",
    "volume": "11",
@@ -555,7 +555,7 @@
   {
    "no": 115,
    "year": 2022,
-   "authors": "Jangyong Ahn, Seongho Woo, Haerim Kim, Kyunghwan Song, Sungryul Huh, Seon-Eui Hong, Jedok Kim, Hyung-Do Choi and Seungyoung Ahn",
+   "authors": "Jangyong Ahn, Seongho Woo, Haerim Kim, Kyunghwan Song, Sungryul Huh, Seon-Eui Hong, Jedok Kim, Hyung-Do Choi, Seungyoung Ahn",
    "title": "An Out-of-Phase Wireless Power Transfer System for Implantable Medical Devices to Reduce Human Exposure to Electromagnetic Field and Increase Power Transfer Efficiency",
    "venue": "IEEE Transactions on Biomedical Circuits and Systems",
    "volume": "16",
@@ -567,7 +567,7 @@
   {
    "no": 114,
    "year": 2022,
-   "authors": "Seongho Woo, Yujun Shin, Changmin Lee, Jaewon Rhee, Jangyong Ahn, Jungick Moon, Seokhyeon Son, Sanguk Lee, Hongseok Kim and Seungyoung Ahn",
+   "authors": "Seongho Woo, Yujun Shin, Changmin Lee, Jaewon Rhee, Jangyong Ahn, Jungick Moon, Seokhyeon Son, Sanguk Lee, Hongseok Kim, Seungyoung Ahn",
    "title": "Minimizing Leakage Magnetic Field of Wireless Power Transfer Systems Using Phase Difference Control",
    "venue": "Energies",
    "volume": "15",
@@ -579,7 +579,7 @@
   {
    "no": 113,
    "year": 2022,
-   "authors": "Sungryul Huh, Bumjin Park, Semin Choi, Yujun Shin, Haerim Kim, Jongwook Kim, Jaehyoung Park, Dongryul Park, and Seungyoung Ahn",
+   "authors": "Sungryul Huh, Bumjin Park, Semin Choi, Yujun Shin, Haerim Kim, Jongwook Kim, Jaehyoung Park, Dongryul Park, Seungyoung Ahn",
    "title": "Transmitter Coils Selection Method for Wireless Power Transfer System with Multiple Transmitter Coils and Single Receiver Coil",
    "venue": "IEEE Transactions on Power Electronics",
    "volume": "38",
@@ -603,7 +603,7 @@
   {
    "no": 111,
    "year": 2022,
-   "authors": "Changmin Lee, Seongho Woo, Yujun Shin, Jaewon Rhee, Jungick Moon and Seungyoung Ahn",
+   "authors": "Changmin Lee, Seongho Woo, Yujun Shin, Jaewon Rhee, Jungick Moon, Seungyoung Ahn",
    "title": "EMI Reduction Method for Wireless Power Transfer Systems With High Power Transfer Efficiency Using Frequency Split Phenomena",
    "venue": "IEEE Transactions on Electromagnetic Compatibility",
    "volume": "64",
@@ -615,7 +615,7 @@
   {
    "no": 110,
    "year": 2022,
-   "authors": "Dongwook Kim, and Seungyoung Ahn",
+   "authors": "Dongwook Kim, Seungyoung Ahn",
    "title": "Wireless Power Transfer-Based Microrobot with Magnetic Force Propulsion Considering Power Transfer Efficiency",
    "venue": "Journal of Electromagnetic Engineering and Science",
    "volume": "22",
@@ -627,7 +627,7 @@
   {
    "no": 109,
    "year": 2022,
-   "authors": "Hyunwoong Kim, Seonghi Lee, Kyunghwan Song, Yujun Shin, Dongyrul Park, Jongcheol Park, Jaeyong Cho, and Seungyoung Ahn",
+   "authors": "Hyunwoong Kim, Seonghi Lee, Kyunghwan Song, Yujun Shin, Dongyrul Park, Jongcheol Park, Jaeyong Cho, Seungyoung Ahn",
    "title": "A Novel Interposer Channel Structure with Vertical Tabbed Vias to Reduce Far-End Crosstalk for Next-Generation High-Bandwidth Memory",
    "venue": "Micromachines",
    "volume": "13",
@@ -687,7 +687,7 @@
   {
    "no": 104,
    "year": 2022,
-   "authors": "Junsung Choi, V. Marojevic, C. B. Dietrich and Seungyoung Ahn",
+   "authors": "Junsung Choi, V. Marojevic, C. B. Dietrich, Seungyoung Ahn",
    "title": "DSRC-Enabled Train Safety Communication System at Unmanned Crossings",
    "venue": "IEEE Transactions on Intelligent Transportation Systems",
    "volume": "",
@@ -711,7 +711,7 @@
   {
    "no": 102,
    "year": 2021,
-   "authors": "Jangyong Ahn, Seon-Eui Hong, Haerim Kim, Kyunghwan Song, Hyung-Do Choi, and Seungyoung Ahn",
+   "authors": "Jangyong Ahn, Seon-Eui Hong, Haerim Kim, Kyunghwan Song, Hyung-Do Choi, Seungyoung Ahn",
    "title": "Improved Calculation Method of Coupling Factors for Low-Frequency Wireless Power Transfer Systems",
    "venue": "International Journal of Environmental Research and Public Health",
    "volume": "",
@@ -723,7 +723,7 @@
   {
    "no": 101,
    "year": 2021,
-   "authors": "Jaewon Rhee, Yujun Shin, Seongho Woo, Changmin Lee, Dongwook Kim, Jangyong Ahn, Haerim Kim, and Seungyoung Ahn",
+   "authors": "Jaewon Rhee, Yujun Shin, Seongho Woo, Changmin Lee, Dongwook Kim, Jangyong Ahn, Haerim Kim, Seungyoung Ahn",
    "title": "Wireless Torque and Power Transfer Using Multiple Coils with LCC‐S Topology for Implantable Medical Drug Pump",
    "venue": "Sensors",
    "volume": "21",
@@ -747,7 +747,7 @@
   {
    "no": 99,
    "year": 2021,
-   "authors": "Seokhyeon Son, Yujun Shin, Seongho Woo, and Seungyoung Ahn",
+   "authors": "Seokhyeon Son, Yujun Shin, Seongho Woo, Seungyoung Ahn",
    "title": "Sensor Coil System for Misalignment Detection and Information Transfer in Dynamic Wireless Power Transfer of Electric Vehicle",
    "venue": "Journal of Electromagnetic Engineering and Science",
    "volume": "",
@@ -771,8 +771,8 @@
   {
    "no": 97,
    "year": 2021,
-   "authors": "Dongwook Kim, Jangyong Ahn, and Seungyoung Ahn",
-   "title": "Propulsion of magnetic material applied microrobot in a tube based on wireless power transfer system",
+   "authors": "Dongwook Kim, Jangyong Ahn, Seungyoung Ahn",
+   "title": "Propulsion of a Magnetic Material-Applied Microrobot in a Tube Based on a Wireless Power Transfer System",
    "venue": "Journal of Electromagnetic Engineering and Science",
    "volume": "",
    "issue": "",
@@ -783,8 +783,8 @@
   {
    "no": 96,
    "year": 2021,
-   "authors": "Jangyong Ahn, Jedok Kim, Dongryul Park, Haerim Kim, and Seungyoung Ahn",
-   "title": "Active Shield Control Method for Wireless Power Transfer System Under Misalignment Condition",
+   "authors": "Jangyong Ahn, Jedok Kim, Dongryul Park, Haerim Kim, Seungyoung Ahn",
+   "title": "An Active Shielding Control Method for a Wireless Power Transfer System Under Misalignment Condition",
    "venue": "Journal of Electromagnetic Engineering and Science",
    "volume": "",
    "issue": "",
@@ -795,7 +795,7 @@
   {
    "no": 95,
    "year": 2021,
-   "authors": "Kyunghwan Song, Jongwook Kim, Hyunwoong Kim, Seonghi Lee, Jangyong Ahn, Andres Brito, Hyunsik Kim, Minho Park and Seungyoung Ahn",
+   "authors": "Kyunghwan Song, Jongwook Kim, Hyunwoong Kim, Seonghi Lee, Jangyong Ahn, Andres Brito, Hyunsik Kim, Minho Park, Seungyoung Ahn",
    "title": "Modeling, Verification, and Signal Integrity Analysis of High-Speed Signaling Channel with Tabbed Routing in High Performance Computing Server Board",
    "venue": "Electronics",
    "volume": "",
@@ -807,7 +807,7 @@
   {
    "no": 94,
    "year": 2021,
-   "authors": "Kibeom Kim, Seunghun Ryu, Jang-Yeol Kim, In-Kui Cho, Hyun-Joon Lee, Jaewoo Lee, and Seungyoung Ahn",
+   "authors": "Kibeom Kim, Seunghun Ryu, Jang-Yeol Kim, In-Kui Cho, Hyun-Joon Lee, Jaewoo Lee, Seungyoung Ahn",
    "title": "Giant Magnetoimpedance Receiver with A Double-Superheterodyne Topology for Magnetic Communication",
    "venue": "IEEE Access",
    "volume": "",
@@ -819,7 +819,7 @@
   {
    "no": 93,
    "year": 2021,
-   "authors": "Bumjin Park, Sungryul Huh, Jongwook Kim, Haerim Kim, Yujun Shin, Seongho Woo, Jaehyoung Park, Andres Brito, Dongwook Kim, Hyun Ho Park, Okhyun Jeong, Ja-Il Koo, and Seungyoung Ahn",
+   "authors": "Bumjin Park, Sungryul Huh, Jongwook Kim, Haerim Kim, Yujun Shin, Seongho Woo, Jaehyoung Park, Andres Brito, Dongwook Kim, Hyun Ho Park, Okhyun Jeong, Ja-Il Koo, Seungyoung Ahn",
    "title": "The Magnetic Energy Harvester with Improved Power Density Using Saturable Magnetizing Inductance Model for Maintenance Applications Near High Voltage Power Line",
    "venue": "IEEE Access",
    "volume": "",
@@ -831,7 +831,7 @@
   {
    "no": 92,
    "year": 2021,
-   "authors": "Dongryul Park, Jangyong Ahn, Chungjae Choe, Seongho Woo, Seungyoung Ahn and Junsung Choi",
+   "authors": "Dongryul Park, Jangyong Ahn, Chungjae Choe, Seongho Woo, Seungyoung Ahn, Junsung Choi",
    "title": "A Noise-Shaped Signaling Method for Vehicle-to-Everything Security",
    "venue": "IEEE Access",
    "volume": "",
@@ -843,7 +843,7 @@
   {
    "no": 91,
    "year": 2021,
-   "authors": "Yujun Shin, Jaehyoung Park, Haerim Kim, Seongho Woo, Bumjin Park, Sungryul Huh, Changmin Lee, and Seungyoung Ahn",
+   "authors": "Yujun Shin, Jaehyoung Park, Haerim Kim, Seongho Woo, Bumjin Park, Sungryul Huh, Changmin Lee, Seungyoung Ahn",
    "title": "Design Considerations for Adding Series Inductors to Reduce Electromagnetic Field Interference in an Over-Coupled WPT System",
    "venue": "Energies",
    "volume": "",
@@ -867,7 +867,7 @@
   {
    "no": 89,
    "year": 2020,
-   "authors": "Jang-yeol Kim, In-Kui Cho, Hyun Joon Lee, Jaewoo Lee, Jung-ick Moon, Seong-Min Kim, Sang-Won Kim, Seungyoung Ahn, and Kibeom Kim",
+   "authors": "Jang-yeol Kim, In-Kui Cho, Hyun Joon Lee, Jaewoo Lee, Jung-ick Moon, Seong-Min Kim, Sang-Won Kim, Seungyoung Ahn, Kibeom Kim",
    "title": "A Novel Experimental Approach to the Applicability of High-Sensitivity Giant Magneto-Impedance Sensors in Magnetic Field Communication",
    "venue": "IEEE Access",
    "volume": "",
@@ -891,7 +891,7 @@
   {
    "no": 87,
    "year": 2020,
-   "authors": "Jedok Kim, Kibeom Kim, Jangyong Ahn, and Seungyoung Ahn",
+   "authors": "Jedok Kim, Jangyong Ahn, Sungryul Huh, Kibeom Kim, Seungyoung Ahn",
    "title": "A coil design and control method of independent active shielding system for leakage magnetic field reduction of wireless UAV charger",
    "venue": "IEICE Transactions on Communications",
    "volume": "",
@@ -903,7 +903,7 @@
   {
    "no": 86,
    "year": 2020,
-   "authors": "Junsung Choi, Vuk Marojevic, Carl B. Dietrich, Jeffrey H. Reed, and Seungyoung Ahn",
+   "authors": "Junsung Choi, Vuk Marojevic, Carl B. Dietrich, Jeffrey H. Reed, Seungyoung Ahn",
    "title": "Survey of Spectrum Regulation for Intelligent Transportation Systems",
    "venue": "IEEE Access",
    "volume": "8",
@@ -915,7 +915,7 @@
   {
    "no": 85,
    "year": 2020,
-   "authors": "Chungjae Choe, Jangyong Ahn, Junsung Choi, Dongryul Park, Minjun Kim, and Seungyoung Ahn",
+   "authors": "Chungjae Choe, Jangyong Ahn, Junsung Choi, Dongryul Park, Minjun Kim, Seungyoung Ahn",
    "title": "A Robust Channel Access using Cooperative Reinforcement Learning for Congested Vehicular Networks",
    "venue": "IEEE Access",
    "volume": "8",
@@ -927,7 +927,7 @@
   {
    "no": 84,
    "year": 2020,
-   "authors": "Junho Kim, Hyeok Kim, Dongwook Kim, Hun-Jun Park, Kiwon Ban, Seungyoung Ahn, and Sung-Min Park",
+   "authors": "Junho Kim, Hyeok Kim, Dongwook Kim, Hun-Jun Park, Kiwon Ban, Seungyoung Ahn, Sung-Min Park",
    "title": "A Wireless Power Transfer based Implantable ECG Monitoring Device",
    "venue": "Energies",
    "volume": "",
@@ -939,7 +939,7 @@
   {
    "no": 83,
    "year": 2020,
-   "authors": "Dongwook Kim, Dawon Jeong, Jongwook Kim, Haerim Kim, Junho Kim, Sung-Min Park, and Seungyoung Ahn",
+   "authors": "Dongwook Kim, Dawon Jeong, Jongwook Kim, Haerim Kim, Junho Kim, Sung-Min Park, Seungyoung Ahn",
    "title": "Design and implementation of a wireless charging based cardiac monitoring system focused on temperature reduction and robust power transfer efficiency",
    "venue": "Energies",
    "volume": "",
@@ -951,7 +951,7 @@
   {
    "no": 82,
    "year": 2020,
-   "authors": "Chanjun Park, Jaehyoung Park, Yujun Shin, Jongwook Kim, Sungryul Huh, Dongwook Kim, and Seungyoung Ahn",
+   "authors": "Chanjun Park, Jaehyoung Park, Yujun Shin, Jongwook Kim, Sungryul Huh, Dongwook Kim, Seungyoung Ahn",
    "title": "Separated Circular Capacitive Coupler for Reducing Cross-Coupling Capacitance in Drone Wireless Power Transfer System",
    "venue": "IEEE Transactions on Microwave Theory and Techniques",
    "volume": "",
@@ -963,7 +963,7 @@
   {
    "no": 81,
    "year": 2020,
-   "authors": "Suna Choi, Seungkeun Park, Kyu-Min Kang, and Seungyoung Ahn",
+   "authors": "Suna Choi, Seungkeun Park, Kyu-Min Kang, Seungyoung Ahn",
    "title": "Analysis of Spectrum Requirements for Autonomous Driving Using SINR Probability Distributions",
    "venue": "IEEE Communications Letters",
    "volume": "",
@@ -975,7 +975,7 @@
   {
    "no": 80,
    "year": 2020,
-   "authors": "Jangyong Ahn, Sun-Eui Hong, Haerim Kim, Yangbae Chun, Hyung-Do Choi, Kibeom Kim, Brito Andres, Junsung Choi, and Seungyoung Ahn",
+   "authors": "Jangyong Ahn, Sun-Eui Hong, Haerim Kim, Yangbae Chun, Hyung-Do Choi, Kibeom Kim, Brito Andres, Junsung Choi, Seungyoung Ahn",
    "title": "Compliance Testing for Human Body Model Exposure to Electromagnetic Fields from a High-power Wireless Charging System for Drones",
    "venue": "Radiation Protection Dosimetry",
    "volume": "",
@@ -987,7 +987,7 @@
   {
    "no": 79,
    "year": 2019,
-   "authors": "Dongwook Kim, Hongseok Kim, Anfeng Huang, Qiusen He, Hanyu Zhang, Seungyoung Ahn, Yuyu Zhu, Youkuan Kang, and Jun Fan",
+   "authors": "Dongwook Kim, Hongseok Kim, Anfeng Huang, Qiusen He, Hanyu Zhang, Seungyoung Ahn, Yuyu Zhu, Youkuan Kang, Jun Fan",
    "title": "Analysis and Introduction of Effective Permeability with Additional Air-Gaps on Wireless Power Transfer Coils for Electric Vehicle Based on SAE J2954 Recommended Practice",
    "venue": "MDPI Energies, December. 2019",
    "volume": "",
@@ -999,7 +999,7 @@
   {
    "no": 78,
    "year": 2019,
-   "authors": "Dongwook Kim, Jaehyoung Park, Bumjin Park, Yujun Shin, Kibeom Kim, Hyun Ho Park, and Seungyoung Ahn",
+   "authors": "Dongwook Kim, Jaehyoung Park, Bumjin Park, Yujun Shin, Kibeom Kim, Hyun Ho Park, Seungyoung Ahn",
    "title": "Propulsion and Rotation of Microrobot Based on a Force on a Magnetic Material in a Time-Varying Magnetic Field Using Wireless Power Transfer System",
    "venue": "IEEE Transactions on Magnetics, Accepted, Sep. 2019",
    "volume": "",
@@ -1011,8 +1011,8 @@
   {
    "no": 77,
    "year": 2019,
-   "authors": "Amirhossein Hajiaghajani, Dongwook Kim, and Seungyoung Ahn",
-   "title": "Patterned Magnetic Fields for Remote Steering and Wireless Powering to a Swimming Microrobot,",
+   "authors": "Amirhossein Hajiaghajani, Dongwook Kim, Seungyoung Ahn",
+   "title": "Patterned Magnetic Fields for Remote Steering and Wireless Powering to a Swimming Microrobot",
    "venue": "IEEE Transactions on Mechatronics, Accepted, 2019",
    "volume": "",
    "issue": "",
@@ -1023,7 +1023,7 @@
   {
    "no": 76,
    "year": 2019,
-   "authors": "Seokwoo Hong, Youngwoo Kim, Seongsoo Lee, Seungtaek Jeong, Boogyo Sim, Hongseok Kim, Jinwook Song, Seungyoung Ahn, and Joungho Kim",
+   "authors": "Seokwoo Hong, Youngwoo Kim, Seongsoo Lee, Seungtaek Jeong, Boogyo Sim, Hongseok Kim, Jinwook Song, Seungyoung Ahn, Joungho Kim",
    "title": "A Frequency-Selective EMI Reduction Method for Tightly Coupled Wireless Power Transfer Systems Using Resonant Frequency Control of a Shielding Coil in Smartphone Application",
    "venue": "IEEE Transactions on Electromagnetic Compatibility, vol. 61, no. 6, pp. 2031-2039, Dec. 2019",
    "volume": "",
@@ -1035,7 +1035,7 @@
   {
    "no": 75,
    "year": 2019,
-   "authors": "Jongwook Kim, Kibeom Kim, Haerim Kim, Dongwook Kim, Jaehyoung Park, and Seungyoung Ahn",
+   "authors": "Jongwook Kim, Kibeom Kim, Haerim Kim, Dongwook Kim, Jaehyoung Park, Seungyoung Ahn",
    "title": "An Efficient Modeling for Underwater Wireless Power Transfer Using Z-parameter",
    "venue": "IEEE Transactions on Electromagnetic Compatibility, vol. 61, no. 6, pp. 2006-2014, Dec. 2019",
    "volume": "",
@@ -1047,7 +1047,7 @@
   {
    "no": 74,
    "year": 2019,
-   "authors": "Jaeyong Cho, Karam Hwang, Seungil Jeung, and Seungyoung Ahn",
+   "authors": "Jaeyong Cho, Karam Hwang, Seungil Jeung, Seungyoung Ahn",
    "title": "An Efficient Extrapolation Method of Band-limited S-parameters for Extracting Causal Impulse Responses",
    "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems, November. 2019",
    "volume": "",
@@ -1059,7 +1059,7 @@
   {
    "no": 73,
    "year": 2019,
-   "authors": "Kibeom Kim, Junsung Choi, Seongho Woo, Jaeyong Cho, and Seungyoung Ahn",
+   "authors": "Kibeom Kim, Junsung Choi, Seongho Woo, Jaeyong Cho, Seungyoung Ahn",
    "title": "E-field Induced Keep-Out Zone Determination Method of Through-Silicon Vias for 3-D ICs",
    "venue": "Microelectronics reliability, July. 2019",
    "volume": "",
@@ -1071,7 +1071,7 @@
   {
    "no": 72,
    "year": 2019,
-   "authors": "Seongsoo Lee, Donghyun Kim, Yeonje Cho, Hongseok Kim, Chiuk Song, Seungtaek Jeong, Jinwook Song, Gyeyoung Park, Seokwoo Hong, Junyong Park, Kyungjun Cho, Hyunsuk Lee, Chulhun Seo, Seungyoung Ahn, and Joungho Kim",
+   "authors": "Seongsoo Lee, Donghyun Kim, Yeonje Cho, Hongseok Kim, Chiuk Song, Seungtaek Jeong, Jinwook Song, Gyeyoung Park, Seokwoo Hong, Junyong Park, Kyungjun Cho, Hyunsuk Lee, Chulhun Seo, Seungyoung Ahn, Joungho Kim",
    "title": "Low Leakage Electromagnetic Field level and High Efficiency using a Novel Hybrid Loop-array Design for Wireless High Power Transfer System",
    "venue": "IEEE Transactions on Industrial Electronics, vol. 66, no. 6, pp. 4356-4367, Jun. 2019",
    "volume": "",
@@ -1083,7 +1083,7 @@
   {
    "no": 71,
    "year": 2019,
-   "authors": "Hyun Ho Park and Seungyoung Ahn",
+   "authors": "Hyun Ho Park, Seungyoung Ahn",
    "title": "Millimeter-Wave Scattering and Transmission of Misaligned Dual Metallic Grating Screens",
    "venue": "IEICE Transactions on Communications, E102B, no. 6, pp. 1180-1187, Jun. 2019",
    "volume": "",
@@ -1095,7 +1095,7 @@
   {
    "no": 70,
    "year": 2019,
-   "authors": "Jaehyoung Park, Chanjun Park, Yujun Shin, Dongwook Kim, Bumjin Park, Jaeyong Cho, Junsung Choi, and Seungyoung Ahn",
+   "authors": "Jaehyoung Park, Chanjun Park, Yujun Shin, Dongwook Kim, Bumjin Park, Jaeyong Cho, Junsung Choi, Seungyoung Ahn",
    "title": "Planar Multi-Resonance Reactive Shield for Reducing Electromagnetic Interference in Portable Wireless Power Charging Application",
    "venue": "Applied Physics Letters, 114, 203902, 2019",
    "volume": "",
@@ -1107,7 +1107,7 @@
   {
    "no": 69,
    "year": 2019,
-   "authors": "Amirhossein Hajiaghajani and Seungyoung Ahn",
+   "authors": "Amirhossein Hajiaghajani, Seungyoung Ahn",
    "title": "Single-Sided Near-Field Wireless Power Transfer by A Three-Dimensional Coil Array",
    "venue": "Micromachines, Vol. 10, No. 3, March 21, 2019",
    "volume": "",
@@ -1119,7 +1119,7 @@
   {
    "no": 68,
    "year": 2019,
-   "authors": "Yujun Shin, Karam Hwang, Jaehyoung Park, Dongwook Kim, and Seungyoung Ahn",
+   "authors": "Yujun Shin, Karam Hwang, Jaehyoung Park, Dongwook Kim, Seungyoung Ahn",
    "title": "Precise Vehicle Location Detection Method Using a Wireless Power Transfer (WPT) System",
    "venue": "IEEE Transactions on Vehicular Technology, vol. 68, no. 2, pp. 1167-1177, Feb. 2019",
    "volume": "",
@@ -1143,7 +1143,7 @@
   {
    "no": 66,
    "year": 2019,
-   "authors": "Jaehyoung Park, Jonghoon Kim, Yujun Shin, Bumjin Park, Won-Seok Kim, Seok-Jong Cheong, and Seunyoung Ahn",
+   "authors": "Jaehyoung Park, Jonghoon Kim, Yujun Shin, Bumjin Park, Won-Seok Kim, Seok-Jong Cheong, Seunyoung Ahn",
    "title": "Toroidal Shaped Coils for a Wireless Power Transfer System for Unmanned Aerial Vehicle",
    "venue": "JOURNAL OF ELECTROMAGNETIC ENGINEERING AND SCIENCE, vol. 19, no. 1, pp. 48-55, Jan. 2019",
    "volume": "",
@@ -1155,7 +1155,7 @@
   {
    "no": 65,
    "year": 2019,
-   "authors": "Ki-Cheol Yoon, Seungyoung Ahn, and Jong-Chul Lee",
+   "authors": "Ki-Cheol Yoon, Seungyoung Ahn, Jong-Chul Lee",
    "title": "A Compact Low Phase Noise Oscillator Using Network and Complimentary MNZ Metamaterial Resonator",
    "venue": "Microwave and Optical Technique Letters, Jan. 2019. https://doi.org/10.1002/mop.31500",
    "volume": "",
@@ -1167,7 +1167,7 @@
   {
    "no": 64,
    "year": 2018,
-   "authors": "Ki-Cheol Yoon, Seungyoung Ahn, and Jong-Chul Lee",
+   "authors": "Ki-Cheol Yoon, Seungyoung Ahn, Jong-Chul Lee",
    "title": "Elliptic Function Compact-size of the Band-pass Filter Using Complimentary MNZ metamaterial Resonator",
    "venue": "Microwave and Optical Technique Letters, Oct. 2018. https://doi.org/10.1002/mop.31406",
    "volume": "",
@@ -1179,7 +1179,7 @@
   {
    "no": 63,
    "year": 2018,
-   "authors": "Ki Jin Han and Seungyoung Ahn",
+   "authors": "Ki Jin Han, Seungyoung Ahn",
    "title": "Foreword: Special Section on Recent Progress in the Electrical Design of Advanced Package and Systems (Part 2)",
    "venue": "IEEE Transactions on Components Packaging and Manufacturing Technology, vol. 8, no. 4, pp. 509-510, Apr. 2018",
    "volume": "",
@@ -1191,7 +1191,7 @@
   {
    "no": 62,
    "year": 2018,
-   "authors": "Ki-Cheol Yoon, Seungyoung Ahn, and Jong-Chul Lee",
+   "authors": "Ki-Cheol Yoon, Seungyoung Ahn, Jong-Chul Lee",
    "title": "Wide Band Compact Coplanar Waveguide with IDC Using Left-handed Metamaterial",
    "venue": "Microwave and Optical Technique Letters, vol.60, pp. 2030-2033, 2018. https://doi.org/10.1002/mop.31301",
    "volume": "",
@@ -1203,7 +1203,7 @@
   {
    "no": 61,
    "year": 2018,
-   "authors": "Kibeom Kim, Jangyong Ahn, and Seungyoung Ahn",
+   "authors": "Kibeom Kim, Jangyong Ahn, Seungyoung Ahn",
    "title": "Detection of the Interface-Trap Charge Density and Lateral Nonuniformity of Through-Silicon Vias",
    "venue": "IEEE Microwave and Wireless Components Letters, vol. 28, no. 5, pp. 422-424, May. 2018",
    "volume": "",
@@ -1215,7 +1215,7 @@
   {
    "no": 60,
    "year": 2018,
-   "authors": "Kibeom Kim, Jedok Kim, Hongkyun Kim, and Seungyoung Ahn",
+   "authors": "Kibeom Kim, Jedok Kim, Hongkyun Kim, Seungyoung Ahn",
    "title": "Rigorous Mathematical Model of Through-Silicon Via (TSV) Capacitance",
    "venue": "IET Circuits, Devices & Systems, Article in IET Circuits Devices & Systems, https://doi.org/10.1049/iet-cds.2017.0157 Mar. 2018",
    "volume": "",
@@ -1227,7 +1227,7 @@
   {
    "no": 59,
    "year": 2018,
-   "authors": "Hyun-Ho Park and Seungyoung Ahn",
+   "authors": "Hyun-Ho Park, Seungyoung Ahn",
    "title": "Steerable Electromagnetic Transmission of Metal Gratings on a Magnetized Ferrite Slab",
    "venue": "IEEE Trans. on Magnetics, vol. 54, no. 3, Mar. 2018",
    "volume": "",
@@ -1239,7 +1239,7 @@
   {
    "no": 58,
    "year": 2018,
-   "authors": "Chiuk Song, Hongseok Kim, Daniel H. Jung, Jonghoon J. Kim, Sunkyu Kong, Jiseong Kim, Seungyoung Ahn, Jonghoon Kim, and Joungho Kim",
+   "authors": "Chiuk Song, Hongseok Kim, Daniel H. Jung, Jonghoon J. Kim, Sunkyu Kong, Jiseong Kim, Seungyoung Ahn, Jonghoon Kim, Joungho Kim",
    "title": "EMI Reduction Methods in Wireless Power Transfer System for Drone Electrical Charger using Tightly-coupled Three-phase Resonant Magnetic Field",
    "venue": "IEEE Transactions on Industrial Electronics, vol. 65, no. 9, pp. 6839-6849, Jan. 2018",
    "volume": "",
@@ -1251,7 +1251,7 @@
   {
    "no": 57,
    "year": 2018,
-   "authors": "Bumjin Park, Dongwook Kim, Jaehyoung Park, Kibeom Kim, Jay Koo, Hyun Ho Park, and Seungyoung Ahn",
+   "authors": "Bumjin Park, Dongwook Kim, Jaehyoung Park, Kibeom Kim, Jay Koo, Hyun Ho Park, Seungyoung Ahn",
    "title": "Optimization Design of Toroidal Core for Magnetic Energy Harvesting Near Power Line by Considering Saturation Effect",
    "venue": "AIP Advances, vol. 8, 056728, Jan. 2018",
    "volume": "",
@@ -1263,7 +1263,7 @@
   {
    "no": 56,
    "year": 2018,
-   "authors": "Dongwook Kim, Bumjin Park, Jaehyoung Park, Hyun Ho Park, and Seungyoung Ahn",
+   "authors": "Dongwook Kim, Bumjin Park, Jaehyoung Park, Hyun Ho Park, Seungyoung Ahn",
    "title": "Optimization Design of Toroidal Core for Magnetic Energy Harvesting Near Power Line by Considering Saturation Effect",
    "venue": "AIP Advances 8, 056823, 2018",
    "volume": "",
@@ -1275,7 +1275,7 @@
   {
    "no": 55,
    "year": 2018,
-   "authors": "Ki Jin Han and Seungyoung Ahn",
+   "authors": "Ki Jin Han, Seungyoung Ahn",
    "title": "Foreword: Special Section on Recent Progress in the Electrical Design of Advanced Package and Systems",
    "venue": "IEEE Transactions on Components Packaging and Manufacturing Technology, vol. 8, no. 4, pp. 509-510, Jan. 2018",
    "volume": "",
@@ -1311,7 +1311,7 @@
   {
    "no": 52,
    "year": 2017,
-   "authors": "Jaeyong Cho, Byung-Sung Kim, Jonghyuck Jung, Joonsung Kim, Kibeom Kim, Karam Hwang, Hwiseob Lee, Seungil Jeung and Seungyoung Ahn",
+   "authors": "Jaeyong Cho, Byung-Sung Kim, Jonghyuck Jung, Joonsung Kim, Kibeom Kim, Karam Hwang, Hwiseob Lee, Seungil Jeung, Seungyoung Ahn",
    "title": "A Two-Line Time-Domain Gating Method for Characterization of Test Fixture With via Hole Discontinuity",
    "venue": "IEEE Microwave and Wireless Components Letters, Vol. No. 10, pp. 936-938, Oct. 2017",
    "volume": "",
@@ -1323,7 +1323,7 @@
   {
    "no": 51,
    "year": 2017,
-   "authors": "Bumjin Park, Jaehyoung Park, Yujun Shin, Chanjun Park, Jonghyeon Jeong, Kyung Sub Lee, Seungyoung Ahn, and Il Song Han",
+   "authors": "Bumjin Park, Jaehyoung Park, Yujun Shin, Chanjun Park, Jonghyeon Jeong, Kyung Sub Lee, Seungyoung Ahn, Il Song Han",
    "title": "Wireless Charging System Using Soft Magnetic Composite for Unmanned Aerial Vehicle",
    "venue": "International Journal of Communications, vol. 2, Oct. 2017",
    "volume": "",
@@ -1335,8 +1335,8 @@
   {
    "no": 50,
    "year": 2017,
-   "authors": "Dongwook Kim, Karam Hwang, Jaehyoung Park, Hyun Ho Park, and Seungyoung Ahn",
-   "title": "Miniaturization of Implantable Micro-Robot Propulsion Using a Wireless Power Transfer System",
+   "authors": "Dongwook Kim, Karam Hwang, Jaehyoung Park, Hyun Ho Park, Seungyoung Ahn",
+   "title": "Miniaturization of Implantable Micro-robot Propulsion Using Wireless Power Transfer System",
    "venue": "Micromachines, vol. 8, no. 9, Sep. 2017",
    "volume": "",
    "issue": "",
@@ -1347,7 +1347,7 @@
   {
    "no": 49,
    "year": 2017,
-   "authors": "Myunghoi Kim and Seungyoung Ahn",
+   "authors": "Myunghoi Kim, Seungyoung Ahn",
    "title": "A Compact and Multi-Stack Electromagnetic Bandgap Structure for Gigahertz Noise Suppression in Multilayer Printed Circuit Boards",
    "venue": "Applied Sciences, vol. 7, no. 8, 804, Aug. 2017",
    "volume": "",
@@ -1359,7 +1359,7 @@
   {
    "no": 48,
    "year": 2017,
-   "authors": "Hyun Ho Park, Jong Hwa Kwon, and Seungyoung Ahn",
+   "authors": "Hyun Ho Park, Jong Hwa Kwon, Seungyoung Ahn",
    "title": "A Simple Equivalent Circuit Model for Shielding Analysis of Magnetic Sheets Based on Microstrip Line Measurement",
    "venue": "IEEE Transactions on Magnetics, vol. 53, no. 6, pp. 1-4, Jun. 2017",
    "volume": "",
@@ -1371,7 +1371,7 @@
   {
    "no": 47,
    "year": 2017,
-   "authors": "Dongwook Kim, Karam Hwang, Jaehyoung Park, Hyun Ho Park, and Seungyoung Ahn",
+   "authors": "Dongwook Kim, Karam Hwang, Jaehyoung Park, Hyun Ho Park, Seungyoung Ahn",
    "title": "High Efficiency Wireless Power and Force Transfer for a Micro-robot using a Multi-axis AC/DC Magnetic Coil",
    "venue": "IEEE Trans. on Magnetics, vol. 53, no. 6, Jun. 2017",
    "volume": "",
@@ -1395,7 +1395,7 @@
   {
    "no": 45,
    "year": 2016,
-   "authors": "Seung Beop Lee, Seungyoung Ahn, and In Gwun Jang",
+   "authors": "Seung Beop Lee, Seungyoung Ahn, In Gwun Jang",
    "title": "Simulation-Based Feasibility Study on the Wireless Charging Railway System with a Ferriteless Primary Module",
    "venue": "IEEE Transactions on Vehicular Technology, Vol. 66, no. 2, pp. 1004-1010, Feb, 2017",
    "volume": "",
@@ -1407,7 +1407,7 @@
   {
    "no": 44,
    "year": 2017,
-   "authors": "Jaehyoung Park, Dongwook Kim, Hyun Ho Park, Jong Hwa Kwon, Sang Il Kwak, and Seungyoung Ahn",
+   "authors": "Jaehyoung Park, Dongwook Kim, Hyun Ho Park, Jong Hwa Kwon, Sang Il Kwak, Seungyoung Ahn",
    "title": "A Resonant Reactive Shielding for Planar Wireless Power Transfer System in Smart Phone Application",
    "venue": "IEEE Transactions on Electromagnetic Compatibility, vol. 59, no. 2, pp. 695-703, Jan. 2017",
    "volume": "",
@@ -1419,7 +1419,7 @@
   {
    "no": 43,
    "year": 2016,
-   "authors": "Hyun Ho Park, Jong Hwa Kwon, Sang Il Kwak, and Seungyoung Ahn",
+   "authors": "Hyun Ho Park, Jong Hwa Kwon, Sang Il Kwak, Seungyoung Ahn",
    "title": "Electromagnetic Shielding Analysis of Multiple Slits on a Metal Plate Coated with a Ferrite Sheet",
    "venue": "IEEE Transactions on Electromagnetic Compatibility, vol. 58, no. 5, pp. 1448-1455, Oct. 2016",
    "volume": "",
@@ -1431,7 +1431,7 @@
   {
    "no": 42,
    "year": 2016,
-   "authors": "Chiuk Song, Hongseok Kim, Daniel H. Jung, Jonghoon J. Kim, Sunkyu Kong, Jiseong Kim, Seungyoung Ahn, Jonghoon Kim, and Joungho Kim",
+   "authors": "Chiuk Song, Hongseok Kim, Daniel H. Jung, Jonghoon J. Kim, Sunkyu Kong, Jiseong Kim, Seungyoung Ahn, Jonghoon Kim, Joungho Kim",
    "title": "Low EMF and EMI Design of Tightly-coupled Handheld Resonant Magnetic Field (HH-RMF) Charger for Automotive Battery Charging",
    "venue": "IEEE Transactions on Electromagnetic Compatibility, vol. 58, no. 4, pp. 1194-1209, Aug. 2016",
    "volume": "",
@@ -1443,7 +1443,7 @@
   {
    "no": 41,
    "year": 2016,
-   "authors": "Kibeom Kim, Karam Hwang, and Seungyoung Ahn",
+   "authors": "Kibeom Kim, Karam Hwang, Seungyoung Ahn",
    "title": "An Improved 100 GHz Equivalent Circuit Model of a Through Silicon Via with Substrate Current Loop",
    "venue": "IEEE Microwave and Wireless Components Letters, vol. 26, no. 6, pp. 425-427, Jun. 2016",
    "volume": "",
@@ -1455,7 +1455,7 @@
   {
    "no": 40,
    "year": 2016,
-   "authors": "Suna Choi, Seungkeun Park, and Seungyoung Ahn",
+   "authors": "Suna Choi, Seungkeun Park, Seungyoung Ahn",
    "title": "Impact of Discovery Reference Signals in LTE Small Cell eNB on Audio Devices",
    "venue": "Electronics letters, 2pp, Mar. 2016",
    "volume": "",
@@ -1467,7 +1467,7 @@
   {
    "no": 39,
    "year": 2016,
-   "authors": "Hongseok Kim, Chiuk Song, Daniel H. Jung, Dong-Hyun Kim, Jonghoon Kim, Seungyoung Ahn, and Joungho Kim",
+   "authors": "Hongseok Kim, Chiuk Song, Daniel H. Jung, Dong-Hyun Kim, Jonghoon Kim, Seungyoung Ahn, Joungho Kim",
    "title": "Coil Design and Measurements of Automotive Magnetic Field Resonant Wireless Power Transfer System for High Efficiency and Low EMF/EMI",
    "venue": "IEEE Transactions on Microwave Theory and Techniques, vol. 64, no. 2, pp. 383-400, Feb. 2016",
    "volume": "",
@@ -1479,7 +1479,7 @@
   {
    "no": 38,
    "year": 2016,
-   "authors": "Yeonje Cho, Jonghoon J. Kim, Dong-Hyun Kim, Seongsoo Lee, Hongseok Kim, Chiuk Song, Sunkyu Kong, Hyoungjun Kim, Seungyoung Ahn, and Joungho Kim",
+   "authors": "Yeonje Cho, Jonghoon J. Kim, Dong-Hyun Kim, Seongsoo Lee, Hongseok Kim, Chiuk Song, Sunkyu Kong, Hyoungjun Kim, Seungyoung Ahn, Joungho Kim",
    "title": "Thin PCB-Type Metamaterials for Improved Efficiency and Reduced EMF Leakage in Wireless Power Transfer Systems",
    "venue": "IEEE Transactions on Microwave Theory and Techniques, vol. 64, no. 2, pp. 353-364, Feb. 2016",
    "volume": "",
@@ -1491,7 +1491,7 @@
   {
    "no": 37,
    "year": 2015,
-   "authors": "Hwang, Karam, Park, Jaehyoung, Kim, Dongwook, Park, Hyun Ho, Kwon, Jong Hwa, Kwak, Sang Il",
+   "authors": "Karam Hwang, Jaehyoung Park, Dongwook Kim, Hyun Ho Park, Jong Hwa Kwon, Sang Il Kwak, Seungyoung Ahn",
    "title": "Autonomous Coil Alignment System Using Fuzzy Steering Control for Electric Vehicles with Dynamic Wireless Charging",
    "venue": "MATHEMATICAL PROBLEMS IN ENGINEERING",
    "volume": "",
@@ -1503,7 +1503,7 @@
   {
    "no": 36,
    "year": 2015,
-   "authors": "Park Jae-Hyoung, and Seung-Young Ahn",
+   "authors": "Park Jae-Hyoung, Seung-Young Ahn",
    "title": "Leakage magnetic field reduction for wireless power transfer system using shielding coil for railway",
    "venue": "IJAR 3.4 (2015): 265-269",
    "volume": "",
@@ -1527,7 +1527,7 @@
   {
    "no": 34,
    "year": 2015,
-   "authors": "Hyun Ho Park, Jong Hwa Kwon, Sang Il Kwak, and Seungyoung Ahn",
+   "authors": "Hyun Ho Park, Jong Hwa Kwon, Sang Il Kwak, Seungyoung Ahn",
    "title": "Effect of Air-Gap Between a Ferrite Plate and Metal Strips on Magnetic Shielding",
    "venue": "IEEE Transactions on Magnetics, Vol. 51, No. 11, Nov. 2015",
    "volume": "",
@@ -1539,7 +1539,7 @@
   {
    "no": 33,
    "year": 2015,
-   "authors": "Dongwook Kim, Jaehyoung Park, Hyun Ho Park, and Seungyoung Ahn",
+   "authors": "Dongwook Kim, Jaehyoung Park, Hyun Ho Park, Seungyoung Ahn",
    "title": "Generation of Magnetic Propulsion Force and Torque for Microrobot Using Wireless Power Transfer Coil",
    "venue": "IEEE Transactions on Magnetics, Vol. 51, No. 11, 8600104, Nov. 2015",
    "volume": "",
@@ -1551,7 +1551,7 @@
   {
    "no": 32,
    "year": 2015,
-   "authors": "Karam Hwang, Jaehyoung Park, Dongwook Kim, Hyun Ho Park, Jong Hwa Kwon, Sang Il Kwak, and Seungyoung Ahn",
+   "authors": "Karam Hwang, Jaehyoung Park, Dongwook Kim, Hyun Ho Park, Jong Hwa Kwon, Sang Il Kwak, Seungyoung Ahn",
    "title": "Autonomous Steering using Coil Alignment System for Electric Vehicles with Dynamic Wireless Charging",
    "venue": "Mathematical Problems in Engineering, Vol. 2015, 205285, Sep. 2015",
    "volume": "",
@@ -1563,7 +1563,7 @@
   {
    "no": 31,
    "year": 2015,
-   "authors": "Hyun-Ho Park, Jong Hwa Kwon, Sang Il Kwak, and Seungyoung Ahn",
+   "authors": "Hyun-Ho Park, Jong Hwa Kwon, Sang Il Kwak, Seungyoung Ahn",
    "title": "Magnetic Shielding Analysis of a Ferrite Plate with a Periodic Metal Strip",
    "venue": "IEEE Transactions on Magnetics, Vol. 51, No. 8, Article Number 7002408, Aug. 2015",
    "volume": "",
@@ -1587,8 +1587,8 @@
   {
    "no": 29,
    "year": 2015,
-   "authors": "Hyun-Ho Park, Jong Hwa Kwon, Sang Il Kwak, and Seungyoung Ahn",
-   "title": "Magnetic Shielding Analysis of a Multiply-Slotted Metal Plate Coated with a Ferrite Sheet in a Periodic Line Current SourceMagnetic Shielding Analysis of a Multiply-Slotted Metal Plate Coated with a Ferrite Sheet in a Periodic Line Current Source",
+   "authors": "Hyun-Ho Park, Jong Hwa Kwon, Sang Il Kwak, Seungyoung Ahn",
+   "title": "Magnetic Shielding Analysis of a Multiply-Slotted Metal Plate Coated with a Ferrite Sheet in a Periodic Line Current Source",
    "venue": "Journal of Magnetism and Magnetic Materials, Vol. 385, pp. 250-256, Jul. 2015",
    "volume": "",
    "issue": "",
@@ -1599,7 +1599,7 @@
   {
    "no": 28,
    "year": 2015,
-   "authors": "Seung Beop Lee, Seungyoung Ahn, and In Gwun Jang",
+   "authors": "Seung Beop Lee, Seungyoung Ahn, In Gwun Jang",
    "title": "Development of the Optimization Framework for Wireless Power Transfer Systems",
    "venue": "IEEE Transactions on Microwave Theory and Techniques, Vol. 63, No. 3, Apr. 2015",
    "volume": "",
@@ -1611,7 +1611,7 @@
   {
    "no": 27,
    "year": 2015,
-   "authors": "Hwansoo Moon, Sungkyu Kim, Hyun Ho Park, and Seungyoung Ahn",
+   "authors": "Hwansoo Moon, Sungkyu Kim, Hyun Ho Park, Seungyoung Ahn",
    "title": "Design of a Resonant Reactive Shield with Double Coils and a Phase Shifter for Wireless Charging of Electric Vehicles",
    "venue": "IEEE Transactions on Magnetics, vol. 51, no. 3, Apr. 2015",
    "volume": "",
@@ -1623,7 +1623,7 @@
   {
    "no": 26,
    "year": 2015,
-   "authors": "Hyun-Ho Park, Jong Hwa Kwon, Sang Il Kwak, and Seungyoung Ahn",
+   "authors": "Hyun-Ho Park, Jong Hwa Kwon, Sang Il Kwak, Seungyoung Ahn",
    "title": "Analysis of Quasistatic Magnetic Field Penetration into Multiple Slits in a Conducting Plane Loaded with a Ferrite Sheet",
    "venue": "IEEE Transactions on Electromagnetic Compatibility, vol. 57, no. 2, Apr. 2015",
    "volume": "",
@@ -1635,7 +1635,7 @@
   {
    "no": 25,
    "year": 2015,
-   "authors": "Joungho Kim and Seungyoung Ahn",
+   "authors": "Joungho Kim, Seungyoung Ahn",
    "title": "Guest Editorial: Mini-special Issue on 2014 IEEE Wireless Power Transfer Conference (WPTC 2014)",
    "venue": "IEEE Transactions on Microwave Theory and Techniques, vol. 63. No. 3. pp, 778-779, Mar. 2015",
    "volume": "",
@@ -1647,7 +1647,7 @@
   {
    "no": 24,
    "year": 2015,
-   "authors": "Dongwook Kim, Minho Kim, Jesung Yoo, Hyun-Ho Park, and Seungyoung Ahn",
+   "authors": "Dongwook Kim, Minho Kim, Jesung Yoo, Hyun-Ho Park, Seungyoung Ahn",
    "title": "Magnetic Resonant Wireless Power Transfer for Propulsion of Implantable Micro-robot",
    "venue": "Journal of Applied Physics, 117(17), 17E712, Jan. 2015",
    "volume": "",
@@ -1659,7 +1659,7 @@
   {
    "no": 23,
    "year": 2015,
-   "authors": "Tushar Batra, Erik Schaltz, and Seungyoung Ahn",
+   "authors": "Tushar Batra, Erik Schaltz, Seungyoung Ahn",
    "title": "Effect of Ferrite Addition above the Base Ferrite on the Coupling Factor of Wireless Power Transfer for Vehicle Applications",
    "venue": "Journal of Applied Physics, 117(17), 17D517-1, Jan. 2015",
    "volume": "",
@@ -1671,7 +1671,7 @@
   {
    "no": 22,
    "year": 2014,
-   "authors": "Jingook Kim, Jongjoo Lee, Seungyoung Ahn, and Jun Fan",
+   "authors": "Jingook Kim, Jongjoo Lee, Seungyoung Ahn, Jun Fan",
    "title": "Closed-Form Expressions for the Noise Voltage caused by a Burst Train of IC Switching Currents on a Power Distribution Network",
    "venue": "IEEE Transactions on Electromagnetic Compatibility, vol. 10, no. 4, pp. 1585-1597, Dec. 2014",
    "volume": "",
@@ -1683,7 +1683,7 @@
   {
    "no": 21,
    "year": 2014,
-   "authors": "Hyun Ho Park, Jong Hwa Kwon, and Seungyoung Ahn",
+   "authors": "Hyun Ho Park, Jong Hwa Kwon, Seungyoung Ahn",
    "title": "Magnetic Shielding Analysis of a Slit on a Conducting Plate Coated with a Ferrite Sheet: Transverse Incidence",
    "venue": "IEEE Transactions on Magnetics, Vol. 50, No. 9, Sep. 2014",
    "volume": "",
@@ -1695,7 +1695,7 @@
   {
    "no": 20,
    "year": 2014,
-   "authors": "Seonghwan Kim, Hyun Ho Park, Jonghoon Kim, Jiseong Kim, and Seungyoung Ahn",
+   "authors": "Seonghwan Kim, Hyun Ho Park, Jonghoon Kim, Jiseong Kim, Seungyoung Ahn",
    "title": "Design and Analysis of a Resonant Reactive Shield for a Wireless Power Electric Vehicle",
    "venue": "IEEE Transactions on Microwave Theory and Techniques, Vol. 62, No. 4, pp.1057-1066, Apr. 2014",
    "volume": "",
@@ -1707,7 +1707,7 @@
   {
    "no": 19,
    "year": 2014,
-   "authors": "Myunghoi Kim, Kyoungchoul Koo, Yujeong Shim, Chulsoon Hwang, Jun So Pak, Seungyoung Ahn, and Joungho Kim",
+   "authors": "Myunghoi Kim, Kyoungchoul Koo, Yujeong Shim, Chulsoon Hwang, Jun So Pak, Seungyoung Ahn, Joungho Kim",
    "title": "Vertical Stepped Impedance EBG (VSI-EBG) Structure for Wideband Suppression of Simultaneous Switching Noise in Multilayer PCBs",
    "venue": "IEEE Transactions on Electromagnetic Compatibility, Vol. 55, No. 2, pp. 307-314, Apr. 2014",
    "volume": "",
@@ -1719,7 +1719,7 @@
   {
    "no": 18,
    "year": 2014,
-   "authors": "Jaegue Shin, Seungyong Shin, Yangsu Kim, Seungyoung Ahn, Seokhwan Lee, Guho Jung, Boyune Song, Seongjeub Jeon, and Dong Ho Cho",
+   "authors": "Jaegue Shin, Seungyong Shin, Yangsu Kim, Seungyoung Ahn, Seokhwan Lee, Guho Jung, Boyune Song, Seongjeub Jeon, Dong Ho Cho",
    "title": "Design and Implementation of a Shaped Magnetic Resonance Based Wireless Power Transfer System for Roadway-Powered Moving Electric Vehicles",
    "venue": "IEEE Transactions on Industrial Electronics, Vol. 61, No. 3, pp. 1179-1192, Mar. 2014",
    "volume": "",
@@ -1731,7 +1731,7 @@
   {
    "no": 17,
    "year": 2014,
-   "authors": "Seungyoung Ahn, Chulsoon Hwang, and Hyun Ho Park",
+   "authors": "Seungyoung Ahn, Chulsoon Hwang, Hyun Ho Park",
    "title": "Optimized shield design for reduction of EMF from wireless power transfer systems",
    "venue": "IEICE Electronics Express, Vol. 11, No. 2, pp. 1-9, Feb. 2014",
    "volume": "",
@@ -1755,7 +1755,7 @@
   {
    "no": 15,
    "year": 2014,
-   "authors": "Minchul Shin, Myunghoi Kim, Jiseong Kim, Joungho Kim, and Seungyoung Ahn",
+   "authors": "Minchul Shin, Myunghoi Kim, Jiseong Kim, Joungho Kim, Seungyoung Ahn",
    "title": "Small-size, Low-cost, Wideband, Continuous-time Linear Passive Equalizer with an Embedded Cavity Structure on a High-Speed Digital Channel",
    "venue": "IEEE Transactions on Advanced Packaging, Vol. 4, No. 1, pp. 94-99, Jan. 2014",
    "volume": "",
@@ -1767,7 +1767,7 @@
   {
    "no": 14,
    "year": 2013,
-   "authors": "Jiseong Kim, Jonghoon Kim, Sunkyu Kong, Hongseok Kim, In-Soo Suh, Nam Pyo Suh, Dong-Ho Cho, Joungho Kim, and Seungyoung Ahn",
+   "authors": "Jiseong Kim, Jonghoon Kim, Sunkyu Kong, Hongseok Kim, In-Soo Suh, Nam Pyo Suh, Dong-Ho Cho, Joungho Kim, Seungyoung Ahn",
    "title": "Coil Design and Shielding Methods for a Magnetic Resonant Wireless Power Transfer System",
    "venue": "Proceedings of the IEEE, Vol. 101, No. 6, pp. 1332-1342, Jun. 2013",
    "volume": "",
@@ -1779,7 +1779,7 @@
   {
    "no": 13,
    "year": 2013,
-   "authors": "Seungyoung Ahn, Nam Pyo Suh, and Dong-Ho Cho",
+   "authors": "Seungyoung Ahn, Nam Pyo Suh, Dong-Ho Cho",
    "title": "Charging up the road",
    "venue": "IEEE Spectrum, pp. 48-54, Apr. 2013",
    "volume": "",
@@ -1791,8 +1791,8 @@
   {
    "no": 12,
    "year": 2013,
-   "authors": "Yang-bae Chun, Ki-won Hwang, Nam Kim, and Seung-young Ahn",
-   "title": "Multi-Sectional Coil Design for Wireless Power Transfe",
+   "authors": "Yang-bae Chun, Ki-won Hwang, Nam Kim, Seung-young Ahn",
+   "title": "Multi-Sectional Coil Design for Wireless Power Transfer",
    "venue": "International Journal of Advanced Railway, Vol. 1, No. 2, pp. 41-44, Oct. 2013",
    "volume": "",
    "issue": "",
@@ -1803,7 +1803,7 @@
   {
    "no": 11,
    "year": 2012,
-   "authors": "Kiwon Hwang, Seonghwan Kim, Seongkyu Kim, Yangbae Chun, and Seungyoung Ahn",
+   "authors": "Kiwon Hwang, Seonghwan Kim, Seongkyu Kim, Yangbae Chun, Seungyoung Ahn",
    "title": "Design of Wireless Power Transfer System for Railway Application",
    "venue": "IJAR 5.4 (2012): 167-174",
    "volume": "",
@@ -1815,7 +1815,7 @@
   {
    "no": 10,
    "year": 2011,
-   "authors": "Seungyoung Ahn, Yangbae Chun, Dong-Ho Cho, and Joungho Kim",
+   "authors": "Seungyoung Ahn, Yangbae Chun, Dong-Ho Cho, Joungho Kim",
    "title": "Wireless Power Transfer Technology in On-Line Electric Vehicle",
    "venue": "Journal of Electromagnetic Engineering and Science, vol. 11, no. 3, pp. 174-182, Sep. 2011",
    "volume": "",
@@ -1827,7 +1827,7 @@
   {
    "no": 9,
    "year": 2011,
-   "authors": "Jonghoon Kim, Hongseok Kim, In-Myoung Kim, Young-Il Kim, Seungyoung Ahn, Jiseong Kim, and Joungho Kim",
+   "authors": "Jonghoon Kim, Hongseok Kim, In-Myoung Kim, Young-Il Kim, Seungyoung Ahn, Jiseong Kim, Joungho Kim",
    "title": "Reduction of Electromagnetic Field from Wireless Power Transfer Using a Series-Parallel Resonance Circuit Topology",
    "venue": "Journal of Electromagnetic Engineering and Science, vol. 11, no. 3, pp. 166-173, Sep. 2011",
    "volume": "",
@@ -1839,7 +1839,7 @@
   {
    "no": 8,
    "year": 2011,
-   "authors": "Jeonghyeon Cho, Eakhwan Song, Heegon Kim, Seungyoung Ahn, Jun So Pak, Jiseong Kim, and Joungho Kim",
+   "authors": "Jeonghyeon Cho, Eakhwan Song, Heegon Kim, Seungyoung Ahn, Jun So Pak, Jiseong Kim, Joungho Kim",
    "title": "Mixed-mode ABCD Parameters: Theory and Application to Signal Integrity Analysis of PCB-level Differential Interconnects",
    "venue": "IEEE Transactions on Electromagnetic Compatibility, vol.53, no.3, pp. 814-822, Aug. 2011",
    "volume": "",
@@ -1851,8 +1851,8 @@
   {
    "no": 7,
    "year": 2011,
-   "authors": "Hyun Ho Park and Seungyoung Ahn",
-   "title": "Mitigation of noise coupling on RF cable using electromagnetic bandgap structures,",
+   "authors": "Hyun Ho Park, Seungyoung Ahn",
+   "title": "Mitigation of noise coupling on RF cable using electromagnetic bandgap structures",
    "venue": "Electronics Letters, Vol. 47, No. 15, pp. 849-850, Jul. 2011",
    "volume": "",
    "issue": "",
@@ -1863,7 +1863,7 @@
   {
    "no": 6,
    "year": 2011,
-   "authors": "Jun So Park, Joohee Kim, Jonghyun Cho, Kiyeong Kim, Taigon Song, Seungyoung Ahn, Junho Lee, Hyungdong Lee, Kunwoo Park, and Joungho Kim",
+   "authors": "Jun So Park, Joohee Kim, Jonghyun Cho, Kiyeong Kim, Taigon Song, Seungyoung Ahn, Junho Lee, Hyungdong Lee, Kunwoo Park, Joungho Kim",
    "title": "PDN Impedance Modeling and Analysis of 3D TSV IC by Using Proposed P/G TSV Array Model Based on Separated P/G TSV and Chip-PDN Models",
    "venue": "IEEE Transactions on CPMT, vol. 1 no. 2, pp. 208-219, Feb. 2011",
    "volume": "",
@@ -1875,7 +1875,7 @@
   {
    "no": 5,
    "year": 2010,
-   "authors": "Junho Lee, Seungyoung Ahn, Woon-Seong Kwon, Kyung-Wook Paik, and Joungho Kim",
+   "authors": "Junho Lee, Seungyoung Ahn, Woon-Seong Kwon, Kyung-Wook Paik, Joungho Kim",
    "title": "Microwave Frequency Model of FPBGA Solder Ball Extracted from S-Parameter Measurement",
    "venue": "Transactions on IEICE, Vol. E87-C, No. 9, September 2004",
    "volume": "",
@@ -1887,7 +1887,7 @@
   {
    "no": 4,
    "year": 2010,
-   "authors": "Seungyoung Ahn, Junho Lee, Junwoo Lee, Jonghoon Kim, Woonghwan Ryu, Young-Soo Kim, Byung-Hun Kum, Hyun-Seok Choi, Chong K. Yoon, and Joungho Kim",
+   "authors": "Seungyoung Ahn, Junho Lee, Junwoo Lee, Jonghoon Kim, Woonghwan Ryu, Young-Soo Kim, Byung-Hun Kum, Hyun-Seok Choi, Chong K. Yoon, Joungho Kim",
    "title": "Over GHz Electrical Circuit Model of a High-Density Multiple Line Grid Array (MLGA) Package",
    "venue": "IEEE Transactions On Advanced Packaging, Volume 26, Issue 1, February 2003, pp. 90-98",
    "volume": "",
@@ -1899,7 +1899,7 @@
   {
    "no": 3,
    "year": 2010,
-   "authors": "Woonghwan Ryu, Myung-Jin Yim, Seungyoung Ahn, Junho Lee, Woopoung Kim, Kyung-Wook Paik, and Joungho Kim",
+   "authors": "Woonghwan Ryu, Myung-Jin Yim, Seungyoung Ahn, Junho Lee, Woopoung Kim, Kyung-Wook Paik, Joungho Kim",
    "title": "High-Frequency SPICE Model of Anisotropic Conductive Film Flip-Chip Interconnections Based on a Genetic Algorithm",
    "venue": "IEEE Transaction on Components and Packaging Technologies, Vol. 23, Issue.3, pp. 542-545, Sep. 2000",
    "volume": "",
@@ -1911,7 +1911,7 @@
   {
    "no": 2,
    "year": 2010,
-   "authors": "Woonghwan Ryu, Junwoo Lee, Hyungsoo Kim, Seungyoung Ahn, Namhoon Kim, Baekkyu Choi, Donggun Kam, and Joungho Kim",
+   "authors": "Woonghwan Ryu, Junwoo Lee, Hyungsoo Kim, Seungyoung Ahn, Namhoon Kim, Baekkyu Choi, Donggun Kam, Joungho Kim",
    "title": "RF Interconnect for Multi-Gbit/sec Board-Level Clocck Distribution",
    "venue": "IEEE Transactions on Advanced Packaging, Vol. 23, Issue. 3, pp. 398-407, Aug. 2000",
    "volume": "",
@@ -1923,7 +1923,7 @@
   {
    "no": 1,
    "year": 2010,
-   "authors": "Myung Jin Yim, Woonghwan Ryu, Young-Doo Jeon, Junho Lee, Seungyoung Ahn, Joungho Kim, and Kyung-Wook Paik",
+   "authors": "Myung Jin Yim, Woonghwan Ryu, Young-Doo Jeon, Junho Lee, Seungyoung Ahn, Joungho Kim, Kyung-Wook Paik",
    "title": "Microwave Model of ACF Flip-Chip Interconnections for High-Frequency Application",
    "venue": "IEEE Transactions on CPT, Vol. 22, Issue 4, pp.575-581, Dec. 1999",
    "volume": "",
@@ -1949,7 +1949,7 @@
   {
    "no": 7,
    "year": 2024,
-   "authors": "Jaewon Rhee, Sanguk Lee, Jangyong Ahn, Hongseok Kim, Jiseong Kim and Seungyoung Ahn",
+   "authors": "Jaewon Rhee, Sanguk Lee, Jangyong Ahn, Hongseok Kim, Jiseong Kim, Seungyoung Ahn",
    "title": "A Study on Automotive Passive EMI Filter Modeling Method for Conducted Emission Prediction",
    "venue": "The Journal of Korean Institute of Electromagnetic Engineering and Science",
    "volume": "35",
@@ -1985,8 +1985,8 @@
   {
    "no": 4,
    "year": 2020,
-   "authors": "Jangyong Ahn, Seon-Eui Hong, Hyung-Do Choi, and Seungyoung Ahn",
-   "title": "Numerical Analysis of Human Exposure to Nonuniform Electromagnetic Field from Low-Frequency Wireless Power Transfer Systems,",
+   "authors": "Jangyong Ahn, Seon-Eui Hong, Hyung-Do Choi, Seungyoung Ahn",
+   "title": "Numerical Analysis of Human Exposure to Nonuniform Electromagnetic Field from Low-Frequency Wireless Power Transfer Systems",
    "venue": "The Journal of Korean Institute of Electromagnetic Engineering and Science,",
    "volume": "",
    "issue": "",
@@ -2009,7 +2009,7 @@
   {
    "no": 2,
    "year": 2017,
-   "authors": "Yujun Shin, Jaehyoung Park, Jonghoon Kim, Byunggi Kwon, Heehyun Eun and Seungyoung Ahn",
+   "authors": "Yujun Shin, Jaehyoung Park, Jonghoon Kim, Byunggi Kwon, Heehyun Eun, Seungyoung Ahn",
    "title": "Application of Wireless Power Transmission Technology to Contactless Umbilical Connector of Unmanned Vehicle",
    "venue": "THE JOURNAL OF KOREAN INSTITUTE OF ELECTROMAGNETIC ENGINEERING AND SCIENCE",
    "volume": "",
@@ -2055,7 +2055,7 @@
   {
    "no": 185,
    "year": 2026,
-   "authors": "Seunghun Ryu, Seonghi Lee, Sanguk Lee, Hyunwoo Kim, Dongryul Park, Jinwook Lee, Seokbeom Yong, Sangsub Song and Seungyoung Ahn",
+   "authors": "Seunghun Ryu, Seonghi Lee, Sanguk Lee, Hyunwoo Kim, Dongryul Park, Jinwook Lee, Seokbeom Yong, Sangsub Song, Seungyoung Ahn",
    "title": "Holistic Optimization of Package Substrates in Multiple Power Domain 3D-ICs using Hierarchical Reinforcement Learning",
    "venue": "EMCSIPI 2026",
    "date": "",
@@ -2105,7 +2105,7 @@
   {
    "no": 180,
    "year": 2026,
-   "authors": "Kangmin Choi, Jaewon Rhee, Changmin Lee, Hyunsoo Lee, and Seungyoung Ahn",
+   "authors": "Kangmin Choi, Jaewon Rhee, Changmin Lee, Hyunsoo Lee, Seungyoung Ahn",
    "title": "Impedance-Based Prediction of Common-Mode Current Without LISN for Wireless Power Transfer Systems",
    "venue": "WPTCE 2026",
    "date": "2026.09.22",
@@ -2115,7 +2115,7 @@
   {
    "no": 179,
    "year": 2026,
-   "authors": "Youbin Jun, Sungryul Huh, Jiseong Kim, Jail-Koo, Hyoungseon Ryu, Okhyun Jeong and Seungyoung Ahn",
+   "authors": "Youbin Jun, Sungryul Huh, Jiseong Kim, Jail-Koo, Hyoungseon Ryu, Okhyun Jeong, Seungyoung Ahn",
    "title": "Analyzing the Impact of Magnetic Energy Harvesters on Power Quality in Underground Cable System",
    "venue": "WPTCE 2026",
    "date": "2026.09.22",
@@ -2155,7 +2155,7 @@
   {
    "no": 175,
    "year": 2026,
-   "authors": "Hyunwoo Kim",
+   "authors": "Hyunwoo Kim, Sanguk Lee, Seunghun Ryu, Jinwook Lee, Jongwook Kim, Minsoon Hwang, Jaekwan Kwon, Dongsop Lee, Jiseong Kim, Seungyoung Ahn",
    "title": "Power/Ground Noise Characterization and Mitigation in Fully Integrated Voltage Regulator (FIVR)-based UFS System with Embedded Inductor",
    "venue": "APEMC 2026",
    "date": "",
@@ -2185,7 +2185,7 @@
   {
    "no": 172,
    "year": 2025,
-   "authors": "Jinwook Lee, Seunghun Ryu, Jaewon Rhee, Seungmin Ha, Seonghi Lee, Hyunwoo Kim, Sanguk Lee, Seungyoung Ahn and Jiseong Kim",
+   "authors": "Jinwook Lee, Seunghun Ryu, Jaewon Rhee, Seungmin Ha, Seonghi Lee, Hyunwoo Kim, Sanguk Lee, Seungyoung Ahn, Jiseong Kim",
    "title": "Design of a Hybrid Common-Mode Filter Based on Electromagnetic Bandgap and Defected Ground Structure for Wideband Noise Suppression",
    "venue": "2025 IEEE EDAPS",
    "date": "2025-12-17",
@@ -2195,7 +2195,7 @@
   {
    "no": 171,
    "year": 2025,
-   "authors": "Seunghun Ryu, Seonghi Lee, Dongryul Park, Sanguk Lee, Hyunwoo Kim, Jinwook Lee, Dongkyun Kim, Seokbeom Yong, Sangsub Song, Jiseong Kim and Seungyoung Ahn",
+   "authors": "Seunghun Ryu, Seonghi Lee, Dongryul Park, Sanguk Lee, Hyunwoo Kim, Jinwook Lee, Dongkyun Kim, Seokbeom Yong, Sangsub Song, Jiseong Kim, Seungyoung Ahn",
    "title": "Hierarchical Reinforcement Learning-based Co-Optimization of Package Substrate Design for Multiple Power Domain 3D-ICs",
    "venue": "2025 IEEE EDAPS",
    "date": "2025-12-17",
@@ -2205,7 +2205,7 @@
   {
    "no": 170,
    "year": 2025,
-   "authors": "Seonghi Lee, Dongryul Park, Sanguk Lee, Seunghun Ryu, Hyunwoo Kim, Hyunsik Kim, Duksoo Kim, and Seungyoung Ahn",
+   "authors": "Seonghi Lee, Dongryul Park, Sanguk Lee, Seunghun Ryu, Hyunwoo Kim, Hyunsik Kim, Duksoo Kim, Seungyoung Ahn",
    "title": "A Novel Reflection Wave Decomposition Method Using Voltage-Controlled Voltage Source (VCVS) for Signal Integrity Analysis",
    "venue": "2025 APMC",
    "date": "2025-12-03",
@@ -2215,7 +2215,7 @@
   {
    "no": 169,
    "year": 2025,
-   "authors": "Sanguk Lee, Jaewon Rhee, Seunghun Ryu, Seonghi Lee, Hyunwoo Kim, Hongseok Kim and Seungyoung Ahn",
+   "authors": "Sanguk Lee, Jaewon Rhee, Seunghun Ryu, Seonghi Lee, Hyunwoo Kim, Hongseok Kim, Seungyoung Ahn",
    "title": "A Method for Estimating Impedance of Floating Electrode Multi-layered Ceramic Capacitors",
    "venue": "APMC 2025",
    "date": "2025-12-03",
@@ -2225,7 +2225,7 @@
   {
    "no": 168,
    "year": 2025,
-   "authors": "Jaewon Rhee, Sanguk Lee, Seungmin Ha, Hongseok Kim and Jiseong Kim, Dongil Shin, Semin Woo, Seokhyeon Son, Seungyoung Ahn",
+   "authors": "Jaewon Rhee, Sanguk Lee, Seungmin Ha, Hongseok Kim, Jiseong Kim, Dongil Shin, Semin Woo, Seokhyeon Son, Seungyoung Ahn",
    "title": "A Study on the Noise Source Analysis of Capacitance Differences Between Single IGBT and Module for Automotive Power Systems",
    "venue": "APMC 2025",
    "date": "2025-12-03",
@@ -2245,7 +2245,7 @@
   {
    "no": 166,
    "year": 2025,
-   "authors": "Pilhoo Jeong, Sungryul Huh, Hyunsoo Lee, Youbin Jun, and Seungyoung Ahn",
+   "authors": "Pilhoo Jeong, Sungryul Huh, Hyunsoo Lee, Youbin Jun, Seungyoung Ahn",
    "title": "Magnetic energy harvesting from railway catenary using capacitor for enhanced output power",
    "venue": "2025 ICART",
    "date": "2025-10-29",
@@ -2255,7 +2255,7 @@
   {
    "no": 165,
    "year": 2025,
-   "authors": "Sungryul Huh, Seongho Woo, Hyunsoo Lee, Seungmin Ha, and Seungyoung Ahn",
+   "authors": "Sungryul Huh, Seongho Woo, Hyunsoo Lee, Seungmin Ha, Seungyoung Ahn",
    "title": "Design of an LCC-s Wireless Power Transfer System for Sea Water with Eddy Current Loss",
    "venue": "2025 ISAP",
    "date": "2025-10-30",
@@ -2345,7 +2345,7 @@
   {
    "no": 156,
    "year": 2025,
-   "authors": "Seongho Woo, Yujun Shin, Sungryul Huh, Hyunsoo Lee, and Seungyoung Ahn",
+   "authors": "Seongho Woo, Yujun Shin, Sungryul Huh, Hyunsoo Lee, Seungyoung Ahn",
    "title": "A New Perspective on Resonant Circuit Design to Minimize EMF in Wireless Power Transfer Systems for Electric Vehicles",
    "venue": "WPTCE 2025, June 4, 2025",
    "date": "",
@@ -2355,7 +2355,7 @@
   {
    "no": 155,
    "year": 2025,
-   "authors": "Sungryul Huh, Seongho Woo, Hyunsoo Lee, and Seungyoung Ahn",
+   "authors": "Sungryul Huh, Seongho Woo, Hyunsoo Lee, Seungyoung Ahn",
    "title": "Design of Wireless Charing System for 300W Class Underwater Robots with a 2-Stage Converter for Robustness Against Misalignment",
    "venue": "WPTCE 2025",
    "date": "",
@@ -2365,7 +2365,7 @@
   {
    "no": 154,
    "year": 2025,
-   "authors": "Hyunsoo Lee, Seongho Woo, Sungryul Huh, Sanguk Lee, Jaewon Rhee, Changmin Lee, and Seungyoung Ahn",
+   "authors": "Hyunsoo Lee, Seongho Woo, Sungryul Huh, Sanguk Lee, Jaewon Rhee, Changmin Lee, Seungyoung Ahn",
    "title": "Harmonic Current Control Method for Selective EMI Reduction in Electric Vehicle Wireless Power Transfer System",
    "venue": "EVTeC 2025",
    "date": "",
@@ -2375,7 +2375,7 @@
   {
    "no": 153,
    "year": 2025,
-   "authors": "Hyunsoo Lee, Seongho Woo, Sungryul Huh, Youbin Jun, Seungmin Ha, Kangmin Choi, Jinhwang Jang, Seunghun Baek, and Seungyoung Ahn",
+   "authors": "Hyunsoo Lee, Seongho Woo, Sungryul Huh, Youbin Jun, Seungmin Ha, Kangmin Choi, Jinhwang Jang, Seunghun Baek, Seungyoung Ahn",
    "title": "Human-Safe Wireless Power Transfer System for Tabletop TV with Hybrid EMF Reduction Methods",
    "venue": "WPTCE 2025",
    "date": "",
@@ -2385,7 +2385,7 @@
   {
    "no": 152,
    "year": 2025,
-   "authors": "Jaewon Rhee, Sanguk Lee, Changmin Lee, Hyunsoo Lee, Hongseok Kim, Jiseong Kim and Seungyoung Ahn",
+   "authors": "Jaewon Rhee, Sanguk Lee, Changmin Lee, Hyunsoo Lee, Hongseok Kim, Jiseong Kim, Seungyoung Ahn",
    "title": "A Capacitance Measurement Method for Power Modules in a Half-Bridge Topology for Automotive Applications",
    "venue": "EVTeC 2025",
    "date": "",
@@ -2395,7 +2395,7 @@
   {
    "no": 151,
    "year": 2025,
-   "authors": "Dongkyun Kim, Seonghi Lee, Dongryul Park, Seunghun Ryu, Sanguk Lee, Hyunwoo Kim, Jinwook Lee, and Seungyoung Ahn",
+   "authors": "Dongkyun Kim, Seonghi Lee, Dongryul Park, Seunghun Ryu, Sanguk Lee, Hyunwoo Kim, Jinwook Lee, Seungyoung Ahn",
    "title": "Signal Integrity Analysis and Design of Branch Structure Wire-bonding for Low Power Double Data Rate (LPDDR)",
    "venue": "APEMC 2025",
    "date": "",
@@ -2405,7 +2405,7 @@
   {
    "no": 150,
    "year": 2025,
-   "authors": "Seonghi Lee, Seunghun Ryu, Dongryul Park, Seongho Woo, Sanguk Lee, Hyunwoo Kim, Jinwook Lee, Dongkyun Kim, Seokbeom Yong, Sangsub Song and Seungyoung Ahn",
+   "authors": "Seonghi Lee, Seunghun Ryu, Dongryul Park, Seongho Woo, Sanguk Lee, Hyunwoo Kim, Jinwook Lee, Dongkyun Kim, Seokbeom Yong, Sangsub Song, Seungyoung Ahn",
    "title": "Enhanced Modeling Method of Package Power Distribution Network (PDN) for Multiple Power Domain 3D-ICs",
    "venue": "APEMC 2025",
    "date": "",
@@ -2415,7 +2415,7 @@
   {
    "no": 149,
    "year": 2025,
-   "authors": "Hyunwoo Kim, Changmin Lee, Seunghun Ryu, Seonghi Lee, Sanguk Lee, Dongryul Park, Jinwook Lee, Dongkyun Kim",
+   "authors": "Hyunwoo Kim, Changmin Lee, Seunghun Ryu, Seonghi Lee, Sanguk Lee, Dongryul Park, Jinwook Lee, Dongkyun Kim, Seungyoung Ahn",
    "title": "Design Methodology of Meshed Ground Plane for SI Enhancement in High-Performance Computing Systems",
    "venue": "APEMC 2025",
    "date": "",
@@ -2425,7 +2425,7 @@
   {
    "no": 148,
    "year": 2025,
-   "authors": "seonghi Lee, Seongho Woo, Seunghun Ryu, Sanguk Lee, Hyunwoo Kim, Jinwook Lee, Dongkyun Kin, Jiseong Kim and Seungyoung Ahn",
+   "authors": "Seonghi Lee, Seongho Woo, Seunghun Ryu, Sanguk Lee, Hyunwoo Kim, Jinwook Lee, Dongkyun Kim, Jiseong Kim, Seungyoung Ahn",
    "title": "A Novel Termination Resistance-Controlled Passive Equalization Method for Signal Integrity Enhancement in High-Speed Channel",
    "venue": "SPI 2025 - 29th IEEE Workshop on Signal and Power Integrity",
    "date": "",
@@ -2435,7 +2435,7 @@
   {
    "no": 147,
    "year": 2025,
-   "authors": "Seunghun Ryu, Dongryul Park, Seonghi Lee, Hyunwoong Kim, Sanguk Lee, Hyunwoo Kim, Seongho Woo, Changmin Lee, Jaewon Rhee, Seokbeom Yong, Sangsub Song, Jiseong Kim and Seungyoung Ahn",
+   "authors": "Seunghun Ryu, Dongryul Park, Seonghi Lee, Hyunwoong Kim, Sanguk Lee, Hyunwoo Kim, Seongho Woo, Changmin Lee, Jaewon Rhee, Seokbeom Yong, Sangsub Song, Jiseong Kim, Seungyoung Ahn",
    "title": "Deep Reinforcement Learning Based Design Optimization of Power/Ground Ball Map in BGA Package in 3D-ICs Considering Multiple Power Domain Environments",
    "venue": "DesignCon 2025",
    "date": "",
@@ -2445,7 +2445,7 @@
   {
    "no": 146,
    "year": 2024,
-   "authors": "Sungryul Huh, Seongho Woo, Hyunsoo Lee, Jaewon Rhee and Seungyoung Ahn",
+   "authors": "Sungryul Huh, Seongho Woo, Hyunsoo Lee, Jaewon Rhee, Seungyoung Ahn",
    "title": "Design of a Wireless Charging System for a 300W-Class Drone Operating in Flowing Water",
    "venue": "2024 Asian Wireless Power Transfer Workshop",
    "date": "",
@@ -2455,7 +2455,7 @@
   {
    "no": 145,
    "year": 2024,
-   "authors": "Seongho Woo, Seongho Woo, Sungryul Huh, Hyunsoo Lee, Jaewon Rhee, Sanguk Lee, and Seungyoung Ahn",
+   "authors": "Seongho Woo, Sungryul Huh, Hyunsoo Lee, Jaewon Rhee, Sanguk Lee, Seungyoung Ahn",
    "title": "Frequency Selective Cancellation Method of Harmonic Field for LCC-LCC Wireless Power Transfer Systems",
    "venue": "2024 Asian Wireless Power Transfer Workshop",
    "date": "",
@@ -2465,7 +2465,7 @@
   {
    "no": 144,
    "year": 2024,
-   "authors": "Jaewon Rhee, Seongho Woo, Changmin Lee, Sungryul Huh and Seungyoung Ahn",
+   "authors": "Jaewon Rhee, Seongho Woo, Changmin Lee, Sungryul Huh, Seungyoung Ahn",
    "title": "A Method for Selecting Ferrite Permeability for Efficient Wireless Power Transfer System Design",
    "venue": "2024 Asian Wireless Power Transfer Workshop",
    "date": "",
@@ -2475,7 +2475,7 @@
   {
    "no": 143,
    "year": 2024,
-   "authors": "Youbin Jun, Sanguk Lee, Jaewon Rhee, Changmin Lee, Seongho Woo and Seungyoung Ahn",
+   "authors": "Youbin Jun, Sanguk Lee, Jaewon Rhee, Changmin Lee, Seongho Woo, Seungyoung Ahn",
    "title": "Robust Transmitting Coil Design for Wireless Power Transfer System to Mitigate Input Voltage Variations",
    "venue": "2024 IEEE International Symposium On Antennas And Propagation (ISAP)",
    "date": "",
@@ -2485,7 +2485,7 @@
   {
    "no": 142,
    "year": 2024,
-   "authors": "Hyunwoo Kim, Dongryul Park, Seunghun Ryu, Seonghi Lee, Sanguk Lee, Jinwook Lee, Dongkyun Kim and Seungyoung Ahn",
+   "authors": "Hyunwoo Kim, Dongryul Park, Seunghun Ryu, Seonghi Lee, Sanguk Lee, Jinwook Lee, Dongkyun Kim, Seungyoung Ahn",
    "title": "An Efficient SPICE-compatible Model for Fast Co-simulation of Signal and Power Integrity on Multilayer PCB with Arbitrary Shape",
    "venue": "2024 IEEE 33rd Conference on Electrical Performance of Electronic Packaging and Systems",
    "date": "2024-11-21",
@@ -2495,7 +2495,7 @@
   {
    "no": 141,
    "year": 2024,
-   "authors": "Kalkidan W. Anjajo, Seunghun Ryu, Shengxuan Xia, Gracie Boyer, Yuchu He, Haicheng Zhou, Hanfeng Wang, Jonghyun Park and Chulsoon Hwang",
+   "authors": "Kalkidan W. Anjajo, Seunghun Ryu, Shengxuan Xia, Gracie Boyer, Yuchu He, Haicheng Zhou, Hanfeng Wang, Jonghyun Park, Chulsoon Hwang",
    "title": "Impact of Aging on PIM and DC Resistance of Fabric-over-Foam Metallic Contacts",
    "venue": "2024 IEEE International Symposium on Electromagnetic Compatibility, Signal & Power Integrity (EMC+SIPI)",
    "date": "2024-10-09",
@@ -2505,7 +2505,7 @@
   {
    "no": 140,
    "year": 2024,
-   "authors": "Seonghi Lee, Hyunwoong Kim, Seunghun Ryu, Jiseong Kim, Seongho Woo and Seungyoung Ahn",
+   "authors": "Seonghi Lee, Hyunwoong Kim, Seunghun Ryu, Jiseong Kim, Seongho Woo, Seungyoung Ahn",
    "title": "Linear Equalizer Effect-included Worst Eye Diagram Estimation Method for PCIe 6.0",
    "venue": "2024 IEEE International Symposium on Electromagnetic Compatibility, Signal & Power Integrity (EMC+SIPI)",
    "date": "2024-10-09",
@@ -2515,7 +2515,7 @@
   {
    "no": 139,
    "year": 2024,
-   "authors": "Seongho Woo, Yujun Shin, Sungryul Huh, Hyunsoo Lee and Seungyoung Ahn",
+   "authors": "Seongho Woo, Yujun Shin, Sungryul Huh, Hyunsoo Lee, Seungyoung Ahn",
    "title": "Determination of Optimal Current Phase Difference between Transmitter and Receiver Coils for Minimizing Leakage Magnetic Field in Wireless Power Transfer Systems",
    "venue": "2024 IEEE International Symposium on Electromagnetic Compatibility, Signal & Power Integrity (EMC+SIPI)",
    "date": "2024-10-09",
@@ -2525,7 +2525,7 @@
   {
    "no": 138,
    "year": 2024,
-   "authors": "Jaewon Rhee, Sanguk Lee, Hongseok Kim, Jiseong Kim and Seungyoung Ahn \"",
+   "authors": "Jaewon Rhee, Sanguk Lee, Hongseok Kim, Jiseong Kim, Seungyoung Ahn",
    "title": "A New Method for Extracting Parasitic Capacitance of MOSFET in a Half-Bridge Configuration",
    "venue": "2024 IEEE International Symposium on Electromagnetic Compatibility, Signal & Power Integrity (EMC+SIPI)",
    "date": "2024-10-09",
@@ -2535,7 +2535,7 @@
   {
    "no": 137,
    "year": 2024,
-   "authors": "Changmin Lee, Jaewon Rhee, Seonghi Lee, Hyukchoon Kwon, Yongho Park, Yujun Shin and Seungyoung Ahn",
+   "authors": "Changmin Lee, Jaewon Rhee, Seonghi Lee, Hyukchoon Kwon, Yongho Park, Yujun Shin, Seungyoung Ahn",
    "title": "A Method for Eliminating the Phantom Shell Effect Using Negative Permittivity Material in Absorbed Power Density Measurement",
    "venue": "2024 IEEE International Symposium on Electromagnetic Compatibility, Signal & Power Integrity (EMC+SIPI)",
    "date": "",
@@ -2545,7 +2545,7 @@
   {
    "no": 136,
    "year": 2024,
-   "authors": "Dongryul Park, Seunghun Ryu, Seonghi Lee, Namwoo Kang, Seongsin Kim, Kihwea Kim, Donggeun Choi and Seungyoung Ahn",
+   "authors": "Dongryul Park, Seunghun Ryu, Seonghi Lee, Namwoo Kang, Seongsin Kim, Kihwea Kim, Donggeun Choi, Seungyoung Ahn",
    "title": "5G Base Station Electromagnetic Field Strength Estimation Method in Complex Hotspot Area using Deep Learning",
    "venue": "2024 IEEE International Symposium on Electromagnetic Compatibility, Signal & Power Integrity (EMC+SIPI)",
    "date": "2024-10-09",
@@ -2555,7 +2555,7 @@
   {
    "no": 135,
    "year": 2024,
-   "authors": "Seunghun Ryu, Dongryul Park, Hyunwoong Kim, Seonghi Lee, Sanguk Lee and Seungyoung Ahn",
+   "authors": "Seunghun Ryu, Dongryul Park, Hyunwoong Kim, Seonghi Lee, Sanguk Lee, Seungyoung Ahn",
    "title": "Reinforcement Learning-based Power/Ground Ball Map Design Optimization for Multi-Power Domain in 3D-ICs Package",
    "venue": "2024 IEEE International Symposium on Electromagnetic Compatibility, Signal & Power Integrity (EMC+SIPI)",
    "date": "2024-10-09",
@@ -2565,7 +2565,7 @@
   {
    "no": 134,
    "year": 2024,
-   "authors": "Sanguk Lee, Jaewon Rhee, Seunghun Ryu, Hongseok Kim and Seungyoung Ahn",
+   "authors": "Sanguk Lee, Jaewon Rhee, Seunghun Ryu, Hongseok Kim, Seungyoung Ahn",
    "title": "Accurate Method for Extracting the Multi-layered Ceramic Capacitor Impedance by Eliminating the Influence of Mounting Pads and Via-hole",
    "venue": "2024 IEEE International Symposium on Electromagnetic Compatibility, Signal & Power Integrity (EMC+SIPI)",
    "date": "2024-10-09",
@@ -2575,7 +2575,7 @@
   {
    "no": 133,
    "year": 2024,
-   "authors": "Sanguk Lee, Jangyong Ahn, Wonho Lee, Jinseok Park and Seungyoung Ahn",
+   "authors": "Sanguk Lee, Jangyong Ahn, Wonho Lee, Jinseok Park, Seungyoung Ahn",
    "title": "Accurate Extraction for Inductance of Position Indicator Coil in Noisy Environment Using DC Coil",
    "venue": "2024 IEEE Joint International Symposium on Electromagnetic Compatibility, Signal & Power Integrity: EMC Japan / Asia-Pacific International Symposium on Electromagnetic Compatibility",
    "date": "2024-07-11",
@@ -2585,7 +2585,7 @@
   {
    "no": 132,
    "year": 2024,
-   "authors": "Seonghi Lee, Dongryul Park, Seunghun Ryu, Duksoo Kim, Hyunsik Kim, Jongwook Kim and Seungyoung Ahn",
+   "authors": "Seonghi Lee, Dongryul Park, Seunghun Ryu, Duksoo Kim, Hyunsik Kim, Jongwook Kim, Seungyoung Ahn",
    "title": "A Quantitative Channel Pre-Evaluation Method using Eye Aperture for Low-Power Double Data Rate (LPDDR)",
    "venue": "2024 IEEE Joint International Symposium on Electromagnetic Compatibility, Signal & Power Integrity: EMC Japan / Asia-Pacific International Symposium on Electromagnetic Compatibility",
    "date": "2024-07-11",
@@ -2595,7 +2595,7 @@
   {
    "no": 131,
    "year": 2024,
-   "authors": "Hyunwoong Kim, Seonghi Lee and Seungyoung Ahn",
+   "authors": "Hyunwoong Kim, Seonghi Lee, Seungyoung Ahn",
    "title": "Design Methodology of Through-Silicon via for Crosstalk Optimization Based on Impedance",
    "venue": "2024 IEEE Joint International Symposium on Electromagnetic Compatibility, Signal & Power Integrity: EMC Japan / Asia-Pacific International Symposium on Electromagnetic Compatibility",
    "date": "2024-07-11",
@@ -2605,7 +2605,7 @@
   {
    "no": 130,
    "year": 2024,
-   "authors": "Jaewon Rhee, Changmin Lee and Seungyoung Ahn",
+   "authors": "Jaewon Rhee, Changmin Lee, Seungyoung Ahn",
    "title": "Analysis of Electrical Stress of Switched-Mode Power Supply (SMPS) on Conductive Electromagnetic Pulses",
    "venue": "2024 IEEE Joint International Symposium on Electromagnetic Compatibility, Signal & Power Integrity: EMC Japan / Asia-Pacific International Symposium on Electromagnetic Compatibility",
    "date": "2024-07-11",
@@ -2615,7 +2615,7 @@
   {
    "no": 129,
    "year": 2024,
-   "authors": "Seunghun Ryu, Hyunwoong Kim, Gagyeong Park, Seonghi Lee, Dongryul Park, Sanguk Lee, Jaewon Rhee, Jongwook Kim and Seungyoung Ahn",
+   "authors": "Seunghun Ryu, Hyunwoong Kim, Gagyeong Park, Seonghi Lee, Dongryul Park, Sanguk Lee, Jaewon Rhee, Jongwook Kim, Seungyoung Ahn",
    "title": "Signal Integrity Analysis and Design for Cascaded Wire Bonding of Low-Power Double Data Rate (LPDDR)",
    "venue": "2024 IEEE Joint International Symposium on Electromagnetic Compatibility, Signal & Power Integrity: EMC Japan / Asia-Pacific International Symposium on Electromagnetic Compatibility",
    "date": "2024-07-11",
@@ -2625,7 +2625,7 @@
   {
    "no": 128,
    "year": 2024,
-   "authors": "Dongryul Park, Seunghun Ryu, Seonghi Lee, Namwoo Kang, Seongsin Kim, Kihwea Kim, Donggeun Choi, and Seungyoung Ahn",
+   "authors": "Dongryul Park, Seunghun Ryu, Seonghi Lee, Namwoo Kang, Seongsin Kim, Kihwea Kim, Donggeun Choi, Seungyoung Ahn",
    "title": "5G Base Station Electromagnetic Field Strength Estimation Method using Deep Learning for Compliance Test",
    "venue": "BioEM 2024",
    "date": "",
@@ -2635,7 +2635,7 @@
   {
    "no": 127,
    "year": 2024,
-   "authors": "Sungryul Huh, Seongho Woo, Hyunsoo Lee, Seungyoung Ahn Seongho Woo, Hyunsoo Lee and Seungyoung Ahn",
+   "authors": "Seongho Woo, Hyunsoo Lee, Seungyoung Ahn",
    "title": "Selective Activation of Transmitter Coils to Reduce Leakage Magnetic Fields in Wireless Power Transfer Systems with Multiple Transmitters",
    "venue": "2024 IEEE Wireless Power Technology Conference and Expo (WPTCE)",
    "date": "2024",
@@ -2645,7 +2645,7 @@
   {
    "no": 126,
    "year": 2024,
-   "authors": "Hyunsoo Lee, Seongho Woo, Sungryul Huh, Sanguk Lee, Changmin Lee, Jaewon Rhee, Youbin Jun and Seungyoung Ahn",
+   "authors": "Hyunsoo Lee, Seongho Woo, Sungryul Huh, Sanguk Lee, Changmin Lee, Jaewon Rhee, Youbin Jun, Seungyoung Ahn",
    "title": "Receiver Capacitor Selection Method for Reducing Leakage Magnetic Field in Double-Sided Wireless Power Transfer System",
    "venue": "2024 IEEE Wireless Power Technology Conference and Expo (WPTCE)",
    "date": "2024",
@@ -2655,7 +2655,7 @@
   {
    "no": 125,
    "year": 2024,
-   "authors": "Haerim Kim, Sanguk Lee, Jaewon Rhee, Sungryul Huh, Youbin Jun and Seungyoung Ahn",
+   "authors": "Haerim Kim, Sanguk Lee, Jaewon Rhee, Sungryul Huh, Youbin Jun, Seungyoung Ahn",
    "title": "Design of Wireless Power Transfer Cage for Uniform Magnetic Field to Implantable Medical Devices Mounted on Animals",
    "venue": "2024 IEEE Wireless Power Technology Conference and Expo (WPTCE)",
    "date": "2024",
@@ -2665,7 +2665,7 @@
   {
    "no": 124,
    "year": 2024,
-   "authors": "Sungryul Huh, Seongho Woo, Haerim Kim, Hyunsoo Lee, Youbin Jun and Seungyoung Ahn",
+   "authors": "Sungryul Huh, Seongho Woo, Haerim Kim, Hyunsoo Lee, Youbin Jun, Seungyoung Ahn",
    "title": "Recent Advances in Safety Technologies for Wireless Power Transfer Applications",
    "venue": "2024 IEEE Wireless Power Technology Conference and Expo (WPTCE)",
    "date": "2024",
@@ -2675,7 +2675,7 @@
   {
    "no": 123,
    "year": 2023,
-   "authors": "Hyunwoong Kim, Seonghi Lee, Dongryul Park, Jungil Son, Yongho Lee, Sungwook Moon, Jiseong Kim and Seungyoung Ahn",
+   "authors": "Hyunwoong Kim, Seonghi Lee, Dongryul Park, Jungil Son, Yongho Lee, Sungwook Moon, Jiseong Kim, Seungyoung Ahn",
    "title": "Power Integrity Design of Mobile 3D-IC Based on the Allocation of Optimal Number of TSV, BGA, and Via",
    "venue": "2024 IEEE Electrical Design of Advanced Packaging and Systems (EDAPS)",
    "date": "",
@@ -2685,7 +2685,7 @@
   {
    "no": 122,
    "year": 2023,
-   "authors": "Dongryul Park, Seunghun Ryu, Hyunwoong Kim, Seonghi Lee, Sangsub Song, Seokbeom Yong and Seungyoung Ahn",
+   "authors": "Dongryul Park, Seunghun Ryu, Hyunwoong Kim, Seonghi Lee, Sangsub Song, Seokbeom Yong, Seungyoung Ahn",
    "title": "3D-IC Power Distribution Network (PDN) Impedance Prediction using Deep Learning (DL)",
    "venue": "2023 IEEE Electrical Design of Advanced Packaging and Systems (EDAPS)",
    "date": "",
@@ -2695,7 +2695,7 @@
   {
    "no": 121,
    "year": 2023,
-   "authors": "Jaewon Rhee, Jangyong Ahn, Haerim Kim, Changmin Lee, and Seungyoung Ahn",
+   "authors": "Jaewon Rhee, Jangyong Ahn, Haerim Kim, Changmin Lee, Seungyoung Ahn",
    "title": "Analysis of Medical Devices EMC Problems due to Leakage Magnetic Field generated in Wireless Charging System of Electric Vehicle",
    "venue": "2023 XXXVth General Assembly and Scientific Symposium of the International Union of Radio Science (URSI GASS)",
    "date": "",
@@ -2705,7 +2705,7 @@
   {
    "no": 120,
    "year": 2023,
-   "authors": "Haerim Kim, Jangyong Ahn, Jaewon Rhee, and Seungyoung Ahn",
+   "authors": "Haerim Kim, Jangyong Ahn, Jaewon Rhee, Seungyoung Ahn",
    "title": "Compensation Capacitor Tuning Method of LCC-S Topology Wireless Power Transfer System to Implement ZVS under Various Conditions",
    "venue": "2023 XXXVth General Assembly and Scientific Symposium of the International Union of Radio Science (URSI GASS)",
    "date": "",
@@ -2715,7 +2715,7 @@
   {
    "no": 119,
    "year": 2023,
-   "authors": "Changmin Lee, Jangyong Ahn, Sungryul Huh, Hyukchoon Kwon, Yongho Park, and Seungyoung Ahn",
+   "authors": "Changmin Lee, Jangyong Ahn, Sungryul Huh, Hyukchoon Kwon, Yongho Park, Seungyoung Ahn",
    "title": "Analysis of Absorbed Power Density Change by Dielectric Properties of Phantom Shell in 6-10 GHz Band",
    "venue": "2023 XXXVth General Assembly and Scientific Symposium of the International Union of Radio Science (URSI GASS)",
    "date": "",
@@ -2725,7 +2725,7 @@
   {
    "no": 118,
    "year": 2023,
-   "authors": "Hyunwoong Kim, Sanguk Lee, Jong-Man Joung, Bumjin Park, and Seungyoung Ahn",
+   "authors": "Hyunwoong Kim, Sanguk Lee, Jong-Man Joung, Bumjin Park, Seungyoung Ahn",
    "title": "Analysis of Methodology of Breakpoint Detection Method for 22.9 kV Submarine Power cable based on the Time Domain Reflectometer (TDR)",
    "venue": "2023 IEEE Symposium on Electromagnetic Compatibility & Signal/Power Integrity (EMC+ SIPI)",
    "date": "2023-07-29",
@@ -2735,7 +2735,7 @@
   {
    "no": 117,
    "year": 2023,
-   "authors": "Seunghun Ryu, Hyunwoong Kim, Seonghi Lee, Dongryul Park, Sanguk Lee, and Seungyoung Ahn",
+   "authors": "Seunghun Ryu, Hyunwoong Kim, Seonghi Lee, Dongryul Park, Sanguk Lee, Seungyoung Ahn",
    "title": "Signal Integrity Analysis of Notch-Routing to Reduce Near-End Crosstalk for Tightly Coupled and Short Microstrip Channel",
    "venue": "2023 IEEE Symposium on Electromagnetic Compatibility & Signal/Power Integrity (EMC+ SIPI)",
    "date": "2023-07-29",
@@ -2745,7 +2745,7 @@
   {
    "no": 116,
    "year": 2023,
-   "authors": "Changmin Lee, Seongho Woo, Yujun Shin, Jaewon Rhee, and Seungyoung Ahn",
+   "authors": "Changmin Lee, Seongho Woo, Yujun Shin, Jaewon Rhee, Seungyoung Ahn",
    "title": "Reactive Shielding Method for Wireless Power Transfer Systems with High Power Transfer Efficiency using Frequency Split Phenomena",
    "venue": "2023 IEEE Symposium on Electromagnetic Compatibility & Signal/Power Integrity (EMC+ SIPI)",
    "date": "2023-07-29",
@@ -2755,7 +2755,7 @@
   {
    "no": 115,
    "year": 2023,
-   "authors": "Seonghi Lee, Hyunwoong Kim, Jiyoung Park, Youngho Lee, Sungwook Moon, and Seungyoung Ahn",
+   "authors": "Seonghi Lee, Hyunwoong Kim, Jiyoung Park, Youngho Lee, Sungwook Moon, Seungyoung Ahn",
    "title": "Design and Analysis of Double-side Characteristic Impedance Compensation Structure in 2.5 D/3D Package for High-speed Serial Link",
    "venue": "2023 IEEE Symposium on Electromagnetic Compatibility & Signal/Power Integrity (EMC+ SIPI)",
    "date": "2023-07-29",
@@ -2765,7 +2765,7 @@
   {
    "no": 114,
    "year": 2023,
-   "authors": "Hyunwoong Kim, Gagyeong Park, Seunghun Ryu, Jongwook Kim, Jaehoon Lee, and Seungyoung Ahn",
+   "authors": "Hyunwoong Kim, Gagyeong Park, Seunghun Ryu, Jongwook Kim, Jaehoon Lee, Seungyoung Ahn",
    "title": "Signal Integrity Analysis of Wire Bonding Finger Capacitance to Reduce the Reflection of Multi-drop Topology for Low-Power Double Data Rate (LPDDR)",
    "venue": "2023 IEEE Symposium on Electromagnetic Compatibility & Signal/Power Integrity (EMC+ SIPI)",
    "date": "2023-07-29",
@@ -2775,7 +2775,7 @@
   {
    "no": 113,
    "year": 2023,
-   "authors": "Jaewon Rhee, Hyunwoong Kim, Kwanguk Chu and Seungyoung Ahn",
+   "authors": "Jaewon Rhee, Hyunwoong Kim, Kwanguk Chu, Seungyoung Ahn",
    "title": "Noise Source Impedance Extraction Method of Switched-Mode Power Supply (SMPS) in PC According to the Frequency Range",
    "venue": "2023 IEEE Symposium on Electromagnetic Compatibility & Signal/Power Integrity (EMC+ SIPI)",
    "date": "2023-07-29",
@@ -2795,7 +2795,7 @@
   {
    "no": 111,
    "year": 2023,
-   "authors": "Haerim Kim, Jangyong Ahn, Seongho Woo, Sungryul Huh, and Seungyoung Ahn",
+   "authors": "Haerim Kim, Jangyong Ahn, Seongho Woo, Sungryul Huh, Seungyoung Ahn",
    "title": "Alignment of Wireless Power Transfer System for Implantable Medical Device using Permanent Magnet",
    "venue": "2023 IEEE Wireless Power Technology Conference and Expo (WPTCE)",
    "date": "",
@@ -2805,7 +2805,7 @@
   {
    "no": 110,
    "year": 2023,
-   "authors": "Sungryul Huh, Seongho Woo, Haerim Kim, Jangyong Ahn, Changyeob Chu, Youngseok Lee, and Seungyoung Ahn",
+   "authors": "Sungryul Huh, Seongho Woo, Haerim Kim, Jangyong Ahn, Changyeob Chu, Youngseok Lee, Seungyoung Ahn",
    "title": "High-Order Harmonic Currents Analysis for Accurate Coupling Coefficient Extraction in Multi-Transmitter Wireless Power Transfer System",
    "venue": "2023 IEEE Wireless Power Technology Conference and Expo (WPTCE)",
    "date": "",
@@ -2815,7 +2815,7 @@
   {
    "no": 109,
    "year": 2023,
-   "authors": "Sungryul Huh, Seongho Woo, Dongryul Park, and Seungyoung Ahn",
+   "authors": "Sungryul Huh, Seongho Woo, Dongryul Park, Seungyoung Ahn",
    "title": "Coupling Coefficient Extraction between Transmitter Coils and Receiver Coil in Wireless Power Transfer System for Automatic guided vehicles",
    "venue": "International Electric Vehicle Technology Conference 2023 (EVTeC)",
    "date": "",
@@ -2825,7 +2825,7 @@
   {
    "no": 108,
    "year": 2023,
-   "authors": "Seongho Woo, Sungryul Huh, Dongryul Park, Jaewon Rhee, and Seungyoung Ahn",
+   "authors": "Seongho Woo, Sungryul Huh, Dongryul Park, Jaewon Rhee, Seungyoung Ahn",
    "title": "Minimizing Method of Leakage Magnetic Field in Wireless Power Transfer Systems for Electric Vehicles",
    "venue": "International Electric Vehicle Technology Conference 2023 (EVTeC)",
    "date": "",
@@ -2845,7 +2845,7 @@
   {
    "no": 106,
    "year": 2022,
-   "authors": "Yujun Shin, Seongho Woo and Seungyoung Ahn",
+   "authors": "Yujun Shin, Seongho Woo, Seungyoung Ahn",
    "title": "Design of Series Inductors to Reduce EMI and Improve Power Bifurcation Phenomenon in WPT System",
    "venue": "2022 Asia-Pacific Microwave Conference (APMC)",
    "date": "",
@@ -2865,8 +2865,8 @@
   {
    "no": 104,
    "year": 2022,
-   "authors": "Haerim Kim, Jangyong Ahn, Seongho Woo, Jaewon Rhee, Bumjin Park, and Seungyoung Ahn",
-   "title": "Permanent magnet application for aligning the wireless power transfer system for implantable medical devices,",
+   "authors": "Haerim Kim, Jangyong Ahn, Seongho Woo, Jaewon Rhee, Bumjin Park, Seungyoung Ahn",
+   "title": "Permanent magnet application for aligning the wireless power transfer system for implantable medical devices",
    "venue": "BioEM",
    "date": "",
    "location": "",
@@ -2875,7 +2875,7 @@
   {
    "no": 103,
    "year": 2022,
-   "authors": "Jaewon Rhee, Jangyong Ahn, Haerim Kim, Changmin Lee, and Seungyoung Ahn",
+   "authors": "Jaewon Rhee, Jangyong Ahn, Haerim Kim, Changmin Lee, Seungyoung Ahn",
    "title": "Analysis of EMF effect evaluation for human implantable medical devices of electric vehicle wireless changing device",
    "venue": "BioEM",
    "date": "",
@@ -2885,7 +2885,7 @@
   {
    "no": 102,
    "year": 2022,
-   "authors": "Changmin Lee, Jangyong Ahn, Sungryul Huh, Hyukchoon Kwon, Yongho Park, Minbeom Ko, and Seungyoung Ahn",
+   "authors": "Changmin Lee, Jangyong Ahn, Sungryul Huh, Hyukchoon Kwon, Yongho Park, Minbeom Ko, Seungyoung Ahn",
    "title": "Absorbed power density calculation using specific absorption rate in dipole and patch antennas in the 6-10 GHz band",
    "venue": "BioEM",
    "date": "",
@@ -2895,7 +2895,7 @@
   {
    "no": 101,
    "year": 2022,
-   "authors": "Jangyong Ahn, Seon-Eui Hong, Haerim Kim, Kyunghwan Song, Hyung-Do Choi, and Seungyoung Ahn",
+   "authors": "Jangyong Ahn, Seon-Eui Hong, Haerim Kim, Kyunghwan Song, Hyung-Do Choi, Seungyoung Ahn",
    "title": "Coupling factor calculation method for wireless power transfer system in low frequency band",
    "venue": "BioEM",
    "date": "",
@@ -2905,7 +2905,7 @@
   {
    "no": 100,
    "year": 2022,
-   "authors": "Sanguk Lee, Seongho Woo, Hongseok Kim, Gagyeong Park, Yujun Shin, Seokhyeon Son, Seungyoung Ahn",
+   "authors": "Sanguk Lee, Hongseok Kim, Gagyeong Park, Yujun Shin, Seokhyeon Son, Seungyoung Ahn",
    "title": "Double C-Shaped Reactive Shielding Coils for Low EMF and High Efficiency Wireless Power Transfer System",
    "venue": "2022 Wireless Power Week (WPW)",
    "date": "",
@@ -2915,7 +2915,7 @@
   {
    "no": 99,
    "year": 2022,
-   "authors": "Seokhyoen Son, Seongho Woo, Sanguk Lee, Seunghun Ryu, Semin Choi, Seungyoung Ahn",
+   "authors": "Seokhyeon Son, Seongho Woo, Sanguk Lee, Seunghun Ryu, Semin Choi, Seungyoung Ahn",
    "title": "Separated Shielding Coil for Effective Shielding in Wireless Power Transfer System",
    "venue": "2022 Wireless Power Week (WPW)",
    "date": "",
@@ -2985,7 +2985,7 @@
   {
    "no": 92,
    "year": 2021,
-   "authors": "Sungryul Huh, Semin Choi, Jongwook Kim, Bumjin Park, Yujun Shin and Seungyoung Ahn",
+   "authors": "Sungryul Huh, Semin Choi, Jongwook Kim, Bumjin Park, Yujun Shin, Seungyoung Ahn",
    "title": "Adjustment of Transmitter Coil Current Ratio in Two Transmitter and Two Receiver Wireless Power Transfer System",
    "venue": "2021 24th International Conference on Electrical Machines and Systems (ICEMS)",
    "date": "",
@@ -2995,7 +2995,7 @@
   {
    "no": 91,
    "year": 2021,
-   "authors": "Semin Choi, Sungryul Huh, Sanguk Lee, Haerim Kim, Seongho Woo and Seungyoung Ahn",
+   "authors": "Semin Choi, Sungryul Huh, Sanguk Lee, Haerim Kim, Seongho Woo, Seungyoung Ahn",
    "title": "Drone Wireless Charging Station using Multiple Transmitter Coils of Different Sizes with Degrees of Freedom in the Air gap",
    "venue": "2021 24th International Conference on Electrical Machines and Systems (ICEMS)",
    "date": "",
@@ -3005,7 +3005,7 @@
   {
    "no": 90,
    "year": 2021,
-   "authors": "Seunghun Ryu, Haerim Kim, Jangyong Ahn, Seungyoung Ahn and Jiseong Kim",
+   "authors": "Seunghun Ryu, Haerim Kim, Jangyong Ahn, Seungyoung Ahn, Jiseong Kim",
    "title": "Contactless Interconnect Circuit Design for Automotive CAN Communication",
    "venue": "2021 International Conference on Information and Communication Technology Convergence",
    "date": "",
@@ -3035,7 +3035,7 @@
   {
    "no": 87,
    "year": 2021,
-   "authors": "Dawon Jeong, Jongwook Kim, Haerim Kim, Dongwook Kim, Jaehyoung Park, Seongho Woo, Sungmin Park, and Seungyoung Ahn",
+   "authors": "Dawon Jeong, Jongwook Kim, Haerim Kim, Dongwook Kim, Jaehyoung Park, Seongho Woo, Sungmin Park, Seungyoung Ahn",
    "title": "Methodology for Reduction of Noise Interference in Wireless Charging Implantable ECG Sensor",
    "venue": "2021 IEEE International Joint EMC/SI/PI and EMC Europe Symposium",
    "date": "",
@@ -3045,7 +3045,7 @@
   {
    "no": 86,
    "year": 2021,
-   "authors": "Sungryul Huh, Jaehyoung Park, Seonghun Lee, Kyunghwan Kim, Seongho Woo, Changmin Lee, Jaewon Rhee, Seokhyeon Son, and Seungyoung Ahn",
+   "authors": "Sungryul Huh, Jaehyoung Park, Seonghun Lee, Kyunghwan Kim, Seongho Woo, Changmin Lee, Jaewon Rhee, Seokhyeon Son, Seungyoung Ahn",
    "title": "Design of Reactive Shield Coil for Wireless Charger with Multiple Coils",
    "venue": "IEEE Wireless Power Transfer Concferenece(WPTC), Jun. 2021",
    "date": "",
@@ -3055,7 +3055,7 @@
   {
    "no": 85,
    "year": 2021,
-   "authors": "Seokhyeon Son, Seonghi Lee, Jaewon Rhee, Yujun Shin, Seongho Woo, Sungryul Huh, Changmin Lee, and Seungyoung Ahn",
+   "authors": "Seokhyeon Son, Seonghi Lee, Jaewon Rhee, Yujun Shin, Seongho Woo, Sungryul Huh, Changmin Lee, Seungyoung Ahn",
    "title": "Foreign Object Detection of Wireless Power Transfer System Using Sensor Coil",
    "venue": "IEEE Wireless Power Transfer Concferenece(WPTC), Jun. 2021",
    "date": "",
@@ -3065,7 +3065,7 @@
   {
    "no": 84,
    "year": 2021,
-   "authors": "Jaewon Rhee, Yujun Shin, Haerim Kim, Jongwook Kim, Changmin Lee, Sungryul Huh, Seongho Woo, Seokhyeon Son and Seungyoung Ahn",
+   "authors": "Jaewon Rhee, Yujun Shin, Haerim Kim, Jongwook Kim, Changmin Lee, Sungryul Huh, Seongho Woo, Seokhyeon Son, Seungyoung Ahn",
    "title": "Wireless Torque Transfer using Rotating Magnetic Field with Multiple Coils",
    "venue": "IEEE Wireless Power Transfer Conference(WPTC), Jun. 2021",
    "date": "",
@@ -3075,7 +3075,7 @@
   {
    "no": 83,
    "year": 2021,
-   "authors": "Changmin Lee, Seongho Woo, Yujun Shin, Jaewon Rhee, Sungryul Huh, Seokhyeon Son, Jungick Moon, and Seongyoung Ahn",
+   "authors": "Changmin Lee, Seongho Woo, Yujun Shin, Jaewon Rhee, Sungryul Huh, Seokhyeon Son, Jungick Moon, Seongyoung Ahn",
    "title": "EMI Reduction Method in Wireless Power Transfer System with Increasing Efficiency using Frequency Split Phenomena",
    "venue": "IEEE Wireless Power Transfer Concferenece(WPTC), Jun. 2021",
    "date": "",
@@ -3085,7 +3085,7 @@
   {
    "no": 82,
    "year": 2021,
-   "authors": "Seongho Woo",
+   "authors": "Seongho Woo, Yujun Shin, Changmin Lee, Sungryul Huh, Jaewon Rhee, Bumjin Park, Seokhyeon Son, Seungyoung Ahn",
    "title": "EMI Reduction Method for Over-Coupled WPT System using Series-None Topology",
    "venue": "IEEE Wireless Power Transfer Concferenece(WPTC), Jun. 2021",
    "date": "",
@@ -3095,7 +3095,7 @@
   {
    "no": 81,
    "year": 2019,
-   "authors": "Jaehyoung Park, Yujun Shin, Chanjun Park, Bumjin Park, Seongho Woo, Sungryul Huh, Haerim Kim, and Seungyoung Ahn",
+   "authors": "Jaehyoung Park, Yujun Shin, Chanjun Park, Bumjin Park, Seongho Woo, Sungryul Huh, Haerim Kim, Seungyoung Ahn",
    "title": "Dual Resonant Reactive Shield for Reducing the Electromagnetic Fields from Wireless Charging Electric Vehicle",
    "venue": "EMC Europe, September 2020",
    "date": "",
@@ -3105,7 +3105,7 @@
   {
    "no": 80,
    "year": 2019,
-   "authors": "Yujun Shin, Haerim Kim, Jaehyoung Park, Bumjin Park, Seongho Woo, Sungryul Huh, Chanjun Park, and Seungyoung Ahn",
+   "authors": "Yujun Shin, Haerim Kim, Jaehyoung Park, Bumjin Park, Seongho Woo, Sungryul Huh, Chanjun Park, Seungyoung Ahn",
    "title": "A LCL-LCL Topology for Odd Harmonic Magnetic Fields Reduction in Over-Coupled WPT System",
    "venue": "EMC Europe, September 2020",
    "date": "",
@@ -3115,7 +3115,7 @@
   {
    "no": 79,
    "year": 2019,
-   "authors": "Hyunwoong Kim, Kibeom Kim, Kyunghwan Song, Yoon-Mi Park, Seung-Kab Ryu and Seungyoung Ahn",
+   "authors": "Hyunwoong Kim, Kibeom Kim, Kyunghwan Song, Yoon-Mi Park, Seung-Kab Ryu, Seungyoung Ahn",
    "title": "Proposal of Electromagnetic Pulse (EMP) Coupling Estimation Method to Power System including Load condition and Surge Protection Device (SPD)",
    "venue": "IEEE EMC + SIPI, August 2020",
    "date": "",
@@ -3125,7 +3125,7 @@
   {
    "no": 78,
    "year": 2019,
-   "authors": "Jongwook Kim, Haerim Kim, Dongwook Kim, Jaehyung Park, Bumjin Park, Sungryul Huh, and Seungyoung Ahn",
+   "authors": "Jongwook Kim, Haerim Kim, Dongwook Kim, Jaehyung Park, Bumjin Park, Sungryul Huh, Seungyoung Ahn",
    "title": "Analysis of Eddy Current Loss for Wireless Power Transfer in Conductive Medium High Using Z-parameters Method",
    "venue": "Wireless Power Transfer Conference, Seoul, Korea, May. 2020",
    "date": "",
@@ -3135,7 +3135,7 @@
   {
    "no": 77,
    "year": 2019,
-   "authors": "Bumjin Park, Sungryul Huh, Dongwook Kim, Andres Santiago Brito Calderon, Yujun Shin, Jaehyoung Park, Jay Koo, and Seungyoung Ahn",
+   "authors": "Bumjin Park, Sungryul Huh, Dongwook Kim, Andres Santiago Brito Calderon, Yujun Shin, Jaehyoung Park, Jay Koo, Seungyoung Ahn",
    "title": "Analysis of Magnetic Energy Harvester for Inspection Robot of Power Line Using Saturable Inductor",
    "venue": "Wireless Power Transfer Conference, Seoul, Korea, May. 2020",
    "date": "",
@@ -3145,7 +3145,7 @@
   {
    "no": 76,
    "year": 2019,
-   "authors": "Haerim Kim, Jongwook Kim, Yujun Shin, Jangyong Ahn, Dongwook Kim, Jaehyoung Park, Bumjin Park, Sungryul Huh, and Seungyoung Ahn",
+   "authors": "Haerim Kim, Jongwook Kim, Yujun Shin, Jangyong Ahn, Dongwook Kim, Jaehyoung Park, Bumjin Park, Sungryul Huh, Seungyoung Ahn",
    "title": "Mitigation of Frequency Splitting Phenomena Using a Matching Capacitor in Wireless Power Transfer System for Automated Guided Vehicle",
    "venue": "Wireless Power Transfer Conference, Seoul, Korea, May. 2020",
    "date": "",
@@ -3155,7 +3155,7 @@
   {
    "no": 75,
    "year": 2019,
-   "authors": "Sungryul Huh, Bumjin Park, Dongwook Kim, Jongwook Kim, Jaehyoung Park, Haerim Kim, Yujun Shin, and Seungyoung Ahn",
+   "authors": "Sungryul Huh, Bumjin Park, Dongwook Kim, Jongwook Kim, Jaehyoung Park, Haerim Kim, Yujun Shin, Seungyoung Ahn",
    "title": "Optimal Transmitter Selection Method for Maximum Power Efficiency for Wireless Power Transfer System Using Multi-Transmitter",
    "venue": "Wireless Power Transfer Conference, Seoul, Korea, May. 2020",
    "date": "",
@@ -3165,7 +3165,7 @@
   {
    "no": 74,
    "year": 2019,
-   "authors": "Junsung Choi, Chungjae Choe, Dongryul Park, Jangyong Ahn, Yujun Shin, and Seungyoung Ahn",
+   "authors": "Junsung Choi, Chungjae Choe, Dongryul Park, Jangyong Ahn, Yujun Shin, Seungyoung Ahn",
    "title": "Practical LPI Communication with Noise-Shaped Signaling",
    "venue": "International Conference on ICT Convergence (ICTC), Jeju, Korea, Oct. 2019",
    "date": "",
@@ -3175,7 +3175,7 @@
   {
    "no": 73,
    "year": 2019,
-   "authors": "Jangyong Ahn, Seon-eui Hong, Haerim Kim, Hyung-Do Choi, and Seungyoung Ahn",
+   "authors": "Jangyong Ahn, Seon-eui Hong, Haerim Kim, Hyung-Do Choi, Seungyoung Ahn",
    "title": "Comparison of human body models for electromagnetic field exposure in a low-frequency band",
    "venue": "International Conference of Bioelectromagnetics (BioEM), Montpellier, France, June. 2019",
    "date": "",
@@ -3185,7 +3185,7 @@
   {
    "no": 72,
    "year": 2019,
-   "authors": "Dongwook Kim, Jongwook Kim, Haerim Kim, and Seungyoung Ahn",
+   "authors": "Dongwook Kim, Jongwook Kim, Haerim Kim, Seungyoung Ahn",
    "title": "Effect of Biological Properties on Parasitic Capacitance Variation of Wireless Power Transfer Coil",
    "venue": "Progress In Electromagnetics Research Symposium(PIERS), Rome, Italy, Jun. 2019",
    "date": "",
@@ -3195,7 +3195,7 @@
   {
    "no": 71,
    "year": 2019,
-   "authors": "Hyunwoong Kim, Kibeom Kim, Bumjin Park, Jaehyoung Park, Yoon-Mi Park, Seung-Kab Ryu, and Seungyoung Ahn",
+   "authors": "Hyunwoong Kim, Kibeom Kim, Bumjin Park, Jaehyoung Park, Yoon-Mi Park, Seung-Kab Ryu, Seungyoung Ahn",
    "title": "Coupling Model of Electromagnetic Pulse to Cable based on System Identification",
    "venue": "2019 IEEE Symposium on Electromagnetic Compatibility, Signal Integrity and Power Integrity(EMC&SI/PI), New Orleans, USA, Jul. 2019",
    "date": "",
@@ -3205,7 +3205,7 @@
   {
    "no": 70,
    "year": 2019,
-   "authors": "Jaehyoung Park, Yujun Shin, Jongwook Kim, Hyunwoong Kim, and Seungyoung Ahn",
+   "authors": "Jaehyoung Park, Yujun Shin, Jongwook Kim, Hyunwoong Kim, Seungyoung Ahn",
    "title": "Resonant Frequency Selection Method for Wireless Power Transfer System Considering Electromagnetic Interference Reduction",
    "venue": "2019 IEEE Symposium on Electromagnetic Compatibility, Signal Integrity and Power Integrity(EMC&SI/PI), New Orleans, USA, Jul. 2019",
    "date": "",
@@ -3265,7 +3265,7 @@
   {
    "no": 64,
    "year": 2018,
-   "authors": "Bumjin Park, Dongwook Kim, Jaehyoung Park, Yujun Shin, Jay Koo, and Seungyoung Ahn",
+   "authors": "Bumjin Park, Dongwook Kim, Jaehyoung Park, Yujun Shin, Jay Koo, Seungyoung Ahn",
    "title": "Design of Toroidal Core for Magnetic Energy Harvester Near Power Line Considering Saturation",
    "venue": "Joint IEEE & APEMC 2018, Singapore, May 2018",
    "date": "",
@@ -3275,7 +3275,7 @@
   {
    "no": 63,
    "year": 2018,
-   "authors": "Jongwook Kim, Kibeom Kim, and Seungyoung Ahn",
+   "authors": "Jongwook Kim, Kibeom Kim, Seungyoung Ahn",
    "title": "An Electromagnetic Field Reduction Method for Inductive Power Transfer in Transportation System",
    "venue": "IEEE International Magnetics Conference(Intermag), Singapore, Oct. 2018",
    "date": "",
@@ -3285,7 +3285,7 @@
   {
    "no": 62,
    "year": 2018,
-   "authors": "Dongwook Kim, Bumjin Park, Jaehyoung Park, Yujun Shin, Hyunho Park, and Seungyoung Ahn",
+   "authors": "Dongwook Kim, Bumjin Park, Jaehyoung Park, Yujun Shin, Hyunho Park, Seungyoung Ahn",
    "title": "Actuator-less implantable microrobot propulsion using ferromagnetic material based on wireless power transfer system",
    "venue": "IEEE Conference on Electromagnetic Field Computation(CEFC), Hangzhou, Chain, Oct. 2018",
    "date": "",
@@ -3295,7 +3295,7 @@
   {
    "no": 61,
    "year": 2018,
-   "authors": "Dongwook Kim, Bumjin Park, Jaehyoung Park, Hyunho Park, and Seungyoung Ahn",
+   "authors": "Dongwook Kim, Bumjin Park, Jaehyoung Park, Hyunho Park, Seungyoung Ahn",
    "title": "Microrobot propulsion force generation using semiconductor based wireless power transfer coils",
    "venue": "IEEE 7th Asia-Pacific Conference on Antennas and Propagation(APCAP), Auckland, New Zealand, Aug. 2018",
    "date": "",
@@ -3315,7 +3315,7 @@
   {
    "no": 59,
    "year": 2017,
-   "authors": "Dongwook Kim, Dongwwok Kim, Jaehyoung Park, and Sengoung Ahn",
+   "authors": "Dongwook Kim, Dongwwok Kim, Jaehyoung Park, Sengoung Ahn",
    "title": "Dynamic frequency control for high-efficiency power and propulsion force transfer on a wireless power transfer based micro-robot",
    "venue": "International Conference of Micro/Nanomachines(ICMNM), Wuhan, China, Aug. 2017",
    "date": "",
@@ -3345,7 +3345,7 @@
   {
    "no": 56,
    "year": 2017,
-   "authors": "Hongkyun kim, Karam Hwang, Jaehyung Park, Dongwook Kim, and Seungyoung Ahn",
+   "authors": "Hongkyun kim, Karam Hwang, Jaehyung Park, Dongwook Kim, Seungyoung Ahn",
    "title": "Design of Single-Sided AC Magnetic field forming coil for Wireless Power Transfer",
    "venue": "Wireless Power Transfer Conference 2017(WPTC), Taipei, Taiwan, May 2017",
    "date": "",
@@ -3385,7 +3385,7 @@
   {
    "no": 52,
    "year": 2016,
-   "authors": "Karam Hwang, Jaeyong Cho, Jaehyung Park, Dongwook Kim, Jongwha Kwon, Sangil Kwak, Hyunho Park, and Seungyoung Ahn",
+   "authors": "Karam Hwang, Jaeyong Cho, Jaehyung Park, Dongwook Kim, Jongwha Kwon, Sangil Kwak, Hyunho Park, Seungyoung Ahn",
    "title": "Autonomous Coil Alignment System for Dynamic Wireless Charging EVs to Minimize Lateral Misalignment",
    "venue": "2nd Asia-Pacific World Congress on Engineering (APWCE), Fiji, Dec. 2016",
    "date": "",
@@ -3395,7 +3395,7 @@
   {
    "no": 51,
    "year": 2016,
-   "authors": "Dongwook Kim, Jaehyung Park, Karam Hwang, and Seungyoung Ahn",
+   "authors": "Dongwook Kim, Jaehyung Park, Karam Hwang, Seungyoung Ahn",
    "title": "High Efficiency Wireless Power and Force Transfer for Micro-robot using 3-Axis AC/DC Magnetic Coil",
    "venue": "IEEE Conference on Electromagnetic Field Computation(CEFC), Miami, USA, Nov. 2016",
    "date": "",
@@ -3405,7 +3405,7 @@
   {
    "no": 50,
    "year": 2016,
-   "authors": "Kibeom Kim, Jonghoon Kim, Hongkyun Kim, Jangyong Ahn, Hyunho Park, and Seungyoung Ahn",
+   "authors": "Kibeom Kim, Jonghoon Kim, Hongkyun Kim, Jangyong Ahn, Hyunho Park, Seungyoung Ahn",
    "title": "Evaluation of Electromagnetic Field Radiation from Wireless Power Transfer Electric Vehicle",
    "venue": "International Symposium on Antennas and Propagation(ISAP), Okinawa, Japan, Oct. 2016",
    "date": "",
@@ -3415,7 +3415,7 @@
   {
    "no": 49,
    "year": 2016,
-   "authors": "Dongwook Kim, Jaehyoung Park, Karam Hwang, and Seungyoung Ahn",
+   "authors": "Dongwook Kim, Jaehyoung Park, Karam Hwang, Seungyoung Ahn",
    "title": "Generating Propulsion Force in Micro-robot using Wireless Power Transfer",
    "venue": "URSI Asia-Pacific Radio Science Conference(AP-RASC), Seoul, Korea, Aug. 2016",
    "date": "",
@@ -3425,7 +3425,7 @@
   {
    "no": 48,
    "year": 2016,
-   "authors": "Dongwook Kim, Karam Hwang, Jaehyoung Park, Hyun-Ho Park, and Seungyoung Ahn",
+   "authors": "Dongwook Kim, Karam Hwang, Jaehyoung Park, Hyun-Ho Park, Seungyoung Ahn",
    "title": "Miniaturization of Implantable Micro-robot Propulsion using Wireless Power Transfer System",
    "venue": "4th International Conference of Asian Union of Magnetics Societies(ICAUMS), Tainan, Taiwan, Aug. 2016",
    "date": "",
@@ -3445,7 +3445,7 @@
   {
    "no": 46,
    "year": 2016,
-   "authors": "Jaehyoung Park, Hyun-Ho Park, and Seungyoung Ahn",
+   "authors": "Jaehyoung Park, Hyun-Ho Park, Seungyoung Ahn",
    "title": "Reduction of Leakage Magnetic Field for Wireless Power Transfer Coils in Laptop",
    "venue": "7th Asia-pacific international Symposium on Electromagnetic Compatibility & signal Integrity and Technical Exhibition 2016(APEMC), Shenzhen, China, May 2016",
    "date": "",
@@ -3455,7 +3455,7 @@
   {
    "no": 45,
    "year": 2016,
-   "authors": "Jedok Kim, Hyunho Park, and Seungyoung Ahn",
+   "authors": "Jedok Kim, Hyunho Park, Seungyoung Ahn",
    "title": "Electromagnetic Field Reduction in Railway Wireless Power Transfer System",
    "venue": "7th Asia-Pacific International Symposium on Electromagnetic Compatibility & Signal Integrity and Technical Exhibition(APEMC), Shenzhen, China, May 2016",
    "date": "",
@@ -3465,7 +3465,7 @@
   {
    "no": 44,
    "year": 2016,
-   "authors": "Jaehyoung Park, Karam Hwang, Dongwook Kim, and Seungyoung Ahn",
+   "authors": "Jaehyoung Park, Karam Hwang, Dongwook Kim, Seungyoung Ahn",
    "title": "Lateral misalignment tolerance enhancement by using electromagnet based flux gate in wireless power transfer systems.",
    "venue": "2016 IEEE Wireless Power Transfer Conference (WPTC), Aveiro, Portugal, May 2016, pp. 1-4",
    "date": "",
@@ -3475,7 +3475,7 @@
   {
    "no": 43,
    "year": 2016,
-   "authors": "Dongwook Kim, Karam Hwang, HyunHo Park, and Seungyoung Ahn",
+   "authors": "Dongwook Kim, Karam Hwang, HyunHo Park, Seungyoung Ahn",
    "title": "Coil Design for Implantable Micro-Robot using Magnetic Resonant Wireless Power Transfer and MAgnetic Propulsion",
    "venue": "13th Joint MMM-Intermag Conference 2016(MMM-Intermag), California, USA, Jan. 2016",
    "date": "",
@@ -3485,7 +3485,7 @@
   {
    "no": 42,
    "year": 2015,
-   "authors": "Kibeom Kim, Karam Hwang, and Seungyoung Ahn",
+   "authors": "Kibeom Kim, Karam Hwang, Seungyoung Ahn",
    "title": "Wideband Equivalent Circuit Model for a Through Silicon Via with Effective Substrate Current Loop",
    "venue": "IEEE Electrical Design of Advanced Packaging System(EDAPS), Seoul, Korea, Dec. 2015",
    "date": "",
@@ -3495,7 +3495,7 @@
   {
    "no": 41,
    "year": 2015,
-   "authors": "Jedok Kim and Seungyoung Ahn",
+   "authors": "Jedok Kim, Seungyoung Ahn",
    "title": "Electromagnetic Field Reduction in Railway Wireless Power Transfer System",
    "venue": "Korea-Japan EMT/EMC/BE Joint Conference(EMCJ), Yokomichi, Japan, Nov. 2015",
    "date": "",
@@ -3505,7 +3505,7 @@
   {
    "no": 40,
    "year": 2015,
-   "authors": "Jaehyoung Park and Seungyoung Ahn",
+   "authors": "Jaehyoung Park, Seungyoung Ahn",
    "title": "Reactive Shield for Vehicular Wireless Power Transfer System",
    "venue": "Korea-Japan EMT/EMC/BE Joint Conference(EMCJ), Yokomichi, Japan, Nov. 2015",
    "date": "",
@@ -3515,7 +3515,7 @@
   {
    "no": 39,
    "year": 2015,
-   "authors": "Dongwook Kim, Karam Hwang, Seungyoung Ahn, and Ilsong Han",
+   "authors": "Dongwook Kim, Karam Hwang, Seungyoung Ahn, Ilsong Han",
    "title": "Driver Status Monitoring Based on Neuromorphic Visual Processing",
    "venue": "World Scientific and Engineering Academy and Society(WSEAS), Sep. 2015, pp. 1-4",
    "date": "",
@@ -3525,7 +3525,7 @@
   {
    "no": 38,
    "year": 2015,
-   "authors": "Dongwook Kim, Jaehyoung Park, Hyun Ho Park, and Seungyoung Ahn",
+   "authors": "Dongwook Kim, Jaehyoung Park, Hyun Ho Park, Seungyoung Ahn",
    "title": "Propulsion and Control of Implantable Micro-Robot based on Wireless Power Transfer",
    "venue": "IEEE Wireless Power Transfer Conference(WPTC), Colorado, USA, May 2015, pp. 1-4",
    "date": "",
@@ -3535,7 +3535,7 @@
   {
    "no": 37,
    "year": 2015,
-   "authors": "Dongwook Kim, Jaehyoung Park, Hyun Ho Park, and Seungyoung Ahn",
+   "authors": "Dongwook Kim, Jaehyoung Park, Hyun Ho Park, Seungyoung Ahn",
    "title": "Generation of Magnetic Propulsion Force using Wireless Power Transfer Coil",
    "venue": "IEEE International Magnetics Conference(Intermag), Beijing, China, May 2015, p. 1",
    "date": "",
@@ -3545,7 +3545,7 @@
   {
    "no": 36,
    "year": 2014,
-   "authors": "Hyun-Ho Park, Jong hwa Kwon, Sang Il Kwak, and Seungyoung Ahn",
+   "authors": "Hyun-Ho Park, Jong hwa Kwon, Sang Il Kwak, Seungyoung Ahn",
    "title": "Effect of Periodic Metal Flakes on Magnetic Shielding of a Ferrite Plate",
    "venue": "59th Annual Magnetism and Magnetic Material Conference(MMM), California, Nov. 2014, p. 79",
    "date": "",
@@ -3555,7 +3555,7 @@
   {
    "no": 35,
    "year": 2014,
-   "authors": "Tushar Batra, Eric Schaltz, and Seungyoung Ahn",
+   "authors": "Tushar Batra, Eric Schaltz, Seungyoung Ahn",
    "title": "Effect of ferrite addition parallel to the coils on coupling factor of wireless power transfer to Vehicles",
    "venue": "59th Annual Magnetism and Magnetic Material Conference(MMM), California , USA, Nov. 2014, p. 652",
    "date": "",
@@ -3565,7 +3565,7 @@
   {
    "no": 34,
    "year": 2014,
-   "authors": "Dongwook Kim, Minho Kim, Jesung Yoo, Hyun Ho, Park, and Seungyoung Ahn",
+   "authors": "Dongwook Kim, Minho Kim, Jesung Yoo, Hyun Ho, Park, Seungyoung Ahn",
    "title": "Magnetic Resonant Wireless Power Transfer for Propulsion of Implantable Micro-Robot",
    "venue": "59th Annual Magnetism and Magnetic Material Conference(MMM), California, USA, Nov. 2014, pp. 724-725",
    "date": "",
@@ -3575,7 +3575,7 @@
   {
    "no": 33,
    "year": 2014,
-   "authors": "T. Batra, E. Schaltz, and S. Ahn",
+   "authors": "T. Batra, E. Schaltz, S. Ahn",
    "title": "Reduction of magnetic emission by increasing secondary side capacitor for ferrite geometry based series-series topology for wireless power transfer to vehicles",
    "venue": "Proceedings of 16th European Conference on Power Electronics and Applications (ECCE Europe), Lappeenranta, Finland, Aug. 2014, pp. 1-11",
    "date": "",
@@ -3585,7 +3585,7 @@
   {
    "no": 32,
    "year": 2014,
-   "authors": "Seung Beop Lee, Seungyoung Ahn, and In Gwun Jang",
+   "authors": "Seung Beop Lee, Seungyoung Ahn, In Gwun Jang",
    "title": "Development of the optimization framework for wireless power transfer systems",
    "venue": "IEEE Wireless Power Transfer Conference(WPTC), Jeju, Korea, May 2014, pp. 88-91",
    "date": "",
@@ -3595,7 +3595,7 @@
   {
    "no": 31,
    "year": 2014,
-   "authors": "Minho Kim, Sunghwan Kim, Yangbae Chun, Seongwook Park, and Seungyoung Ahn",
+   "authors": "Minho Kim, Sunghwan Kim, Yangbae Chun, Seongwook Park, Seungyoung Ahn",
    "title": "Low Frequency Electromagnetic Compatibility of Wirelessly Powered Electric Vehicles",
    "venue": "International Symposium on Electromagnetic Compatibility(EMC), Tokyo, Japan, May 2014, pp. 426-429",
    "date": "",
@@ -3605,7 +3605,7 @@
   {
    "no": 30,
    "year": 2014,
-   "authors": "Hwansoo Moon, Seonghwan Kim, Hyun Ho Park, and Seungyoung Ahn",
+   "authors": "Hwansoo Moon, Seonghwan Kim, Hyun Ho Park, Seungyoung Ahn",
    "title": "Design of a Resonant Reactive Shield with Modified Phase Shifter",
    "venue": "IEEE Conference on Electromagnetic Field Computation(CEFC), Annecy, France, May 2014",
    "date": "",
@@ -3615,7 +3615,7 @@
   {
    "no": 29,
    "year": 2014,
-   "authors": "Hwansoo Moon, Yangbae Chun, and Seungyoung Ahn",
+   "authors": "Hwansoo Moon, Yangbae Chun, Seungyoung Ahn",
    "title": "Design of a Novel Resonant Reactive Shield for Wireless Charging System in Electric Vehicle",
    "venue": "IEEE Wireless Power Transfer Conference(WPTC), Jeju, Korea, May 2014, pp. 220-223",
    "date": "",
@@ -3625,7 +3625,7 @@
   {
    "no": 28,
    "year": 2014,
-   "authors": "Minho Kim, Hongseok Kim, and Seungyoung Ahn",
+   "authors": "Minho Kim, Hongseok Kim, Seungyoung Ahn",
    "title": "Magnetic Design of a Three-Phase Wireless Power Transfer System for EMF Reduction",
    "venue": "IEEE Wireless Power Transfer Conference(WPTC), Jeju, Korea, May 2014, pp. 17-20",
    "date": "",
@@ -3635,7 +3635,7 @@
   {
    "no": 27,
    "year": 2014,
-   "authors": "Jaehyoung Park, and Seungyoung Ahn",
+   "authors": "Jaehyoung Park, Seungyoung Ahn",
    "title": "A Novel Shielding Coil for Electromagnetic Field(EMF) Reduction of Wireless Power Transfer in Laptop Computer",
    "venue": "IEEE Wireless Power Transfer Conference(WPTC), Jeju, Korea, May 2014, pp. 235-238",
    "date": "",
@@ -3645,7 +3645,7 @@
   {
    "no": 26,
    "year": 2014,
-   "authors": "Seung Beop Lee, Seungyoung Ahn, Junho Lee, and In Gwun Jang",
+   "authors": "Seung Beop Lee, Seungyoung Ahn, Junho Lee, In Gwun Jang",
    "title": "Optimization of the wireless power transfer system in an electric railway",
    "venue": "IEEE Wireless Power Transfer Conference(WPTC), Jeju, Korea, May 2014, pp. 158-161",
    "date": "",
@@ -3655,7 +3655,7 @@
   {
    "no": 25,
    "year": 2014,
-   "authors": "Sangyeong Jeong, Seungyoung Ahn, and Jingook Kim",
+   "authors": "Sangyeong Jeong, Seungyoung Ahn, Jingook Kim",
    "title": "Spatial Visualization of Inductive Coupling Parameter for Optimization of Wireless Power Transfer Coils",
    "venue": "IEEE Wireless Power Transfer Conference(WPTC), Jeju, Korea, May 2014, pp. 126-129",
    "date": "",
@@ -3665,7 +3665,7 @@
   {
    "no": 24,
    "year": 2013,
-   "authors": "Seungyoung Ahn and Dong-Ho Cho",
+   "authors": "Seungyoung Ahn, Dong-Ho Cho",
    "title": "Future Wireless Power Transportation System",
    "venue": "Asia-Pacific Microwave Conference(APMC), Seoul, Korea, Nov. 2013, pp. 468-469",
    "date": "",
@@ -3695,7 +3695,7 @@
   {
    "no": 21,
    "year": 2013,
-   "authors": "Yangbae Chun, Seongwook Park, Jonghoon Kim, Jisong Kim, Hongseok Kim, Joungho Kim, Nam Kim, and Seungyoung Ahn",
+   "authors": "Yangbae Chun, Seongwook Park, Jonghoon Kim, Jisong Kim, Hongseok Kim, Joungho Kim, Nam Kim, Seungyoung Ahn",
    "title": "Low Frequency Electromagnetic Interference Measurement for Electric Vehicles with Wireless Power Transfer System",
    "venue": "Asia-Pacific Radio Science Conference(APRSC), Taipei, Taiwan, Sep. 2013",
    "date": "",
@@ -3705,7 +3705,7 @@
   {
    "no": 20,
    "year": 2013,
-   "authors": "Seung Beop Lee, Seungyoung Ahn, and In Gwun Jang",
+   "authors": "Seung Beop Lee, Seungyoung Ahn, In Gwun Jang",
    "title": "Development of an Optimization Algorithm of the Wireless Power Transfer",
    "venue": "Asia-Pacific Radio Science Conference(APRSC), Taipei, Taiwan, Sep. 2013",
    "date": "",
@@ -3715,7 +3715,7 @@
   {
    "no": 19,
    "year": 2013,
-   "authors": "Kiwon Hwang, Sanghoon Chung, Uooyeol Yoon, Manho Lee and Seungyoung Ahn",
+   "authors": "Kiwon Hwang, Sanghoon Chung, Uooyeol Yoon, Manho Lee, Seungyoung Ahn",
    "title": "Thermal Analysis for Temperature Robust Wireless Power Transfer Systems",
    "venue": "IEEE MTT-S Wireless Power Transfer Conference(WPTC), Perugia, Italy, May 2013, pp. 52-55",
    "date": "",
@@ -3725,7 +3725,7 @@
   {
    "no": 18,
    "year": 2012,
-   "authors": "Yangbae Chun, Seongwook Park, Jiseong Kim, Hongseok Kim, Kiwon Hwang, Joungho Kim, and Seungyoung Ahn",
+   "authors": "Yangbae Chun, Seongwook Park, Jiseong Kim, Hongseok Kim, Kiwon Hwang, Joungho Kim, Seungyoung Ahn",
    "title": "System and Electromagnetic Compatibility of Resonance Coupling Wireless power Transfer in On-Line Electric Vehicle",
    "venue": "International Symposium on Antennas and Propagation(ISAP), Nagoya, Japan, Oct. 2012, pp. 158-161",
    "date": "",
@@ -3735,7 +3735,7 @@
   {
    "no": 17,
    "year": 2012,
-   "authors": "Yangbae Chun, Kiwon Hwang, Nam Kim, and Seungyoung Ahn",
+   "authors": "Yangbae Chun, Kiwon Hwang, Nam Kim, Seungyoung Ahn",
    "title": "Multi-Sectional Coil Design for Wireless Power Transfer in High-Speed Railway System Application",
    "venue": "The International Symposium on Speed-up, Safety and Service Technology for Railway and MAGLEV Systems (STECH '12), Seoul, Korea, Sep. 2012, pp. 1-6",
    "date": "",
@@ -3745,7 +3745,7 @@
   {
    "no": 16,
    "year": 2012,
-   "authors": "Kiwon Hwang, Seungbeop Lee and Seungyoung Ahn",
+   "authors": "Kiwon Hwang, Seungbeop Lee, Seungyoung Ahn",
    "title": "Analysis of Magnetic Field from an Inductive Power Transfer System for Trains upon Location Change of Pickup Modules",
    "venue": "The International Symposium on Speed-up, Safety and Service Technology for Railway and MAGLEV Systems (STECH '12), Seoul, Korea, Sep. 2012, pp. 1-8",
    "date": "",
@@ -3765,7 +3765,7 @@
   {
    "no": 14,
    "year": 2012,
-   "authors": "Seungyoung Ahn, Hyun Ho Park, Cheol-Seung Choi, Jonghoon Kim, Eakhwan Song, Hark Byung park, Hongseok Kim, and Joungho Kim",
+   "authors": "Seungyoung Ahn, Hyun Ho Park, Cheol-Seung Choi, Jonghoon Kim, Eakhwan Song, Hark Byung park, Hongseok Kim, Joungho Kim",
    "title": "Reduction of Electromagnetic Field (EMF) of Wireless Power Transfer System using Quadruple Coil for Laptop Applications",
    "venue": "IEEE MTT-S International Microwave Workshop Series on Innovative Wireless Power Transmission(IMWS-IWPT), Kyoto, Japan, May 2012, pp. 65-68",
    "date": "",
@@ -3775,7 +3775,7 @@
   {
    "no": 13,
    "year": 2012,
-   "authors": "Hongseok Kim, Chul-Seung Choi, Jonghoon Kim, Yangbae Chun, Joungho Kim, and Seungyoung Ahn",
+   "authors": "Hongseok Kim, Chul-Seung Choi, Jonghoon Kim, Yangbae Chun, Joungho Kim, Seungyoung Ahn",
    "title": "Design Considerations of Electromagnetic Field from Wireless Power Transfer System for Portable Electronic Devices",
    "venue": "Korea-Japan EMT/EMC/BE Joint Conference(KJJC), Seoul, Korea, May 2012, pp. 1-4",
    "date": "",
@@ -3785,7 +3785,7 @@
   {
    "no": 12,
    "year": 2012,
-   "authors": "Jonghoon Kim, Hongseok Kim, Mijoo Kim, Seungyoung Ahn, Jiseong Kim, and Joungho Kim",
+   "authors": "Jonghoon Kim, Hongseok Kim, Mijoo Kim, Seungyoung Ahn, Jiseong Kim, Joungho Kim",
    "title": "Analysis of EMF Noise from the Receiving Coil Topologies for Wireless Power Transfer",
    "venue": "Asia-Pacific International Symposium on Electromagnetic Compatibility(APEMC), Singapore, May 2012, pp. 645-648",
    "date": "",
@@ -3795,7 +3795,7 @@
   {
    "no": 11,
    "year": 2011,
-   "authors": "Seungyoung Ahn, Ju Yong Lee, Dong-Ho Cho, and Joungho Kim",
+   "authors": "Seungyoung Ahn, Ju Yong Lee, Dong-Ho Cho, Joungho Kim",
    "title": "Optimal Electromagnetic Field Design of Wireless Power Transfer System in On-Line Electric Vehicle",
    "venue": "International Symposium on Antennas and Propagation(ISAP), Jeju, Korea, Oct. 2011",
    "date": "",
@@ -3805,7 +3805,7 @@
   {
    "no": 10,
    "year": 2011,
-   "authors": "Jonghoon Kim, Hongseok Kim, Seungyoung Ahn, Jiseong Kim, In-Myoung Kim, Young-il Kim, and Joungho Kim",
+   "authors": "Jonghoon Kim, Hongseok Kim, Seungyoung Ahn, Jiseong Kim, In-Myoung Kim, Young-il Kim, Joungho Kim",
    "title": "Spread Spectrum Technology to Reduce the EMI from the Constant Voltage Source Type Wireless Power Transfer System",
    "venue": "International Symposium on Antennas and Propagation(ISAP), Jeju, Korea, Oct. 2011",
    "date": "",
@@ -3815,7 +3815,7 @@
   {
    "no": 9,
    "year": 2011,
-   "authors": "Sunkyu Kong, Myunghoi Kim, Kyoungchoul Koo, Seungyoung Ahn, Bumhee Bae, and Joungho Kim",
+   "authors": "Sunkyu Kong, Myunghoi Kim, Kyoungchoul Koo, Seungyoung Ahn, Bumhee Bae, Joungho Kim",
    "title": "Analytical Expressions for Maximum Transferred Power in Wireless Power Transfer Systems",
    "venue": "IEEE Electromagnetic Compatibility Symposium(EMC), california, USA, Aug. 2011, pp. 379-383",
    "date": "",
@@ -3825,7 +3825,7 @@
   {
    "no": 8,
    "year": 2011,
-   "authors": "Seungyoung Ahn, Ju Yong Lee, Dong-Ho Cho, and Joungho Kim",
+   "authors": "Seungyoung Ahn, Ju Yong Lee, Dong-Ho Cho, Joungho Kim",
    "title": "Optimal Design of Magnetic Field in On-Line Electric Vehicle",
    "venue": "Society for Design and Process Science(SDPS), Korea, Jun. 2011, pp.1-4",
    "date": "",
@@ -3835,7 +3835,7 @@
   {
    "no": 7,
    "year": 2011,
-   "authors": "Seungyoung Ahn, Heejae Lee, Jung-Gun Byun, Jungyu Yang, Young-Choul Lim and Hongsik Keum, and Jae Man Song, and Joungho Kim",
+   "authors": "Seungyoung Ahn, Heejae Lee, Jung-Gun Byun, Jungyu Yang, Young-Choul Lim, Hongsik Keum, Jae Man Song, Joungho Kim",
    "title": "Standard Electromagnetic Interference (EMI) Measurement for Hybrid and Electrical Vehicles",
    "venue": "Asian Pacific Electromagnetic Compatibility(APEMC), Jeju, Korea, May. 2011",
    "date": "",
@@ -3845,7 +3845,7 @@
   {
    "no": 6,
    "year": 2011,
-   "authors": "Seungyoung Ahn and Joungho Kim",
+   "authors": "Seungyoung Ahn, Joungho Kim",
    "title": "Magnetic Field Design for High Efficient and Low EMF Wireless Power Transfer in On-Line Electric Vehicle",
    "venue": "European Conference on Antennas and Propagation(EuCap),Rome, Italy, Apr. 2011, pp. 4148-4151",
    "date": "",
@@ -3855,7 +3855,7 @@
   {
    "no": 5,
    "year": 2011,
-   "authors": "Seungyoung Ahn, Ju Yong Lee, Dong-Ho Cho, and Joungho Kim",
+   "authors": "Seungyoung Ahn, Ju Yong Lee, Dong-Ho Cho, Joungho Kim",
    "title": "Magnetic Field Design for Low EMF and High Efficiency Wireless Power Transfer System in On-Line Electric Vehicle",
    "venue": "CIRP Design Conference(CIRP), Daejeon, Korea, Mar. 2011, pp. 233-239",
    "date": "",
@@ -3865,7 +3865,7 @@
   {
    "no": 4,
    "year": 2010,
-   "authors": "Seungyoung Ahn, Taigon Song, Heejae Lee, Junggun Byun, Deogsoo Kang, Yangbae Chun, Jae-Ha Yim, Junso Pak, Chun taek Rim, Dong-Ho Cho, and Joungho Kim",
+   "authors": "Seungyoung Ahn, Taigon Song, Heejae Lee, Junggun Byun, Deogsoo Kang, Yangbae Chun, Jae-Ha Yim, Junso Pak, Chun taek Rim, Dong-Ho Cho, Joungho Kim",
    "title": "Active Shield to Minimize Magnetic Flux Density for On-Line Electric Vehicle (OLEV) Application",
    "venue": "Electromagnetic Compatibility Europe Conference(EMC Europe),Wroclaw, Poland, Sep. 2010, pp. 269-272",
    "date": "",
@@ -3875,7 +3875,7 @@
   {
    "no": 3,
    "year": 2010,
-   "authors": "Taigon Song, Seungyoung Ahn, Heejae Lee, Junggun Byun, Dong-Ho Cho, and Joungho Kim",
+   "authors": "Taigon Song, Seungyoung Ahn, Heejae Lee, Junggun Byun, Dong-Ho Cho, Joungho Kim",
    "title": "An Analog Swithcing (Non PWM) High Power Inverter for EMI Suppression in ON-Line Electric Vehicle (OLEV)",
    "venue": "Electromagnetic Compatibility Europe(EMC Europe), Wroclaw, Poland, Sep. 2010, pp. 832-835",
    "date": "",
@@ -3885,7 +3885,7 @@
   {
    "no": 2,
    "year": 2010,
-   "authors": "Seungyoung Ahn, Junso Pak, Taigon Song, Heejae Lee, Junggun Byun, Deogsoo Kang, Cheol-Seung Choi, Eunjung Kim, Jiyun Ryu, Mijoo Kim, Yangbae Chun, Jae-Ha Yim, Dong Ho Cho, and Joungho Kim",
+   "authors": "Seungyoung Ahn, Junso Pak, Taigon Song, Heejae Lee, Junggun Byun, Deogsoo Kang, Cheol-Seung Choi, Eunjung Kim, Jiyun Ryu, Mijoo Kim, Yangbae Chun, Jae-Ha Yim, Dong Ho Cho, Joungho Kim",
    "title": "VLF Electromagnetic Field Design for On-Line Electric Vehicle",
    "venue": "Asian-Pacific Radio Science Conference(APRSC), Toyama, Japan, Sep. 2010, pp. E2-6",
    "date": "",
@@ -3895,7 +3895,7 @@
   {
    "no": 1,
    "year": 2010,
-   "authors": "Seungyoung Ahn, Junso Pak, Taigon Song, Heejae Lee, Junggun Byun, Deogsoo Kang, Cheol-Seung Choi, Yangbae Chun, Chun taek Rim, Jae-Ha Yim, Dong-Ho Cho, and Joungho Kim",
+   "authors": "Seungyoung Ahn, Junso Pak, Taigon Song, Heejae Lee, Junggun Byun, Deogsoo Kang, Cheol-Seung Choi, Yangbae Chun, Chun taek Rim, Jae-Ha Yim, Dong-Ho Cho, Joungho Kim",
    "title": "Low Frequency Electromagnetic Field Reduction Techniques for the On-Line Electric Vehicle (OLEV)",
    "venue": "IEEE Electromagnetic Compatibility Symposium(EMC), Florida, USA, Jul. 2010, pp. 625-630",
    "date": "",
@@ -3939,7 +3939,7 @@
    "year": 2026,
    "authors": "이유섭, 이상욱, 이재원, 김현우, 이진욱, 최강민, 안승영",
    "title": "베이스플레이트 접근이 제한된 환경에서의 전력 모듈 기생 커패시턴스 추출 방법",
-   "venue": "한국전자파학회 하계종합학술대회.2026",
+   "venue": "한국전자파학회 하계종합학술대회 2026",
    "date": "",
    "location": "",
    "link": ""
@@ -4067,7 +4067,7 @@
   {
    "no": 211,
    "year": 2026,
-   "authors": "박준혁, 류승훈, 김현우",
+   "authors": "박준혁, 류승훈, 김현우, 안승영",
    "title": "임피던스 변동 감소를 위한 접지 평면의 메쉬 구조 설계 방법",
    "venue": "한국전자파학회 동계종합학술대회 2026",
    "date": "",
@@ -4097,7 +4097,7 @@
   {
    "no": 208,
    "year": 2026,
-   "authors": "이현수",
+   "authors": "이현수, 우성호, 허성렬, 이상욱, 이재원, 이창민, 강민석, 안승영",
    "title": "전기차 무선전력전송 시스템에서 효율적인 EMI 감소를 위한 고조파 자기장 균형 방법",
    "venue": "한국전자파학회 동계종합학술대회 2026",
    "date": "",
@@ -4107,7 +4107,7 @@
   {
    "no": 207,
    "year": 2026,
-   "authors": "이진욱",
+   "authors": "이진욱, 류승훈, 이상욱, 김현우, 안승영, 김지성",
    "title": "초광대역 공통모드 노이즈 억제를 위한 가변형 다단 공통모드 필터 설계",
    "venue": "한국전자파학회 동계종합학술대회 2026",
    "date": "",
@@ -4117,7 +4117,7 @@
   {
    "no": 206,
    "year": 2026,
-   "authors": "",
+   "authors": "이상욱, 이재원, 하승민, 김홍석, 김지성, 신동일, 우세민, 손석현, 안승영",
    "title": "Common mode 및 Differential mode 노이즈 예측을 위한 Interior Permanent Magnet Synchronous Motor의 시변 임피던스 모델링 방법",
    "venue": "한국전자파학회 동계종합학술대회 2026",
    "date": "",
@@ -4137,7 +4137,7 @@
   {
    "no": 204,
    "year": 2026,
-   "authors": "김현우",
+   "authors": "김현우, 박동렬, 이창민, 류승훈, 이성희, 이상욱, 김동균, 이진욱, 안승영",
    "title": "고밀도 인터커넥트 시스템을 위한 주파수 영역 기반 신호 무결성 평가 방법",
    "venue": "2026 한국전자파학회 동계종합학술대회",
    "date": "",
@@ -4258,7 +4258,7 @@
    "no": 192,
    "year": 2025,
    "authors": "이창민, 이재원, 이현수, 전양배, 권혁춘, 박용호, 안승영",
-   "title": "한국전자파학회 하계종합학술대회 2025",
+   "title": "전자기파 근거리장 노출 상황에서 전력밀도 분석",
    "venue": "한국전자파학회 하계종합학술대회 2025",
    "date": "",
    "location": "",
@@ -4338,7 +4338,7 @@
    "no": 184,
    "year": 2025,
    "authors": "최강민, 이재원, 김홍석, 김지성, 안승영",
-   "title": "피그테일 방식에서 자기장 방사 저감을 위한 커패시터 활용 분석",
+   "title": "피그테일에서 자기장 방사 저감을 위한 커패시터 활용 효과 분석",
    "venue": "한국전자파학회 동계종합학술대회 2025",
    "date": "",
    "location": "",
@@ -4997,7 +4997,7 @@
   {
    "no": 118,
    "year": 2023,
-   "authors": "이성희",
+   "authors": "이성희, 김현웅, 박동렬, 류승훈, 안장용, 안승영",
    "title": "강화학습 기반 3차원-직접 회로의 다중 전력망 전원 잡음을 고려한 디커플링 커패시터 최적화 방법",
    "venue": "한국전자파학회 동계종합학술대회 2023",
    "date": "",
@@ -5388,7 +5388,7 @@
    "no": 79,
    "year": 2021,
    "authors": "박가경, 김현웅, 안승영",
-   "title": "박가경, 김현웅, 안승영, \"분전반 구성요소 SPICE 모델링을 통한 전자기 펄스 전도 분석\", 한국정보통신설비학회 추계학술대회 2021",
+   "title": "분전반 구성요소 SPICE 모델링을 통한 전자기 펄스 전도 분석",
    "venue": "한국정보통신설비학회 추계학술대회 2021",
    "date": "",
    "location": "",
@@ -5398,7 +5398,7 @@
    "no": 78,
    "year": 2021,
    "authors": "최세민, Nguyen Minh Nghiem, 안장용, 이숭근, 김종훈, 안승영",
-   "title": "최세민, Nguyen Minh Nghiem, 안장용, 이숭근, 김종훈, 안승영, \"CE 분석을 위한 Embedded MOSFET 모델링 기법\", 한국정보통신설비학회 추계학술대회 2021",
+   "title": "CE 분석을 위한 Embedded MOSFET 모델링 기법",
    "venue": "한국정보통신설비학회 추계학술대회 2021",
    "date": "",
    "location": "",
@@ -5408,7 +5408,7 @@
    "no": 77,
    "year": 2021,
    "authors": "류승훈, 안장용, 안승영",
-   "title": "류승훈, 안장용, 안승영, \"전기차 무선충전 시스템에 의한 근거리장 통신에 미치는 전자기 간섭 분석\", 한국정보통신설비학회 추계학술대회 2021",
+   "title": "전기차 무선충전 시스템에 의한 근거리장 통신에 미치는 전자기 간섭 분석",
    "venue": "한국정보통신설비학회 추계학술대회 2021",
    "date": "",
    "location": "",
@@ -5418,7 +5418,7 @@
    "no": 76,
    "year": 2021,
    "authors": "박동렬, 안장용, 최준성, 안승영",
-   "title": "박동렬, 안장용, 최준성, 안승영, \"V2X 보안을 위한 신호 잡음화 기법\", 한국정보통신설비학회 추계학술대회 2021",
+   "title": "V2X 보안을 위한 신호 잡음화 기법",
    "venue": "한국정보통신설비학회 추계학술대회 2021",
    "date": "",
    "location": "",
@@ -5788,7 +5788,7 @@
    "no": 39,
    "year": 2020,
    "authors": "정다원, 김동욱, 김종욱, 김해림, 박재형, 김준호, 박성민, 안승영",
-   "title": "\"무선 충전 시스템에 의해 카디악 모니터링 센서에 발생되는 노이즈 현상 분석\"",
+   "title": "무선 충전 시스템에 의해 카디악 모니터링 센서에 발생되는 노이즈 현상 분석",
    "venue": "한국전자파학회 하계종합학술대회. 2020",
    "date": "",
    "location": "",
