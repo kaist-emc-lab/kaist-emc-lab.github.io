@@ -1,0 +1,20 @@
+{
+ "name": "KAIST EMC Lab",
+ "description": "KAIST Electromagnetic Compatibility Laboratory: research in electromagnetic compatibility, signal and power integrity, and wireless power transfer.",
+ "headline": "Electromagnetics for mobility, semiconductors and wireless power.",
+ "subhead": "The Electromagnetic Compatibility Laboratory at KAIST studies EMC, signal and power integrity, and wireless power transfer, including KAIST's Shaped Magnetic Field in Resonance (SMFIR) technology.",
+ "hero_image": "/files/files/thumbnails/888/006/1920x750.crop.jpg",
+ "professor_photo": "/assets/img/professor.png",
+ "research_intro": "From noise coupling inside a chip package to magnetic fields around a wireless charger, we model, measure and design electromagnetic behaviour in electronic systems.",
+ "people_intro": "Professor, visiting professors, researchers, students, staff and alumni of the KAIST EMC Lab.",
+ "address_line1": "316, Faculty Wing (3F), KAIST Munji Campus",
+ "address_line2": "193, Munji-ro, Yuseong-gu, Daejeon, 34051, Republic of Korea",
+ "recruit_en": "The EMC Lab is always looking for motivated new graduate students (Cho Chun Shik Graduate School of Mobility / Division of Future Vehicle / AX).",
+ "recruit_ko": "EMC 연구실은 열정 있고 우수한 신입생을 상시 모집하고 있습니다. 연구실에 대해 궁금한 점이나 지원 관련 문의 사항이 있으시면 연구실 학생 대표에게 언제든 편하게 연락 주시기 바랍니다. (조천식모빌리티대학원 / 미래자동차학제전공 / AX학과)",
+ "recruit_contact": "연구실 학생 대표: 이현수 박사과정 · hyunsoolee@kaist.ac.kr",
+ "themes": {
+  "emc": {"desc": "Evaluating and reducing electromagnetic interference so that electronic devices and systems work reliably together, and assessing human exposure to electromagnetic fields.", "topics": "EMF human exposure · EMC noise analysis · component measurement and modeling · AI-based EMC design"},
+  "sipi": {"desc": "Keeping signals clean and power delivery stable in high-speed channels and advanced semiconductor packages.", "topics": "Advanced package modeling · high-speed channel design · AI-based SI/PI design"},
+  "wpt": {"desc": "Designing wireless charging systems for electric vehicles, railways and robots, with low leakage fields and high efficiency.", "topics": "WPT system design · EMF/EMI reduction · object detection"}
+ }
+}

@@ -1,4 +1,2050 @@
----
-layout: null
----
-[{% for entry in site.data.news %}{{ entry[1] | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}]
+[
+ {
+  "id": "12181",
+  "title": "우성호 교수님, 젊은연구자상 수상",
+  "paragraphs": [
+   "연구실 졸업생이신 우성호 교수님께서, 2026년 한국전자파학회 정기총회에서 젊은 연구자상을 수상하셨습니다!",
+   "다시한번 축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/181/012/a1ea0a55a8b674c2f38e8fbcd4e7f5eb.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/181/012/c5ad604cc04ab11fa45017d9e9ef9d82.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2026-12-02",
+  "thumb": "/files/thumbs/files/attach/images/154/181/012/a1ea0a55a8b674c2f38e8fbcd4e7f5eb.jpg"
+ },
+ {
+  "id": "12186",
+  "title": "신유준 교수님, 젊은연구자상 수상",
+  "paragraphs": [
+   "연구실 졸업생이신 신유준교수님께서, 2026년 한국전자파학회 정기총회에서 젊은 연구자상을 수상하셨습니다!",
+   "다시한번 축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/186/012/781c5212986ae4c17ed03174019416fd.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/186/012/14fe25cf67c118f61ef026cff28a4766.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2026-12-02",
+  "thumb": "/files/thumbs/files/attach/images/154/186/012/781c5212986ae4c17ed03174019416fd.jpg"
+ },
+ {
+  "id": "12155",
+  "title": "김현우 박사과정, 2026년 전파분야 논문 공모전 원장상(우수상) 수상",
+  "paragraphs": [
+   "김현우 박사과정이 2026년 전파분야 논문 공모전 원장상(우수상) 수상하셨습니다!",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/155/012/8c387d0d8ffa33022b65318224a0ca18.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/155/012/11d8ad11609356945df5c652681f9c45.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2026-11-30",
+  "thumb": "/files/thumbs/files/attach/images/154/155/012/8c387d0d8ffa33022b65318224a0ca18.jpg"
+ },
+ {
+  "id": "12158",
+  "title": "안승영 교수님, 우수위원회상 수상",
+  "paragraphs": [
+   "안승영 교수님께서, 한국전자파학회 우수위원회상을 수상하셨습니다!",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/158/012/aecac9d49f5210eb072ec69fc126a388.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/158/012/e5954cd3dcbf47671ae2ba539902d2bf.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2026-11-30",
+  "thumb": "/files/thumbs/files/attach/images/154/158/012/aecac9d49f5210eb072ec69fc126a388.jpg"
+ },
+ {
+  "id": "12139",
+  "title": "안승영 교수님, 2027 IEEE Fellow(석학회원) 선임",
+  "paragraphs": [
+   "KAIST 조천식모빌리티대학원 안승영 교수님께서 국제전기전자공학회(IEEE, Institute of Electrical and Electronics Engineers)의 2027년도 석학회원(Fellow)으로 선임되셨습니다.",
+   "안승영 교수님께서는 무선 전력 전송 시스템의 EMF/EMI 저감 및 인체 노출 평가 분야에서 탁월한 학술적·기술적 기여를 인정받아 IEEE Fellow로 선정되셨습니다.",
+   "IEEE Fellow는 전기·전자·정보통신 및 관련 공학 분야에서 뛰어난 연구 성과를 거두고 학문과 기술 발전에 크게 기여한 연구자에게 부여되는 IEEE 최고 등급의 회원 자격입니다.",
+   "안승영 교수님의 IEEE Fellow 자격은 2027년 1월 1일부터 공식적으로 발효됩니다.",
+   "안승 영 교수님의 IEEE Fellow 선임을 진심으로 축하드립니다."
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/139/012/380e90170ef19c73ae95a389366dbff2.png"
+   }
+  ],
+  "links": [],
+  "date": "2026-11-27",
+  "thumb": "/files/thumbs/files/attach/images/154/139/012/380e90170ef19c73ae95a389366dbff2.jpg"
+ },
+ {
+  "id": "11968",
+  "title": "최강민 박사과정 조천식모빌리티대학원 공로상 수상",
+  "paragraphs": [
+   "2026년도 조천식모빌리티대학원 가을학기 개강행사에서 최강민 박사과정이 공로상을 수상하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/968/011/a523686db5ebe20864b3cc59eea375f7.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2026-10-06",
+  "thumb": "/files/thumbs/files/attach/images/154/968/011/a523686db5ebe20864b3cc59eea375f7.jpg"
+ },
+ {
+  "id": "11929",
+  "title": "황가람 박사, 세계적인 반도체 학회 '핫칩스 2026'에서 삼성전자 대표로 LPDDR5X-PIM 세부 사양 발표",
+  "paragraphs": [
+   "우리 연구실 박사 졸업생이신 황가람 박사님께서 미국 스탠퍼드대에서 열린 세계 최고 권위의 반도체 학회 '핫칩스 2026(Hot Chips 2026)'에 삼성전자 대표 발표자로 참가하셨습니다. 전 세계 반도체 기업들의 기술 경연장인 '핫칩스' 무대에서, 선배님께서 삼성전자의 차세대 핵심 메모리인 'LPDDR5X-PIM'의 세부 사양을 직접 발표하시며 글로벌 반도체 산업의 기술 혁신을 이끄는 모습을 보여주셨습니다. 글로벌 기업 대표로서 최첨단 기술 혁신을 세계 최초로 발표하며 무대를 빛내주시며 연구실 구성원 모두에게 큰 자부심과 귀감이 되었습니다. 감사합니다!",
+   "출처: https://www.mk.co.kr/news/it/12136338"
+  ],
+  "images": [],
+  "links": [],
+  "date": "2026-09-03",
+  "thumb": ""
+ },
+ {
+  "id": "11891",
+  "title": "박준혁 석사과정, IEEE EMC-S Daejeon-Seoul Joint Chapter Chair Award 수상",
+  "paragraphs": [
+   "박준혁 석사과정이 , IEEE EMC-S Daejeon-Seoul Joint Chapter Chair Award 수상 하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/891/011/1a4c8656e8bb9041ecbba7210c3f8524.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2026-08-24",
+  "thumb": "/files/thumbs/files/attach/images/154/891/011/1a4c8656e8bb9041ecbba7210c3f8524.jpg"
+ },
+ {
+  "id": "11828",
+  "title": "이상욱 박사과정, 2026년도 EMC 장학금 수상",
+  "paragraphs": [
+   "이상욱 박사과정이 EMC 장학금을 수상했습니다!",
+   "다시한번 축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/828/011/2c67f27d46b8bcb7b322f42c814662ba.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/828/011/109a7070852e8fbd0ba9fc091dcfc09a.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2026-07-27",
+  "thumb": "/files/thumbs/files/attach/images/154/828/011/2c67f27d46b8bcb7b322f42c814662ba.jpg"
+ },
+ {
+  "id": "11831",
+  "title": "김현우 박사과정, 2026년도 EMC 장학금 수상",
+  "paragraphs": [
+   "김현우 박사과정이 , 2026 EMC 장학금을 수상했습니다.",
+   "다시한번 축하드립니다."
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/831/011/b0df6e89c39f1c630962ebfba0fe7ef9.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/831/011/5657b057b9c1b185e81ec852c944e824.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2026-07-27",
+  "thumb": "/files/thumbs/files/attach/images/154/831/011/b0df6e89c39f1c630962ebfba0fe7ef9.jpg"
+ },
+ {
+  "id": "11818",
+  "title": "안승영 교수님, 국토교통부장관 표창장 수상",
+  "paragraphs": [
+   "안승영 교수님께서 국토교통부장관님으로 부터 표창장을 수상하셨습니다!",
+   "철도 미래 핵심 인재 양성 체계 구축에 대한 공로를 인정받아 표창장을 수상하셨습니다!",
+   "다시 한번 축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/818/011/3ba70121a2ca6359690cb15a0ed0b416.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2026-07-21",
+  "thumb": "/files/thumbs/files/attach/images/154/818/011/3ba70121a2ca6359690cb15a0ed0b416.jpg"
+ },
+ {
+  "id": "11689",
+  "title": "정필후 석사과정, 최우수학생연구상 수상",
+  "paragraphs": [
+   "2026년 6월 15일 정필후 석사과정이 최우수학생연구상을 수상했습니다!",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/689/011/9910041efd11df6199b183e4d212802c.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/689/011/0b923169871bf862fc6c0b29a7bdcb3c.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/689/011/6fc944b42043ecbc8e3f973c6409407e.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2026-06-18",
+  "thumb": "/files/thumbs/files/attach/images/154/689/011/9910041efd11df6199b183e4d212802c.jpg"
+ },
+ {
+  "id": "11632",
+  "title": "안승영 교수님, KAIST 연구비 기관흡수액 준우수 기여상 수상",
+  "paragraphs": [
+   "안승영 교수님께서 지난 2025년 12월 17일 KAIST의 카이스트 연구비 기관 흡수액 준우수상자로 선정되셨습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/632/011/16959d61e6f9dc4d72154791f5bcfeb7.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/632/011/9c219aab81833798547d6049a16ce5c2.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2026-05-13",
+  "thumb": "/files/thumbs/files/attach/images/154/632/011/16959d61e6f9dc4d72154791f5bcfeb7.jpg"
+ },
+ {
+  "id": "11531",
+  "title": "김해림 박사 (공동 1저자), 이재원 박사(공동저자), 안승영 교수님(공동 교신저자), Nature Communications 논문 출판",
+  "paragraphs": [
+   "2026년 3월 11일 김해림 박사, 이재원 박사, 안승영 교수님께서 공저자로 참여하신 \"Low-frequency ionic-electronic coupling for energy-efficient noise-resilient wireless bioelectronics\" 논문이 Nature Communications에 출판되었습니다!",
+   "저널 전문은 nature 홈페이지 ( https://www.nature.com/articles/s41467-026-70331-4 ) 에서 확인하실 수 있습니다.",
+   "논문정보 : Ji Hong Kim, Haerim Kim, Jaewon Rhee, Joo Sung Kim, Hanbin Choi, Won Hyuk Choi, Seungyoung Ahn, and Do Hwan Kim, \"Low-frequency ionic-electronic coupling for energy-efficient noise-resilient wireless bioelectronics \", Nature Communications",
+   "다시한번 축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/531/011/df45e8c9eb612c9c1f75f780fd77b7f1.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2026-04-08",
+  "thumb": "/files/thumbs/files/attach/images/154/531/011/df45e8c9eb612c9c1f75f780fd77b7f1.jpg"
+ },
+ {
+  "id": "11527",
+  "title": "이상욱 박사과정, 최우수 학생연구상 수상",
+  "paragraphs": [
+   "이상욱 박사과정이 최우수 학생 연구상을 수상했습니다!",
+   "다시한번 축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/527/011/798b6d7e778ccc60334dbd80ee2be991.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2026-04-03",
+  "thumb": "/files/thumbs/files/attach/images/154/527/011/798b6d7e778ccc60334dbd80ee2be991.jpg"
+ },
+ {
+  "id": "11513",
+  "title": "전유빈 석사과정, 대학생 창의설계 경진대회 우수 논문상 수상",
+  "paragraphs": [
+   "전유빈 석사과정이 한국전자파학회 동계종합학술대회에서 대학생 창의설계 경진대회 우수 논문상을 수상했습니다.",
+   "진심으로 축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/513/011/7333bdc56dacca77f0a19f712c831939.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2026-03-17",
+  "thumb": "/files/thumbs/files/attach/images/154/513/011/7333bdc56dacca77f0a19f712c831939.jpg"
+ },
+ {
+  "id": "11435",
+  "title": "이현수 박사과정, IEEE EMC-S Daejeon-Seoul Joint Chapter Chair Award 수상",
+  "paragraphs": [
+   "이현수 박사과정이 2026 동계전자파학술대회에서 IEEE EMC-S Daejeon-Seoul Joint Chapter Chair Award를 수상했습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/435/011/92ebefa45f25afc834b44fdaa220b986.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2026-03-03",
+  "thumb": "/files/thumbs/files/attach/images/154/435/011/92ebefa45f25afc834b44fdaa220b986.jpg"
+ },
+ {
+  "id": "11394",
+  "title": "이재원 박사, 박사학위 최우수 논문상 수상",
+  "paragraphs": [
+   "이재원 박사님께서 박사학위 최우수 논문상을 수상했습니다!",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/394/011/1d0e269d8fd37c6fea32b605b2213292.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/394/011/f016d694234bb4f970787ed67af021e5.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2026-02-19",
+  "thumb": "/files/thumbs/files/attach/images/154/394/011/1d0e269d8fd37c6fea32b605b2213292.jpg"
+ },
+ {
+  "id": "11319",
+  "title": "전유빈 석사과정, 국가우수(이공계)장학생 선발",
+  "paragraphs": [
+   "전유빈 과정이 국가우수(이공계)장학생으로 선발되었습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/319/011/d03b0656956cd42bba195d4414a8a1d1.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2026-01-05",
+  "thumb": "/files/thumbs/files/attach/images/154/319/011/d03b0656956cd42bba195d4414a8a1d1.jpg"
+ },
+ {
+  "id": "11184",
+  "title": "김현우 박사과정, 2025 IEEE Workshop on Advanced Interconnects (WAI), Best Paper Award 수상",
+  "paragraphs": [
+   "2025년 중국 Ningbo에서 열린 IEEE International Workshop on Advanced Interconnects에서",
+   "김현우 박사과정이 Best Paper Award를 수상하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/184/011/5d05c672bfa15b927cf03c6b3a41031d.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/184/011/f7ae7f6020c850144eb6008db8a997c3.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/184/011/9e3fb46c6908c21b94edf2163b1b170d.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2025-11-11",
+  "thumb": "/files/thumbs/files/attach/images/154/184/011/5d05c672bfa15b927cf03c6b3a41031d.jpg"
+ },
+ {
+  "id": "11154",
+  "title": "허성렬 박사, 무선충전 모빌리티 솔루션 기업 '코일즈' 설립 및 기술 상용화 본격화",
+  "paragraphs": [
+   "EMC 연구실 졸업생 허성렬 박사님께서 24년 8월에 로봇·드론 등 차세대 모빌리티를 위한 무선충전 솔루션 기업 코일즈(COILS)를 창업하셨습니다. 박사님은 현재 다중 코일 배열 및 스마트 제어 기술을 기반으로 효율적이고 안정적인 무선충전 시스템을 개발하고 있고, 해당 기술은 물류로봇, 드론, UAM 등 다양한 분야로 확장될 전망입니다. 박사님의 도전과 성과를 진심으로 축하드리며, 앞으로의 활약을 응원합니다. https://plus.hankyung.com/apps/newsinside.view?aid=202502082380d&category=&sns=y"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/154/011/6c1e0e012a055a500bc1026c93a89233.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2025-10-26",
+  "thumb": "/files/thumbs/files/attach/images/154/154/011/6c1e0e012a055a500bc1026c93a89233.jpg"
+ },
+ {
+  "id": "11128",
+  "title": "이현수 박사과정 조천식모빌리티대학원 공로상 수상",
+  "paragraphs": [
+   "2025년도 조천식모빌리티대학원 가을학기 개강행사에서",
+   "이현수 박사과정이 공로상을 수상하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/128/011/448dc2327dfb3ff0711f0bf9926018fd.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/128/011/63e7d25629d65bc582bfd0053326b419.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2025-09-19",
+  "thumb": "/files/thumbs/files/attach/images/154/128/011/448dc2327dfb3ff0711f0bf9926018fd.jpg"
+ },
+ {
+  "id": "11121",
+  "title": "이재원 연구교수 조천식모빌리티대학원 최우수 학생연구상 수상",
+  "paragraphs": [
+   "이재원 연구교수님께서 조천식모빌리티대학원 최우수 학생연구상을 수상하셨습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/121/011/e6593f4bea29fbe9316e2835d8adeaa2.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2025-09-19",
+  "thumb": "/files/thumbs/files/attach/images/154/121/011/e6593f4bea29fbe9316e2835d8adeaa2.jpg"
+ },
+ {
+  "id": "10865",
+  "title": "이재원 박사과정, 2025년도 EMC 장학금 수상",
+  "paragraphs": [
+   "2025년 7월 10일, EMC KOREA 2025에서 이재원 박사과정이 2025년도 EMC 장학생으로 선발되어 장학금을 수상했습니다.",
+   "진심으로 축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/865/010/939e78654d8921a2b56f8d226f1e8ca0.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/865/010/cffef44862ebfbd33035aea436fe5ca0.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2025-07-13",
+  "thumb": "/files/thumbs/files/attach/images/154/865/010/939e78654d8921a2b56f8d226f1e8ca0.jpg"
+ },
+ {
+  "id": "10720",
+  "title": "이현수 박사과정, EVTeC 2025 Young Investigators Award 수상",
+  "paragraphs": [
+   "이현수 박사과정이 2025년 5월 19일부터 21일까지 일본 요코하마에서 열린 EVTeC 2025에서 Young Investigators Award를 수상하였습니다.",
+   "진심으로 축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/720/010/70fd338f9c18a1f3388220b598701112.png"
+   }
+  ],
+  "links": [],
+  "date": "2025-05-23",
+  "thumb": "/files/thumbs/files/attach/images/154/720/010/70fd338f9c18a1f3388220b598701112.jpg"
+ },
+ {
+  "id": "10427",
+  "title": "이재원 박사과정, 2025 한국전자파학회 동계종합학술대회 우수논문상 수상",
+  "paragraphs": [
+   "이재원 박사과정이 2025년 2월 12일부터 15일까지 제주 ICC에서 열린 한국전자파학회 동계종합학술대회에서 우수논문상를 수상하였습니다.",
+   "진심으로 축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/427/010/914e53415b2f2dc33becfe8c0edbb36b.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2025-02-20",
+  "thumb": "/files/thumbs/files/attach/images/154/427/010/914e53415b2f2dc33becfe8c0edbb36b.jpg"
+ },
+ {
+  "id": "10411",
+  "title": "한국과학기술원 EMC 연구실, 2025 한국전자파학회 동계종합학술대회 최다논문투고상 수상",
+  "paragraphs": [
+   "EMC 연구실이 2025 한국전자파학회 동계종합학술대회에서 최다논문투고상을 수상하였습니다.",
+   "다들 수고 많으셨습니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/411/010/4e0904570143461fd7c6c9bd40274bdc.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2025-02-17",
+  "thumb": "/files/thumbs/files/attach/images/154/411/010/4e0904570143461fd7c6c9bd40274bdc.jpg"
+ },
+ {
+  "id": "10279",
+  "title": "이재원 박사과정, AWPT 2024 Best Student Award 수상",
+  "paragraphs": [
+   "이재원 박사과정이 2024년 12월 5일부터 12월 7일까지 대만 Taichung에서 열린",
+   "AWPT 2024에서 Best Student Award를 수상하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/279/010/fdbd67442a8375a6b626ab31ce9f6174.PNG"
+   }
+  ],
+  "links": [],
+  "date": "2024-12-11",
+  "thumb": "/files/thumbs/files/attach/images/154/279/010/fdbd67442a8375a6b626ab31ce9f6174.jpg"
+ },
+ {
+  "id": "10275",
+  "title": "이상욱 박사과정, 한국전자파학회 추계학술대회 우수논문상 수상",
+  "paragraphs": [
+   "이상욱 박사과정이 2024 한국전자파학회 추계학술대회에서 우수논문상을 수상하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/275/010/1b926158548e81ddd03e33ac347b2887.png"
+   }
+  ],
+  "links": [],
+  "date": "2024-12-09",
+  "thumb": "/files/thumbs/files/attach/images/154/275/010/1b926158548e81ddd03e33ac347b2887.jpg"
+ },
+ {
+  "id": "10130",
+  "title": "허성렬 박사과정, 2024 대한전기학회 하계학술대회 우수논문상 수상",
+  "paragraphs": [
+   "2024년 7월 10일부터 7월 13일까지 제주 국제컨벤션센터에서 열린 대한전기학회 하계학술대회에서",
+   "허성렬 박사과정이 우수논문상을 수상하였습니다!",
+   "허성렬 박사과정은 'LCC-S 토폴로지를 이용한 무선 전력 전송 시스템에서 고조파 분석을 통한 결합계수추출 정확도 향상 방법'을 주제로 발표하였고, 무선전력전송연구회에 발표된 논문 중 우수논문으로 선정되었습니다!",
+   "무선전력전송 분야의 발전에 기여하는 훌륭한 발표해주신 허성렬 박사과정, 다시 한 번 축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/modules/editor/components/emoticon/tpl/images/msn/msn005.gif"
+   },
+   {
+    "img": "/files/modules/editor/components/emoticon/tpl/images/msn/msn040.gif"
+   },
+   {
+    "img": "/files/modules/editor/components/emoticon/tpl/images/msn/msn032.gif"
+   },
+   {
+    "img": "/files/files/attach/images/154/130/010/bcfc11e0f960501a6f96f6d57a5ecfe1.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/130/010/d8d39dbad559f27ba539698b96d3fdba.png"
+   }
+  ],
+  "links": [],
+  "date": "2024-09-05",
+  "thumb": "/files/thumbs/modules/editor/components/emoticon/tpl/images/msn/msn005.jpg"
+ },
+ {
+  "id": "10105",
+  "title": "김현우 박사과정, 2024 한국전자파학회 하계학술대회 대상 수상",
+  "paragraphs": [
+   "2024년 8월 21일부터 24일까지 강원도 평창 알펜시아 리조트에서 개최한 한국전자파학회 하계학술대회에서",
+   "김현우 박사과정이 대상을 수상하였습니다!",
+   "김현우 박사과정은 임의의 형상을 가지는 다층 PCB상에서의 신호 및 전력 무결성의 빠른 동시 시뮬레이션을 위한 효율적인 SPICE 호환 모델'을 주제로 발표하였습니다.",
+   "EMC 연구실에서 함께한 첫 국내 학술대회에서 대상 수상을 함께하고 축하해 줄 수 있어 행복했습니다.",
+   "김현우 박사과정, 다시 한 번 축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/modules/editor/components/emoticon/tpl/images/msn/msn005.gif"
+   },
+   {
+    "img": "/files/modules/editor/components/emoticon/tpl/images/msn/msn019.gif"
+   },
+   {
+    "img": "/files/modules/editor/components/emoticon/tpl/images/msn/msn034.gif"
+   },
+   {
+    "img": "/files/modules/editor/components/emoticon/tpl/images/msn/msn032.gif"
+   },
+   {
+    "img": "/files/files/attach/images/154/105/010/ef398eb413382994f4a4953d4eb8a25d.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/105/010/62b1d3e96daa314aff14c7f92b114c5b.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/105/010/16c397c7d06871f079096dc896e99b80.PNG"
+   }
+  ],
+  "links": [],
+  "date": "2024-08-26",
+  "thumb": "/files/thumbs/modules/editor/components/emoticon/tpl/images/msn/msn005.jpg"
+ },
+ {
+  "id": "10060",
+  "title": "안승영 교수님 IEEE EMC Society Technical Achievement Award 수상 (EMC+SIPI 2024)",
+  "paragraphs": [
+   "안승영 교수님께서 2024년 8월 5일부터 8월 9일까지 미국 Arizona 주 Phoenix에서 열린",
+   "IEEE EMC+SIPI Symposium에서 'Understanding and reducing EMF/EMI in wireless power transfer systems'에 대한",
+   "contribution을 인정받아 Technical Achievement Award를 수상하셨습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/060/010/75f7a245bddf926a07bf2f12bba52cf6.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/060/010/171950103c5297aaa8f309d52a414b2d.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/060/010/f054415a1a72e001be79394d8cd0d757.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2024-08-12",
+  "thumb": "/files/thumbs/files/attach/images/154/060/010/75f7a245bddf926a07bf2f12bba52cf6.jpg"
+ },
+ {
+  "id": "10053",
+  "title": "이성희 박사과정, IEEE EMC Society, 2024 Best SIPI Student Paper Award 수상 (EMC+SIPI 2024)",
+  "paragraphs": [
+   "이성희 박사과정이 2024년 8월 5일부터 8월 9일까지 미국 Arizona 주 Phoenix에서 열린",
+   "IEEE EMC+SIPI Symposium에서 Best SIPI Student Paper Award를 수상하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/053/010/e9ca249ddc844722eee68180e63ee61b.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/053/010/55c2208395996c6210baec716776542d.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/053/010/11b24402ffeba46b10581a4148c48782.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2024-08-12",
+  "thumb": "/files/thumbs/files/attach/images/154/053/010/e9ca249ddc844722eee68180e63ee61b.jpg"
+ },
+ {
+  "id": "10057",
+  "title": "류승훈 박사과정, IEEE EMC Society, 2024 Best SIPI Symposium Paper Award - Honorable Mention 수상 (EMC+SIPI 2024)",
+  "paragraphs": [
+   "류승훈 박사과정이 2024년 8월 5일부터 8월 9일까지 미국 Arizona 주 Phoenix에서 열린",
+   "IEEE EMC+SIPI Symposium에서 Best SIPI Paper Award - Honorable Mention을 수상하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/057/010/ebabdabd30c52b7c2357283423493143.PNG"
+   },
+   {
+    "img": "/files/files/attach/images/154/057/010/96959e00c1d3621149ad9ddb212ca08c.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/057/010/102b3af19783d1d8106f3b72f0aaee39.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2024-08-12",
+  "thumb": "/files/thumbs/files/attach/images/154/057/010/ebabdabd30c52b7c2357283423493143.jpg"
+ },
+ {
+  "id": "9954",
+  "title": "박동렬, 이성희 박사과정, EMC 장학금 수상",
+  "paragraphs": [
+   "2024년 7월 11일, 한국과학기술원 문지캠퍼스에서 개최한 EMC Korea 2024에서",
+   "우리 EMC 연구실의 박동렬, 이성희 박사과정이 EMC 장학생으로 선발되어 장학금을 수상 받았습니다!",
+   "한국전자파학회 EMC 기술연구회에서는 전자파적합성 분야의 연구 진흥을 위해서 EMC 분야 우수 대학(원)생들에게 (주)이엠시스(EMCIS)의 후원을 받아 매년 장학금을 지원하고 있습니다.",
+   "올해, 2024년도에는 우리 EMC 연구실에서 두 박사과정이 선발되었습니다.",
+   "미래 우리나라의 EMC 분야를 이끌 박동렬, 이성희 박사과정의 장학금 수상을 축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/modules/editor/components/emoticon/tpl/images/msn/msn040.gif"
+   },
+   {
+    "img": "/files/modules/editor/components/emoticon/tpl/images/msn/msn032.gif"
+   },
+   {
+    "img": "/files/modules/editor/components/emoticon/tpl/images/msn/msn019.gif"
+   },
+   {
+    "img": "/files/files/attach/images/154/954/009/6d336780c5b7978ff413562013fdc46c.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/954/009/84501d4314ecc4402964c2fac0d72ead.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/954/009/611e8037b4e7b2a20bbaf48cfb8e2319.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/954/009/2acc18dd45f896dd179f534c90a65e9c.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/954/009/550faa0394d719005a05e2c729988dd0.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2024-07-14",
+  "thumb": "/files/thumbs/modules/editor/components/emoticon/tpl/images/msn/msn040.jpg"
+ },
+ {
+  "id": "9952",
+  "title": "코레일, KAIST 조천식모빌리티대학원과 함께 '철도표준 모빌리티 학과' 설립",
+  "paragraphs": [
+   "2024년 7월 2일 카이스트 대전 본원에서 카이스트와 코레일은 '한국철도-KAIST 철도표준 모빌리티 학과(석사과정)' 설치 협약식을 가졌습니다.",
+   "협약식에는 한문희 코레일 사장과 이광형 카이스트 총장을 비롯한 두 기관 관계자 10여명이 참석했습니다.",
+   "그리고 그 영광스러운 자리에 저희 안승영 교수님도 함께했습니다.",
+   "한국철도공사(코레일)는 미래 모빌리티 전문인재 양성을 위해 한국과학기술원(카이스트)와 함께 직원 대상의 '철도표준 모빌리티 학과'를 설립했습니다! 신설되는 철도표준 모빌리티 학과는 카이스트 조천식모빌리티대학원 내 석사과정으로 운영되는 계약 학과로서, 철도차량 ,철도시설 ,철도전기 ,철도경영 등 4개 전공으로 구성됩니다.",
+   "코레일은 내년 3월부터 5년간 매년 재직자 20명을 파견해 전문인력 100명을 배출하며, 학비를 전액 지원하고",
+   "연구과제 성과보고회 개최, 사후 관리 프로그램 제공 등 연구성과가 현장에 활용될 수 있도록 뒷받침할 계획이라고 밝혔습니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/modules/editor/components/emoticon/tpl/images/msn/msn040.gif"
+   },
+   {
+    "img": "/files/files/attach/images/154/952/009/84e6ee2d80e57ca0da24842a3d69116d.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2024-07-14",
+  "thumb": "/files/thumbs/modules/editor/components/emoticon/tpl/images/msn/msn040.jpg"
+ },
+ {
+  "id": "9691",
+  "title": "이성희 박사과정, 2024 한국전자파학회 동계종합학술대회 IEEE EMC-S Daejeon-Seoul Joint Chapter Chair Award 수상",
+  "paragraphs": [
+   "이성희 박사과정이 2024년 한국전자파학회 동계종합학술대회에서",
+   "IEEE EMC-S Daejeon-Seoul Joint Chapter Chair Award를 수상하셨습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/691/009/649ba2bb5fc6363d2af2472ba1489062.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/691/009/3b500b79c4d8257c843f2677b66c14b4.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/691/009/97231f8314e2099e65e525a04491b4d0.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2024-02-19",
+  "thumb": "/files/thumbs/files/attach/images/154/691/009/649ba2bb5fc6363d2af2472ba1489062.jpg"
+ },
+ {
+  "id": "9564",
+  "title": "이상욱 박사과정, 제22회 전파분야 대학(원)생 논문공모전 장려상 수상",
+  "paragraphs": [
+   "이상욱 박사과정이 제22회 전파분야 대학(원)생 논문공모전에서 장려상을 수상하였습니다.",
+   "11월 24일, 더케이호텔에서 한국전자파학회 추계학술대회에서 시상식을 진행하였습니다.",
+   "축하합니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/564/009/a92c82caa418d05dc164065adc9b1485.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/564/009/e2d7daa0adf244ce5aba70e915ef9938.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/564/009/1fa584346906954d1320f19d64e12a67.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2023-11-25",
+  "thumb": "/files/thumbs/files/attach/images/154/564/009/a92c82caa418d05dc164065adc9b1485.jpg"
+ },
+ {
+  "id": "9542",
+  "title": "전유빈 학부연구생, 추계한국정보통신설비학회 우수논문상 수상",
+  "paragraphs": [
+   "전유빈 학부연구생이 추계한국정보통신설비학회 우수논문상을 수상하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/542/009/bc68b3adecc044a2edc9b6e2a0110b78.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/542/009/856e05a2c6facab139c80f8023b1a337.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2023-11-20",
+  "thumb": "/files/thumbs/files/attach/images/154/542/009/bc68b3adecc044a2edc9b6e2a0110b78.jpg"
+ },
+ {
+  "id": "9535",
+  "title": "박동렬, 류승훈, 이재원 박사과정, 전유빈 학부연구생, UAM 올림피아드 전파환경부문 베스트혁신상 수상",
+  "paragraphs": [
+   "박동렬 박사과정, 류승훈 박사과정, 이재원 박사과정, 전유빈 학부연구생이",
+   "2023년 11월 2일 한서대학교 태안비행장에서 열린 전국 대학생 UAM 올림피아드 전파환경부문에서",
+   "베스트 혁신상과 부상 100만원을 수령하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/535/009/1cee143f74f1c6ff5a444a8e3cf95632.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/535/009/89c0a17f317ac5e35ada5eb87b478623.png"
+   },
+   {
+    "img": "/files/files/attach/images/154/535/009/c148a712b1d0366450ce59f1fdf25504.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2023-11-11",
+  "thumb": "/files/thumbs/files/attach/images/154/535/009/1cee143f74f1c6ff5a444a8e3cf95632.jpg"
+ },
+ {
+  "id": "9527",
+  "title": "김현웅 박사과정, 한국반도체산업협회 반도체장학생 선정",
+  "paragraphs": [
+   "김현웅 박사과정이 2023년 10월 한국반도체산업협회 제18회 장학사업에서 반도체 장학생으로 선정되었습니다.",
+   "김현웅 박사과정은 금년도에 삼성전자 추천을 받아 선정되었고 1,000만원의 장학금을 부상으로 받았습니다 .",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/527/009/adc7c3f497eaf75b5da031aeaa5687ca.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/527/009/2c9ea3185d3872654e0de43b6dca244a.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/527/009/75ee29f4d8411fa109892a235c4dd74a.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2023-11-11",
+  "thumb": "/files/thumbs/files/attach/images/154/527/009/adc7c3f497eaf75b5da031aeaa5687ca.jpg"
+ },
+ {
+  "id": "9524",
+  "title": "허성렬 박사과정, 2023 딥테크스쿨 트랙 IR 데모데이 최우수 팀 수상",
+  "paragraphs": [
+   "허성렬 박사과정이 중소벤처기업부 창업진흥원에서 진행하는 2023 딥테크스쿨 트랙 IR 데모데이에서",
+   "최우수 팀에 선정되어 수상하셨습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/524/009/5e3bf27793420c5b57493432f7a6f49d.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2023-10-30",
+  "thumb": "/files/thumbs/files/attach/images/154/524/009/5e3bf27793420c5b57493432f7a6f49d.jpg"
+ },
+ {
+  "id": "9494",
+  "title": "우성호 박사과정, 조천식모빌리티대학원 우수조교상 수상",
+  "paragraphs": [
+   "우성호 박사과정께서 조천식모빌리티대학원 우수조교상을 수상하셨습니다.",
+   "우성호 박사과정은 2023년 봄학기 '무선전력전송 시스템 (MO642)' 과목의 조교로 활동하였고,",
+   "시뮬레이션 및 실험 관련하여 수강생들에게 많은 도움을 주었습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/494/009/18041580bb38662daf5cb98e161aca7b.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/494/009/2719e31db91e994b8ca507d14cdcfc9d.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2023-10-07",
+  "thumb": "/files/thumbs/files/attach/images/154/494/009/18041580bb38662daf5cb98e161aca7b.jpg"
+ },
+ {
+  "id": "9383",
+  "title": "김현웅 박사과정, 한국전자파학회 하계학술대회 우수논문상 수상",
+  "paragraphs": [
+   "김현웅 박사과정이 2023 한국전자파학회 하계학술대회에서 우수논문상을 수상하였습니다.",
+   "축하드립니다."
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/383/009/c8e84449eb0df9853229caf250c71066.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2023-09-04",
+  "thumb": "/files/thumbs/files/attach/images/154/383/009/c8e84449eb0df9853229caf250c71066.jpg"
+ },
+ {
+  "id": "9341",
+  "title": "이창민, 이재원, 류승훈, 이성희, 김현웅 박사과정, IEEE EMC society, 2023 Best Student EMC Hardware Design Award Runner Up 수상 (EMC+SIPI 2023)",
+  "paragraphs": [
+   "2023년 7월 31일부터 8월 4일까지 열린 EMC+SIPI symposium에서",
+   "이창민, 이재원, 류승훈, 이성희, 김현웅 박사과정이 Best student EMC Hardware Design Award Runner Up을 수상하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/341/009/2866355e8894dd1965265470a9ccc32a.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/341/009/3e906c7cb24bcd681e800e8d55bf8f2f.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/341/009/98a099621228518e6c02757c7ac09ec8.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/341/009/d0b581259817e833d21debdca875562d.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/341/009/c2652dc76c74f1bd0c2bfcd9f36149e1.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/341/009/c71b26cf00b540475aeb1963ea368d50.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/341/009/1d78bac17739d6f8e761ee25308423b6.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2023-08-07",
+  "thumb": "/files/thumbs/files/attach/images/154/341/009/2866355e8894dd1965265470a9ccc32a.jpg"
+ },
+ {
+  "id": "9285",
+  "title": "우성호 박사과정, EMC 장학금 수상",
+  "paragraphs": [
+   "우성호 박사과정이 한국전자파학회에서 후원하는 EMC 장학생으로 선발되어 장학금을 수상 받았습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/285/009/d938b1c804756bb0206e5a16f4ecf830.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2023-07-13",
+  "thumb": "/files/thumbs/files/attach/images/154/285/009/d938b1c804756bb0206e5a16f4ecf830.jpg"
+ },
+ {
+  "id": "9249",
+  "title": "이상욱 박사과정, 대한전자공학회 하계종합학술대회 우수학생논문상 수상",
+  "paragraphs": [
+   "이상욱 박사과정이 대한전자공학회 하계종합학술대회에서 우수학생 논문상을 수상하셨습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/249/009/356f59c9d3cdb4dc389ebdfb2cc2eab9.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2023-06-30",
+  "thumb": "/files/thumbs/files/attach/images/154/249/009/356f59c9d3cdb4dc389ebdfb2cc2eab9.jpg"
+ },
+ {
+  "id": "9242",
+  "title": "EMC 연구실, IEEE WPTCE 2023 Student Competition Finalist 선정",
+  "paragraphs": [
+   "EMC 연구실에서 이루어진 팀(우성호 박사과정, 허성렬 박사과정, 류승훈 박사과정, 이현수 석사과정, 김해림 박사, 안장용 박사)으로",
+   "WPTCE 2023 Student Competition, Finalist에 선정되었습니다.",
+   "모두 고생 많으셨습니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/242/009/8940429ff9a7ad615bbbaba6d3ed0b64.png"
+   }
+  ],
+  "links": [],
+  "date": "2023-06-30",
+  "thumb": "/files/thumbs/files/attach/images/154/242/009/8940429ff9a7ad615bbbaba6d3ed0b64.jpg"
+ },
+ {
+  "id": "9203",
+  "title": "EMC 연구실 유니폼 제작",
+  "paragraphs": [
+   "EMC 연구실 유니폼을 제작하게 되었습니다.",
+   "Huwin과 CPS tech에서 각각 후원을 해주시어 양질의 유니폼을 제작할 수 있었습니다.",
+   "후원하는 과정에서 큰 도움 주신 Huwin의 조재용 박사님과 CPS tech 김홍석 박사님께 감사드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/203/009/5357a6035f7737176944b174ada091bd.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/203/009/f397effc18f89be1575dc11845d02689.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/203/009/afb2ac8972d9dde7ef5d88c8c4d1befd.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/203/009/3839f0a749cebc70437eeb1fd4bc64be.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/203/009/32c183f5f1aa206abe0b5cd89048f8ce.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2023-05-31",
+  "thumb": "/files/thumbs/files/attach/images/154/203/009/5357a6035f7737176944b174ada091bd.jpg"
+ },
+ {
+  "id": "9030",
+  "title": "이상욱 박사과정, 한국전자파학회 동계학술대회 대상 수상",
+  "paragraphs": [
+   "이상욱 박사과정이 2023 한국전자파학회 동계학술대회에서 대상을 수상하였습니다.",
+   "축하드립니다."
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/030/009/984bc87b6cdd863c239acc59d80303bf.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/030/009/ef7a5f3b7e78713b3a81238149986d0d.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2023-02-20",
+  "thumb": "/files/thumbs/files/attach/images/154/030/009/984bc87b6cdd863c239acc59d80303bf.jpg"
+ },
+ {
+  "id": "9035",
+  "title": "한국과학기술원 EMC 연구실, 2023 한국전자파학회 동계종합학술대회 최다참가상 수상",
+  "paragraphs": [
+   "EMC 연구실이 2023 동계종합학술대회에서 최다 참가상을 수상하였습니다.",
+   "수고 많으셨습니다."
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/035/009/f7b14c34a23981ef9726bac4741b49ce.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/035/009/c190d7f5db549d7d22e7ae001fde219d.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2023-02-20",
+  "thumb": "/files/thumbs/files/attach/images/154/035/009/f7b14c34a23981ef9726bac4741b49ce.jpg"
+ },
+ {
+  "id": "8939",
+  "title": "EMC연구실, KAIST 초세대협업연구실 선정",
+  "paragraphs": [
+   "한국과학기술원 EMC 연구실이 \"KAIST 초세대협업연구실\"로 선정되었습니다.",
+   "김정호교수님연구실, EMC연구실 그리고 김경민교수님 연구실이 서로 협업하여 \"시스템 반도체 패키징 기술\"에 대한",
+   "협업 연구를 진행할 예정입니다.",
+   "이와 관련한 내용이 전자신문에 실렸습니다.",
+   "기사 주소 : https://www.sedaily.com/NewsView/29KFM1YAZZ",
+   "https://ee.kaist.ac.kr/notices/%EA%B9%80%EC%A0%95%ED%98%B8-%EA%B5%90%EC%88%98%EB%8B%98-kaist-%EC%B4%88%EC%84%B8%EB%8C%80-%ED%98%91%EC%97%85%EC%97%B0%EA%B5%AC%EC%8B%A4-%EA%B0%9C%EC%86%8C/",
+   "https://youtu.be/MQpS1g5AZdg?si=dEqlvjQcwQaP49c4"
+  ],
+  "images": [],
+  "links": [],
+  "date": "2023-01-11",
+  "thumb": ""
+ },
+ {
+  "id": "8916",
+  "title": "안장용 박사후연구원 조천식모빌리티대학원 최우수연구상 수상",
+  "paragraphs": [
+   "안장용 박사후연구원께서 조천식모빌리티대학원 최우수연구상을 수상하셨습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/916/008/1d90da27ab12aa9c47030c0b936e4425.JPG"
+   }
+  ],
+  "links": [],
+  "date": "2023-01-05",
+  "thumb": "/files/thumbs/files/attach/images/154/916/008/1d90da27ab12aa9c47030c0b936e4425.jpg"
+ },
+ {
+  "id": "8849",
+  "title": "김해림 박사과정 제21회 전파분야 대학(원)생 논문공모전 최우수상 수상",
+  "paragraphs": [
+   "김해림 박사과정이 한국전자파학회 주관 제21회 전파분야 대학(원)생 논문공모전에서",
+   "'무선전력전송 시스템의 영전압 스위칭을 위한 데드타임이 고려된 보상 커패시터 결정 방법'에 관한 주제로 논문을 투고하여",
+   "최우수상(학회장상)을 수상하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/849/008/58fa68a964fa1bc28d01e0a8126e2c98.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2022-11-18",
+  "thumb": ""
+ },
+ {
+  "id": "8846",
+  "title": "이창민 박사과정 제21회 전파분야 대학(원)생 논문공모전 우수상 수상",
+  "paragraphs": [
+   "이창민 박사과정이 한국전자파학회 주관 제21회 전파분야 대학(원)생 논문공모전에서",
+   "'주파수 분할 현상을 이용하여 전력 전달 효율을 높이는 리액티브 차폐 방법'을 투고하여",
+   "우수상(원장상)을 수상하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/846/008/a9775247eff75a320616d68730c2f0d5.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2022-11-18",
+  "thumb": ""
+ },
+ {
+  "id": "8823",
+  "title": "김현웅 박사과정 결혼",
+  "paragraphs": [
+   "2022년 10월 23일 김현웅 박사과정이 결혼을 하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/823/008/fac61208e38b6b4b49fb63940a128412.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/823/008/c4096bca7b34fdb32d2ad13a66f2c428.JPG"
+   }
+  ],
+  "links": [],
+  "date": "2022-10-25",
+  "thumb": "/files/thumbs/files/attach/images/154/823/008/fac61208e38b6b4b49fb63940a128412.jpg"
+ },
+ {
+  "id": "8817",
+  "title": "EMC 연구실, 2022 한국전력공사 기초연구사업 우수과제 연구실 선정",
+  "paragraphs": [
+   "한국과학기술원 EMC 연구실이 2022년 한국전력공사 기초연구사업 우수과제 연구실로 선정되었습니다.",
+   "EMC 연구실은 한국전력과 2년간 수행한 'EV 무선충전 장치의 인체이식형 의료기기에 대한 EMF 영향평가 기초연구' 과제를 진행하면서",
+   "우수한 성과를 많이 만들어냈고, 이에 높은 평가를 받아 우수과제 연구실로 선정되었습니다.",
+   "과제를 수행하였던 정다원 석사, 이재원 박사과정, 안장용 박사님 모두 고생 많으셨습니다"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/817/008/0a0d6da2eacd701bb67ff336dedf55d3.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/817/008/129278f6de46725bd5f1e7d123faa69c.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2022-10-25",
+  "thumb": "/files/thumbs/files/attach/images/154/817/008/0a0d6da2eacd701bb67ff336dedf55d3.jpg"
+ },
+ {
+  "id": "8763",
+  "title": "허성렬 박사과정, 우성호 박사과정 조천식모빌리티대학원 공로상 수상",
+  "paragraphs": [
+   "2022년도 조천식모빌리티대학원 가을학기 개강행사에서",
+   "허성렬 박사과정과 우성호 박사과정이 공로상을 수상하였습니다.",
+   "두 연구원은 각각 2021년도 가을학기, 2022년도 봄학기에 조천식모빌리티대학원 학생대표를",
+   "역임하였고, 이에 대한 공로를 인정받아 수상하게 되었습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/763/008/e5824876afdfef1b9776155aa9c7a54e.JPG"
+   },
+   {
+    "img": "/files/files/attach/images/154/763/008/6f307fcf45a949771f569bd3595c302a.JPG"
+   }
+  ],
+  "links": [],
+  "date": "2022-10-17",
+  "thumb": "/files/thumbs/files/attach/images/154/763/008/e5824876afdfef1b9776155aa9c7a54e.jpg"
+ },
+ {
+  "id": "8769",
+  "title": "신유준 연구교수 조천식모빌리티대학원 최우수연구상, 이재원 박사과정, 류승훈 연구원 조천식모빌리티대학원 우수연구상 수상",
+  "paragraphs": [
+   "2022년도 조천식모빌리티대학원 가을학기 개강행사에서",
+   "신유준 연구교수가 최우수연구상을,",
+   "이재원 박사과정과 류승훈 연구원이 우수연구상을 수상하셨습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/769/008/62d57c647e39d43b99082d196289d352.JPG"
+   },
+   {
+    "img": "/files/files/attach/images/154/769/008/ad24cdd1c3ba7cb5a13cddca7b0f6785.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/769/008/ebba703d29232d48f87168a807f4112a.JPG"
+   }
+  ],
+  "links": [],
+  "date": "2022-10-17",
+  "thumb": "/files/thumbs/files/attach/images/154/769/008/62d57c647e39d43b99082d196289d352.jpg"
+ },
+ {
+  "id": "8658",
+  "title": "최세민 석사과정, 2022 한국전자파학회 하계학술대회 우수논문상 수상",
+  "paragraphs": [
+   "최세민 석사과정이 2022 한국전자파학회 하계학술대회에서 우수논문상을 수상하였습니다.",
+   "축하드립니다."
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/658/008/bea59f3ee578eb2eb6a8f63a9c0fe269.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/658/008/885012261e779c2600f97a55b6d78ef8.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2022-08-26",
+  "thumb": "/files/thumbs/files/attach/images/154/658/008/bea59f3ee578eb2eb6a8f63a9c0fe269.jpg"
+ },
+ {
+  "id": "8639",
+  "title": "안장용 박사, 2022 한국전자파학회 하계종합학술대회 IEEE EMC-S Daejeon-Seoul Joint Chapter Chair Award 수상",
+  "paragraphs": [
+   "안장용 박사가 2022 한국전자파학회 하계학술대회에서 IEEE EMC-S Daejeon-Seoul Joint Chapter Chair Award를 수상하였습니다.",
+   "축하드립니다."
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/639/008/d0f64cd8e679155360edbf094405f5d1.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/639/008/7d804fb6e560848fc1f65d5067945e43.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2022-08-26",
+  "thumb": "/files/thumbs/files/attach/images/154/639/008/d0f64cd8e679155360edbf094405f5d1.jpg"
+ },
+ {
+  "id": "8606",
+  "title": "김현웅 박사과정, EMC 장학금 수여",
+  "paragraphs": [
+   "김현웅 박사과정이 한국전자파학회에서 후원하는 EMC 장학생으로 선발되어 장학금을 수여받았습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/606/008/b9d1af45cd5b9ad61c094e09a5d9e1c8.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2022-07-29",
+  "thumb": "/files/thumbs/files/attach/images/154/606/008/b9d1af45cd5b9ad61c094e09a5d9e1c8.jpg"
+ },
+ {
+  "id": "8571",
+  "title": "안승영 교수님 전자신문 인터뷰",
+  "paragraphs": [
+   "교수님 인터뷰 내용이 전자신문에 실렸습니다.",
+   "축하드립니다!!",
+   "기사 주소 : [통신칼럼]초고속 전자회로의 팀워크 기술, EMC - 전자신문 (etnews.com)"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/571/008/77731a0e895dde041cefb88bf3dbbf00.JPG"
+   }
+  ],
+  "links": [
+   {
+    "text": "[통신칼럼]초고속 전자회로의 팀워크 기술, EMC - 전자신문 (etnews.com)",
+    "href": "https://www.etnews.com/20220516000127"
+   }
+  ],
+  "date": "2022-07-01",
+  "thumb": "/files/thumbs/files/attach/images/154/571/008/77731a0e895dde041cefb88bf3dbbf00.jpg"
+ },
+ {
+  "id": "8541",
+  "title": "박범진 박사 결혼",
+  "paragraphs": [
+   "2022년 6월 18일, 연구실 졸업생이신 박범진 박사님께서 결혼을 하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/541/008/90fc078d2721cd3cadfa4b89c4b2b20b.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/541/008/0d96016c665c4ee915799d9712e1aec6.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/541/008/c4c0989eb3600ab206b58b53ab71a485.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2022-06-19",
+  "thumb": "/files/thumbs/files/attach/images/154/541/008/90fc078d2721cd3cadfa4b89c4b2b20b.jpg"
+ },
+ {
+  "id": "8417",
+  "title": "한국과학기술원 EMC 연구실, 한국전자파학회 동계종합학술대회 최다논문투고상 수상",
+  "paragraphs": [
+   "한국과학기술원 EMC 연구실이, 총 15편의 논문을 투고하여",
+   "동계종합학술대회 최다논문투고상을 수상하였습니다.",
+   "모두 고생 많으셨습니다. 축하드립니다."
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/417/008/696125d511f3f4966a9a0dcce74c17ec.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2022-02-26",
+  "thumb": "/files/thumbs/files/attach/images/154/417/008/696125d511f3f4966a9a0dcce74c17ec.jpg"
+ },
+ {
+  "id": "8422",
+  "title": "류승훈 석사과정, 한국전자파학회 동계학술대회 대상 수상",
+  "paragraphs": [
+   "류승훈 석사과정이 2022 한국전자파학회 동계학술대회에서 대상을 수상하였습니다.",
+   "축하드립니다."
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/422/008/29af51a7a7ee396db334f74b9527b070.JPG"
+   },
+   {
+    "img": "/files/files/attach/images/154/422/008/b703f7689f85b4b52fb7ac379f233f13.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2022-02-26",
+  "thumb": "/files/thumbs/files/attach/images/154/422/008/29af51a7a7ee396db334f74b9527b070.jpg"
+ },
+ {
+  "id": "8420",
+  "title": "최세민 석사과정, 한국전자파학회 동계학술대회 우수논문상 수상",
+  "paragraphs": [
+   "최세민 석사과정이 2022 한국전자파학회 동계학술대회에서 우수논문상을 수상하였습니다.",
+   "축하드립니다."
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/420/008/1f31b6d47e93a01f58d98c4e49993001.JPG"
+   },
+   {
+    "img": "/files/files/attach/images/154/420/008/a34e03ee40388ee254d27ad2b46c3329.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2022-02-26",
+  "thumb": "/files/thumbs/files/attach/images/154/420/008/1f31b6d47e93a01f58d98c4e49993001.jpg"
+ },
+ {
+  "id": "8411",
+  "title": "손석현 석사과정, 미래자동차학제전공 최우수 석사학위 논문상 수상",
+  "paragraphs": [
+   "손석현 석사과정이 미래자동차학제전공 최우수 석사학위 논문상을 수상하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/411/008/c0bccab35990ddf9df0727abf920d5a4.JPG"
+   }
+  ],
+  "links": [],
+  "date": "2022-02-23",
+  "thumb": "/files/thumbs/files/attach/images/154/411/008/c0bccab35990ddf9df0727abf920d5a4.jpg"
+ },
+ {
+  "id": "8346",
+  "title": "박찬준 석사, GSGT 우수연구상 수상",
+  "paragraphs": [
+   "졸업생 박찬준 석사께서 GSGT 우수연구상을 수상하셨습니다.",
+   "축하드립니다."
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/346/008/37252016f0aba104cf69ddec7a980cae.JPG"
+   }
+  ],
+  "links": [],
+  "date": "2022-01-19",
+  "thumb": "/files/thumbs/files/attach/images/154/346/008/37252016f0aba104cf69ddec7a980cae.jpg"
+ },
+ {
+  "id": "8350",
+  "title": "박범진 박사과정, KAIST 인성장학생 선정",
+  "paragraphs": [
+   "박범진 박사과정께서 GSGT 인성장학생에 선정되셨습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/350/008/e6430f8d12a27fa377dbbdb80da478b7.JPG"
+   }
+  ],
+  "links": [],
+  "date": "2022-01-19",
+  "thumb": "/files/thumbs/files/attach/images/154/350/008/e6430f8d12a27fa377dbbdb80da478b7.jpg"
+ },
+ {
+  "id": "8136",
+  "title": "박동렬 박사과정, 한국정보통신설비학회 추계학술대회 우수 논문상 수상",
+  "paragraphs": [
+   "박동렬 박사과정이 한국정보통신설비학회 주관 2021년도 추계학술대회에서 우수 논문상을 수상하였습니다.",
+   "축하합니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/136/008/5778d22d7c41aec1409f2b32a4198326.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2021-12-09",
+  "thumb": ""
+ },
+ {
+  "id": "8098",
+  "title": "이성희 석사과정 결혼",
+  "paragraphs": [
+   "2021년 09월 05일에 저희 연구실 석사과정인 이성희 학생이 결혼을 하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/098/008/a8acd329be369c8bfd6691d4ccd20655.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/098/008/79efa89947a80b803f52c515894ed914.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2021-11-09",
+  "thumb": "/files/thumbs/files/attach/images/154/098/008/a8acd329be369c8bfd6691d4ccd20655.jpg"
+ },
+ {
+  "id": "8095",
+  "title": "신유준 박사과정 결혼",
+  "paragraphs": [
+   "2021년 08월 28일에 저희 연구실 박사과정인 신유준 학생이 결혼을 하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/095/008/2ab4a66f6fb066ab7758db034cc02c18.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/095/008/6e5d19789978585548851dfaf8d658f1.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2021-11-09",
+  "thumb": "/files/thumbs/files/attach/images/154/095/008/2ab4a66f6fb066ab7758db034cc02c18.jpg"
+ },
+ {
+  "id": "8102",
+  "title": "최준성 박사 결혼",
+  "paragraphs": [
+   "2021년 10월 02일에 저희 연구실 연구원인 최준성 박사님이 결혼을 하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/102/008/4b6a8c672cf382488bd1246885f67e35.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/102/008/f22e36ae759c1d9e891c0f74729d09b3.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2021-11-09",
+  "thumb": "/files/thumbs/files/attach/images/154/102/008/4b6a8c672cf382488bd1246885f67e35.jpg"
+ },
+ {
+  "id": "8085",
+  "title": "류승훈 석사과정, 박범진 박사과정 2021 KAISTian YouTube 공모전 우수상 수상",
+  "paragraphs": [
+   "연구실 생활을 주제로 류승훈 석사과정과 박범진 박사과정이 함께 KAISTian YouTube 공모전에 참가해 우수상을 수상했습니다",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/085/008/5d19a8405fdbcb1a9a1cb9bbc73bac72.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/085/008/976b3e110866f2f8889a0c1c34eeb662.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2021-11-08",
+  "thumb": "/files/thumbs/files/attach/images/154/085/008/5d19a8405fdbcb1a9a1cb9bbc73bac72.jpg"
+ },
+ {
+  "id": "8066",
+  "title": "손석현 석사과정, 2021 한국전자파학회 하계종합학술대회 Excellent Paper Award 수상",
+  "paragraphs": [
+   "2021 한국전자파학회 하계종합학술대회에서 손석현 석사과정이 Excellent Paper Award를 수상하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/066/008/1a088cc24b902a11befc38c495ca8556.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2021-09-03",
+  "thumb": "/files/thumbs/files/attach/images/154/066/008/1a088cc24b902a11befc38c495ca8556.jpg"
+ },
+ {
+  "id": "8070",
+  "title": "박재형 박사, IEEE EMC Society 2021 Motohisa Kanda Award 수상",
+  "paragraphs": [
+   "IEEE EMC society에서 IEEE Transactions on Electromangetic Compatibility 저널 논문 중 최근 5년간 최다 인용논문의 저자에게",
+   "수여하는 Motohisa Kanda Award 상을 우리 연구실 졸업생인 박재형 박사님께서 수상하셨습니다.",
+   "수상하신 논문은 다음과 같습니다.",
+   "J. Park et al ., \"A Resonant Reactive Shielding for Planar Wireless Power Transfer System in Smartphone Application,\" in IEEE Transactions on Electromagnetic Compatibility , vol. 59, no. 2, pp. 695-703, April 2017, doi: 10.1109/TEMC.2016.2636863."
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/070/008/562954563d11c2b31383ebab217e8f12.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/070/008/b5e7ab53fbf0a752c31bbaf1cfcc9d88.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2021-09-03",
+  "thumb": "/files/thumbs/files/attach/images/154/070/008/562954563d11c2b31383ebab217e8f12.jpg"
+ },
+ {
+  "id": "8068",
+  "title": "류승훈 석사과정, 2021 한국전자파학회 하계종합학술대회 IEEE EMC-S Daejeon-Seoul Joint Chapter Chair Award 수상",
+  "paragraphs": [
+   "2021 한국전자파학회 하계종합학술대회에서 류승훈 석사과정이 IEEE EMC-S Daejeon-Seoul Joint Chapter Chair Award를 수상하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/068/008/c89454f5f276731de9ef1f89c4820bf8.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2021-09-03",
+  "thumb": "/files/thumbs/files/attach/images/154/068/008/c89454f5f276731de9ef1f89c4820bf8.jpg"
+ },
+ {
+  "id": "8055",
+  "title": "한국과학기술원 EMC 연구실, 2021 한국전자파학회 하계종합학술대회 최다참가상 수상",
+  "paragraphs": [
+   "EMC 연구실이 2021 하계종합학술대회에서 최다 참가상을 수상하였습니다.",
+   "수고 많으셨습니다."
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/055/008/460fd2f05269077cbb48313fdde972fa.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2021-08-31",
+  "thumb": "/files/thumbs/files/attach/images/154/055/008/460fd2f05269077cbb48313fdde972fa.jpg"
+ },
+ {
+  "id": "7997",
+  "title": "신유준 박사과정 EMC 장학금 수여",
+  "paragraphs": [
+   "신유준 박사과정이 한국전자파학회에서 후원하는 EMC 장학생으로 선발되어 장학금을 수여받았습니다.",
+   "축하합니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/997/007/97134a1890889511e61dce45dab53306.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/997/007/07627f9e8590648f231b54c470f68156.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2021-07-08",
+  "thumb": "/files/thumbs/files/attach/images/154/997/007/97134a1890889511e61dce45dab53306.jpg"
+ },
+ {
+  "id": "7916",
+  "title": "손석현 석사과정, 한국전자파학회 동계종합학술대회 IEEE MTT 부문 Best Paper Award 수상",
+  "paragraphs": [
+   "손석현 석사과정이 2021년 한국전자파학회 동계종합학술대회 IEEE MTT 부문 Best Paper Award 수상하였습니다.",
+   "축하드립니다."
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/916/007/ddca214595170e37badc43878ecb7264.PNG"
+   }
+  ],
+  "links": [],
+  "date": "2021-02-22",
+  "thumb": "/files/thumbs/files/attach/images/154/916/007/ddca214595170e37badc43878ecb7264.jpg"
+ },
+ {
+  "id": "7915",
+  "title": "한국과학기술원 EMC 연구실, 한국전자파학회 동계종합학술대회 최다참가상 수상",
+  "paragraphs": [
+   "올 2월 여수에서 열린 한국전자파학회 동계종합학술대회에서",
+   "총 21명의 인원이 참가하여, 최다참가상을 수상하였습니다.",
+   "학술대회에 참여하신 연구실 구성원 여러분 모두 수고하셨습니다."
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/915/007/91482e8d55cb6afbac88dbe8f5765e5d.PNG"
+   }
+  ],
+  "links": [],
+  "date": "2021-02-22",
+  "thumb": "/files/thumbs/files/attach/images/154/915/007/91482e8d55cb6afbac88dbe8f5765e5d.jpg"
+ },
+ {
+  "id": "7596",
+  "title": "김해림 박사과정, IEEE WPTC 2020 Best Student Paper Award 수상",
+  "paragraphs": [
+   "WPTC 2020에서 저희 연구실 김해림 박사과정이 Best Student Paper 부문에서 수상하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/596/007/55f8b239cbde5b8c831894a55109b9e2.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2020-11-19",
+  "thumb": "/files/thumbs/files/attach/images/154/596/007/55f8b239cbde5b8c831894a55109b9e2.jpg"
+ },
+ {
+  "id": "7600",
+  "title": "박범진, 허성렬, Andres, 박재형, 신유준, 김종욱 박사과정, 우성호 석사과정, WPTC 2020 Student Competition Award Third Prize 수상",
+  "paragraphs": [
+   "WPTC 2020에서 저희 연구실 박범진 박사과정이 Student Competition 부문에서 수상하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/600/007/1b9ebe91e0b6cda2dea72fdc90afd6bf.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2020-11-19",
+  "thumb": "/files/thumbs/files/attach/images/154/600/007/1b9ebe91e0b6cda2dea72fdc90afd6bf.jpg"
+ },
+ {
+  "id": "7548",
+  "title": "김동욱 박사, 영남대학교 자동차기계공학과 교수 임용",
+  "paragraphs": [
+   "저희 연구실 졸업생인 김동욱 박사님이 영남대학교 자동차기계공학과 조교수로 임명되었습니다.",
+   "임용을 진심으로 축하드립니다!",
+   "원본 기사 : 영남대학교 신임 교원을 소개합니다! (링크 : http://pr.yu.ac.kr/01/view.php?BOARD=news&IDX=2271)"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/548/007/e843f6d7f1a7a18d9262ccb399060048.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2020-09-14",
+  "thumb": "/files/thumbs/files/attach/images/154/548/007/e843f6d7f1a7a18d9262ccb399060048.jpg"
+ },
+ {
+  "id": "7473",
+  "title": "안장용 박사과정, 김해림 박사과정 2020 한국전자파학회 하계종합학술대회 우수논문상 및 최우수논문상 수상",
+  "paragraphs": [
+   "8월 제주도에서 열린 한국전자파학회 하계종합학술대회에서 안장용 박사과정과 김해림 박사과정이 각각 우수논문상과 최우수논문상을 수상하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/473/007/62532b8386e9b4dfd7dbcb54fe0b46a5.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/473/007/79bf0457726e29d85ff1698cd3c1229a.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2020-08-26",
+  "thumb": "/files/thumbs/files/attach/images/154/473/007/62532b8386e9b4dfd7dbcb54fe0b46a5.jpg"
+ },
+ {
+  "id": "6522",
+  "title": "조재용 박사, 2019 KAIST INVENTION AWARD 금상 수상",
+  "paragraphs": [
+   "교내에서 열린 2019 KAIST INVENTION AWARD에서 우리 연구실 졸업생인 조재용 박사님께서, 최고점을 획득하여 금상을 수상하셨습니다.",
+   "발명명은 '정확한 사운드 모니터링을 위한 착용형 청각 보조 기구' 입니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/522/006/a27a8ce51f300afd5bfbc34487ea48bb.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2019-11-06",
+  "thumb": "/files/thumbs/files/attach/images/154/522/006/a27a8ce51f300afd5bfbc34487ea48bb.jpg"
+ },
+ {
+  "id": "6349",
+  "title": "한국과학기술원 EMC 연구실, 한국전자파학회 하계종합학술대회 최다논문투고상 수상",
+  "paragraphs": [
+   "8월 말에 제주에서 열린 한국전자파학회 하계종합학술대회에서 우리 연구실이 최다 논문 (19편)을 투고하여 최다논문 투고상을 수상하였습니다.",
+   "모두 수고하셨습니다."
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/349/006/c6dfbf1132e3dbca324543fcd1bb97ed.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/349/006/503b811080f8035ea23e701b3a14d6de.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2019-08-29",
+  "thumb": "/files/thumbs/files/attach/images/154/349/006/c6dfbf1132e3dbca324543fcd1bb97ed.jpg"
+ },
+ {
+  "id": "6344",
+  "title": "김기범 연구교수, 한국전자파학회 하계종합학술대회 우수논문상 수상",
+  "paragraphs": [
+   "김기범 연구교수님께서 한국전자파학회 하계종합학술대회에서 포스터부분 우수논문상을 수상하셨습니다.",
+   "축하드립니다."
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/344/006/cc032237a759bd1c188f8a8b599a2a45.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/344/006/bd23350e55095ec663568fe4e04041b1.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2019-08-29",
+  "thumb": "/files/thumbs/files/attach/images/154/344/006/cc032237a759bd1c188f8a8b599a2a45.jpg"
+ },
+ {
+  "id": "6097",
+  "title": "안장용 박사과정 학생 EMC 장학금 수여",
+  "paragraphs": [
+   "안장용 박사과정이 한국 전자파학회에서 후원하는 EMC 장학생으로 선발되어 장학금을 수여받았습니다.",
+   "축하합니다."
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/097/006/9ac0c8ce7b32ca693bb35976ab44c5c3.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/097/006/aad3eac68879b0398d6b52108ce311ef.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2019-07-11",
+  "thumb": "/files/thumbs/files/attach/images/154/097/006/9ac0c8ce7b32ca693bb35976ab44c5c3.jpg"
+ },
+ {
+  "id": "6086",
+  "title": "박재형, 김현웅 학생 2019 도시철도학회 춘계학술대회 우수논문상 수상",
+  "paragraphs": [
+   "지난 5월에 개최되었던 도시철도학회에 논문을 제출한",
+   "박재형, 김현웅 학생이",
+   "우수논문상을 수상하였습니다.",
+   "축하드립니다."
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/086/006/c3db75fe30e266ac0557b394463157cf.png"
+   }
+  ],
+  "links": [],
+  "date": "2019-07-03",
+  "thumb": "/files/thumbs/files/attach/images/154/086/006/c3db75fe30e266ac0557b394463157cf.jpg"
+ },
+ {
+  "id": "5862",
+  "title": "박범진 박사과정, GSGT 모범상 수상",
+  "paragraphs": [
+   "우리 연구실의 박범진 박사과정이 평소 품행이 방정하고 행실이 바르며, 주변 학우들의 고민을 본인일 처럼 여기며 상담해준점을 인정받아서, 학과 모범상을 수상하였습니다.",
+   "축하합니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/862/005/8e7248894cc4dda2b6855870fa888366.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2019-03-13",
+  "thumb": "/files/thumbs/files/attach/images/154/862/005/8e7248894cc4dda2b6855870fa888366.jpg"
+ },
+ {
+  "id": "5815",
+  "title": "김동욱 박사과정 결혼",
+  "paragraphs": [
+   "2018년 2월 16일에 저희 연구실 박사과정 학생인 김동욱 학생이 결혼을 하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/815/005/bcc45a82753a423cccec0f0dea44c084.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/815/005/b70537f471c7e2d2be810e055399c80d.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2019-02-21",
+  "thumb": "/files/thumbs/files/attach/images/154/815/005/bcc45a82753a423cccec0f0dea44c084.jpg"
+ },
+ {
+  "id": "5799",
+  "title": "박범진 박사과정 KAIST Counseling Assistant(CA) 활동 최우수상 수상",
+  "paragraphs": [
+   "박범진 박사과정이 학과 CA(Counseling Assistant)로써 카이스트내 최우수상을 수상하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/799/005/748dabae336fddb185c501c756a42c30.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2019-02-19",
+  "thumb": "/files/thumbs/files/attach/images/154/799/005/748dabae336fddb185c501c756a42c30.jpg"
+ },
+ {
+  "id": "5763",
+  "title": "박범진 박사과정, 아우디폭스바겐코리아(주) 아이디어 경진대회(Future Mobility Challenge) 우승",
+  "paragraphs": [
+   "지난 1월에 있었던 아우디-폭스바겐코리아(주) 사회공헌 활동의 4차산업혁명 관련 아이디어 경진대회 (Future Mobility Challenge)에서 박범진 박사과정이 멘토링을 해주었던 팀이 우승하였습니다.",
+   "이에, 팀원들 모두 부상으로 5박 7일 일정으로 독일에 있는 아우디-폭스바겐 본사 및 관련기관에 초청을 받았습니다.",
+   "축하드립니다!"
+  ],
+  "images": [],
+  "links": [],
+  "date": "2019-02-07",
+  "thumb": ""
+ },
+ {
+  "id": "5755",
+  "title": "최준성 박사님(Virginia Tech) 연구원으로 임용",
+  "paragraphs": [
+   "Virginia Tech에서 박사학위를 받으신 최준성 박사님께서 2019년 2월 1일부로 저희 연구실 연구원으로 합류하셨습니다.",
+   "최준성 박사님은 통신분야의 전문가로 저희 연구실에 큰 도움을 주실수 있으리라 기대됩니다.",
+   "환영합니다."
+  ],
+  "images": [],
+  "links": [],
+  "date": "2019-01-31",
+  "thumb": ""
+ },
+ {
+  "id": "5629",
+  "title": "박범진 박사과정 도시철도학회 추계학술대회 우수논문상 수상",
+  "paragraphs": [
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/629/005/e574c2fefa95e65343f0783fa2fb2b93.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2018-10-30",
+  "thumb": "/files/thumbs/files/attach/images/154/629/005/e574c2fefa95e65343f0783fa2fb2b93.jpg"
+ },
+ {
+  "id": "5557",
+  "title": "김기범 박사과정 한국전자파학회 하계종합학술대회 우수논문상(MTT분야) 수상!",
+  "paragraphs": [
+   "2018년 8월 23일부터 25일까지 있었던 한국전자파학회 하계종합학술대회에서 김기범 박사과정인 IEEE MTT 분야의 우수논문상을 수상하였습니다.",
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/557/005/b28befa0616885f2d8b4d35678291566.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/557/005/88ca8549f415afc8d8e8e488309c4e52.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/557/005/99b983892094b5c6d2fc3736e15da7d1.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2018-08-28",
+  "thumb": "/files/thumbs/files/attach/images/154/557/005/b28befa0616885f2d8b4d35678291566.jpg"
+ },
+ {
+  "id": "5297",
+  "title": "김동욱, 박재형, 박범진, 신유준 학생 한국도시철도학회 우수논문상 수상!",
+  "paragraphs": [
+   "축하드립니다."
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/297/005/ed9317deaee03322ecabbb75bfef925e.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/297/005/23e14cead8ede5b8f205cff851b71ff0.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/297/005/4a3a3b2c4dfb812bf924231124c4af30.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2018-06-19",
+  "thumb": "/files/thumbs/files/attach/images/154/297/005/ed9317deaee03322ecabbb75bfef925e.jpg"
+ },
+ {
+  "id": "5199",
+  "title": "신유준 석사과정 GSGT 학업우수상 수상",
+  "paragraphs": [
+   "축하드립니다!"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/199/005/d7af3207dde135a79e6fa2505868349e.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2018-03-12",
+  "thumb": "/files/thumbs/files/attach/images/154/199/005/d7af3207dde135a79e6fa2505868349e.jpg"
+ },
+ {
+  "id": "5173",
+  "title": "황가람 박사 GSGT 최우수연구상 수상",
+  "paragraphs": [
+   "축하드립니다!"
+  ],
+  "images": [],
+  "links": [],
+  "date": "2018-02-23",
+  "thumb": ""
+ },
+ {
+  "id": "5013",
+  "title": "김기범 박사과정 학생 EMC 장학금 수여",
+  "paragraphs": [],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/013/005/9517c95f5065683803b323ba25290fe2.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2017-12-29",
+  "thumb": "/files/thumbs/files/attach/images/154/013/005/9517c95f5065683803b323ba25290fe2.jpg"
+ },
+ {
+  "id": "5009",
+  "title": "황가람 박사과정 AWPT 2017 Best Student Paper 수상",
+  "paragraphs": [],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/009/005/b2b4dd9c4aace336a9b26fc0a94d378d.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2017-12-29",
+  "thumb": "/files/thumbs/files/attach/images/154/009/005/b2b4dd9c4aace336a9b26fc0a94d378d.jpg"
+ },
+ {
+  "id": "839",
+  "title": "김동욱 학생 GSGT 최우수연구상 수상",
+  "paragraphs": [],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/839/99b983892094b5c6d2fc3736e15da7d1.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2016-04-10",
+  "thumb": "/files/thumbs/files/attach/images/154/839/99b983892094b5c6d2fc3736e15da7d1.jpg"
+ },
+ {
+  "id": "820",
+  "title": "문환수 학생 GSGT 우수연구상 수상",
+  "paragraphs": [],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/817/027782ff76783d8905553a8a42d5beec.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2016-04-08",
+  "thumb": "/files/thumbs/files/attach/images/154/817/027782ff76783d8905553a8a42d5beec.jpg"
+ },
+ {
+  "id": "822",
+  "title": "김민호 학생 GSGT 우수연구상 수상",
+  "paragraphs": [],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/822/a7f5498a58a7b9f7992d81c86e5bf8d2.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2016-04-08",
+  "thumb": "/files/thumbs/files/attach/images/154/822/a7f5498a58a7b9f7992d81c86e5bf8d2.jpg"
+ },
+ {
+  "id": "504",
+  "title": "박재형 학생 2015 미래전파 창의 아이디어 설계제작 공모 최우수상 수상",
+  "paragraphs": [],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/504/e2ec5af9d345ae7f79274bcb13dbe91d.jpg"
+   },
+   {
+    "img": "/files/files/attach/images/154/504/ffdd1ba1fafc36b7ddf2a9639cfb37b8.JPG"
+   }
+  ],
+  "links": [],
+  "date": "2015-12-21",
+  "thumb": "/files/thumbs/files/attach/images/154/504/e2ec5af9d345ae7f79274bcb13dbe91d.jpg"
+ },
+ {
+  "id": "514",
+  "title": "박재형 학생 2015년 춘계학술대회 우수논문상 수상",
+  "paragraphs": [
+   "박재형 학생 2015년 춘계학술대회 우수논문상 수상"
+  ],
+  "images": [],
+  "links": [],
+  "date": "2015-12-21",
+  "thumb": ""
+ },
+ {
+  "id": "501",
+  "title": "김동욱 학생 2015 대한전기학회 하계학술대회 우수논문상 수상",
+  "paragraphs": [],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/501/835d100f5e4fa57c91a4dc477c5454a3.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2015-12-21",
+  "thumb": "/files/thumbs/files/attach/images/154/501/835d100f5e4fa57c91a4dc477c5454a3.jpg"
+ },
+ {
+  "id": "486",
+  "title": "IEEE EDAPS 2015, Best Student Paper Award (김기범,황가람,안승영)",
+  "paragraphs": [
+   "IEEE EDAPS 2015, Best Student Paper Award 수상 (김기범, 황가람, 안승영)"
+  ],
+  "images": [
+   {
+    "img": "/files/files/attach/images/154/486/1914f779dfe8f9fda1180befd25927d9.jpg"
+   }
+  ],
+  "links": [],
+  "date": "2015-12-17",
+  "thumb": "/files/thumbs/files/attach/images/154/486/1914f779dfe8f9fda1180befd25927d9.jpg"
+ },
+ {
+  "id": "162",
+  "title": "Welcome to EMC Lab",
+  "paragraphs": [
+   "Welcome to EMC Lab."
+  ],
+  "images": [],
+  "links": [],
+  "date": "2015-10-05",
+  "thumb": ""
+ }
+]

@@ -1,8 +1,0 @@
-_site/
-.sass-cache/
-.jekyll-cache/
-.bundle/
-.backups/
-.previous-local-design/
-__pycache__/
-*.pyc

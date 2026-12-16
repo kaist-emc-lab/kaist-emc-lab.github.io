@@ -1,0 +1,575 @@
+{
+ "professor": {
+  "name": "Prof. Seungyoung Ahn",
+  "contact": [
+   "T. +82-42-350-1263",
+   "M. sahn@kaist.ac.kr"
+  ],
+  "roles": [
+   "Fellow, IEEE (2027– )",
+   "Member, ICNIRP Scientific Expert Group (2020–)",
+   "Chair, IEEE EMC Society Daejeon–Seoul Joint Chapter (2019– )",
+   "Distinguished Lecturer, IEEE EMC Society (2019–2020)",
+   "Senior Member, IEEE (2016–2026)",
+   "Associate Editor, IEEE Transactions on Components, Packaging and Manufacturing Technology (2019– )",
+   "Associate Editor, IET Electronics Letters (2018–2021)",
+   "Topic Editor / Guest Editor, Energies (2019– )"
+  ],
+  "sections": [
+   {
+    "title": "Affiliation",
+    "items": [
+     "Professor, Cho Chun Shik Graduate School of Mobility, KAIST",
+     "Adjunct Professor, Department of Electrical Engineering, KAIST",
+     "Adjunct Professor, Division of Future Vehicle, KAIST"
+    ]
+   },
+   {
+    "title": "Education",
+    "items": [
+     "Ph.D. from Department of Electrical Engineering, KAIST (2005)",
+     "M.S. from Department of Electrical Engineering, KAIST (2000)",
+     "B.S. from Department of Electrical Engineering, KAIST (1998)"
+    ]
+   },
+   {
+    "title": "Work Experience",
+    "items": [
+     "Professor, Cho Chun Shik Graduate School of Mobility, KAIST (2022~ )",
+     "Associate Professor, Cho Chun Shik Graduate School of Mobility, KAIST (2016~2022)",
+     "Assistant Professor, Cho Chun Shik Graduate School of Mobility, KAIST (2011~2016)",
+     "Associate Research Professor, KAIST (2010~2011)",
+     "Senior Engineer, Samsung Electronics (2005~2009)"
+    ]
+   }
+  ]
+ },
+ "visiting_professors": [],
+ "members": [
+  {
+   "group": "Researchers",
+   "name": "Yangbae Chun",
+   "degree": "",
+   "note": "",
+   "email": "ybchun@kaist.ac.kr",
+   "research": [
+    "Wireless Power Transfer",
+    "Development of Absorber for Electromagnetic Anechoic"
+   ],
+   "photo": "/files/files/thumbnails/170/150x180.crop.jpg"
+  },
+  {
+   "group": "Researchers",
+   "name": "Hongseok Kim",
+   "degree": "",
+   "note": "",
+   "email": "kimhongseok@kaist.ac.kr",
+   "research": [
+    "Power electronics EMC"
+   ],
+   "photo": "/files/files/thumbnails/111/008/150x180.crop.jpg"
+  },
+  {
+   "group": "Researchers",
+   "name": "Sungryul Huh",
+   "degree": "",
+   "note": "",
+   "email": "tjdfuf2397@kaist.ac.kr",
+   "research": [],
+   "photo": "/files/files/thumbnails/153/010/150x180.crop.jpg"
+  },
+  {
+   "group": "Ph.D. Candidates",
+   "name": "Sanguk Lee",
+   "degree": "Ph.D. 4",
+   "note": "",
+   "email": "sang960326@kaist.ac.kr",
+   "research": [
+    "Modeling and Measurement of EMC component",
+    "Behaviour modeling of VRM"
+   ],
+   "photo": "/files/files/thumbnails/979/008/150x180.crop.jpg"
+  },
+  {
+   "group": "Ph.D. Candidates",
+   "name": "Hyunwoo Kim",
+   "degree": "Ph.D. 3",
+   "note": "",
+   "email": "kimhyunwoo@kaist.ac.kr",
+   "research": [
+    "Signal and Power Integrity"
+   ],
+   "photo": "/files/files/thumbnails/653/009/150x180.crop.jpg"
+  },
+  {
+   "group": "Ph.D. Candidates",
+   "name": "Hyunsoo Lee",
+   "degree": "Ph.D. 2",
+   "note": "Student Representative",
+   "email": "hyunsoolee@kaist.ac.kr",
+   "research": [
+    "Wireless Power Transfer System Design"
+   ],
+   "photo": "/files/files/thumbnails/445/010/150x180.crop.jpg"
+  },
+  {
+   "group": "Ph.D. Candidates",
+   "name": "Jinwook Lee",
+   "degree": "Ph.D. 1",
+   "note": "",
+   "email": "jwlee98@kaist.ac.kr",
+   "research": [
+    "Signal and Power Integrity"
+   ],
+   "photo": "/files/files/thumbnails/452/011/150x180.crop.jpg"
+  },
+  {
+   "group": "Ph.D. Candidates",
+   "name": "Kangmin Choi",
+   "degree": "Ph.D. 1",
+   "note": "",
+   "email": "kangminchoi@kaist.ac.kr",
+   "research": [
+    "Wireless Power Transfer System Design",
+    "Design for Electromagnetic Compatibility"
+   ],
+   "photo": "/files/files/thumbnails/456/011/150x180.crop.jpg"
+  },
+  {
+   "group": "Ph.D. Candidates",
+   "name": "Yuchul Jung",
+   "degree": "Ph.D. 1",
+   "note": "",
+   "email": "rightoil_fe@kaist.ac.kr",
+   "research": [],
+   "photo": "/files/files/thumbnails/912/011/150x180.crop.jpg"
+  },
+  {
+   "group": "M.S. Candidates",
+   "name": "Youbin Jun",
+   "degree": "M.S. 2",
+   "note": "",
+   "email": "youbinjun@kaist.ac.kr",
+   "research": [
+    "Wireless Power Transfer System Design",
+    "Energy Harvesting"
+   ],
+   "photo": "/files/files/thumbnails/467/010/150x180.crop.jpg"
+  },
+  {
+   "group": "M.S. Candidates",
+   "name": "Junhyeok Park",
+   "degree": "M.S. 2",
+   "note": "",
+   "email": "junhyeokpark@kaist.ac.kr",
+   "research": [
+    "Signal and Power Integrity",
+    "AI-Based 5G Base Station EMF Prediction"
+   ],
+   "photo": "/files/files/thumbnails/018/011/150x180.crop.jpg"
+  },
+  {
+   "group": "M.S. Candidates",
+   "name": "Youseop Lee",
+   "degree": "M.S. 1",
+   "note": "",
+   "email": "youseoplee@kaist.ac.kr",
+   "research": [
+    "Currently being discussed"
+   ],
+   "photo": "/files/files/thumbnails/425/011/150x180.crop.jpg"
+  },
+  {
+   "group": "M.S. Candidates",
+   "name": "Beomgyu Kim",
+   "degree": "M.S. 1",
+   "note": "",
+   "email": "beomgyukim@kaist.ac.kr",
+   "research": [],
+   "photo": "/files/files/thumbnails/904/011/150x180.crop.jpg"
+  },
+  {
+   "group": "M.S. Candidates",
+   "name": "Minji Kim",
+   "degree": "M.S. 1",
+   "note": "",
+   "email": "minji.kim2319@kaist.ac.kr",
+   "research": [],
+   "photo": "/files/files/thumbnails/910/011/150x180.crop.jpg"
+  },
+  {
+   "group": "M.S. Candidates",
+   "name": "Jimin Jeong",
+   "degree": "M.S.1",
+   "note": "철도표준모빌리티프로그램",
+   "email": "stopmean@kaist.ac.kr",
+   "research": [
+    "Currently being discussed"
+   ],
+   "photo": "/files/files/thumbnails/463/011/150x180.crop.jpg"
+  },
+  {
+   "group": "Staff",
+   "name": "김영주",
+   "degree": "",
+   "note": "",
+   "email": "dudwno@kaist.ac.kr",
+   "research": [],
+   "photo": "/files/files/thumbnails/564/004/150x180.crop.jpg"
+  }
+ ],
+ "alumni": [
+  {
+   "section": "Ph.D",
+   "name": "Seonghi Lee",
+   "degree": "Ph.D",
+   "year": "2026",
+   "position": "Samsung Electronics",
+   "photo": "/files/files/thumbnails/697/011/150x180.crop.jpg"
+  },
+  {
+   "section": "Ph.D",
+   "name": "Changmin Lee",
+   "degree": "Ph.D",
+   "year": "2026",
+   "position": "Samsung Electronics",
+   "photo": "/files/files/thumbnails/442/011/150x180.crop.jpg"
+  },
+  {
+   "section": "Ph.D",
+   "name": "Seunghun Ryu",
+   "degree": "Ph.D",
+   "year": "2026",
+   "position": "Samsung Electronics",
+   "photo": "/files/files/thumbnails/439/011/150x180.crop.jpg"
+  },
+  {
+   "section": "Ph.D",
+   "name": "Jaewon Rhee",
+   "degree": "Ph.D",
+   "year": "2025",
+   "position": "Prof. at Chungbuk National University",
+   "photo": "/files/files/thumbnails/939/010/150x180.crop.jpg"
+  },
+  {
+   "section": "Ph.D",
+   "name": "Dongryul Park",
+   "degree": "Ph.D.",
+   "year": "2025",
+   "position": "Post Doc. at Missouri S&T",
+   "photo": "/files/files/thumbnails/480/010/150x180.crop.jpg"
+  },
+  {
+   "section": "Ph.D",
+   "name": "Seongho Woo",
+   "degree": "Ph.D",
+   "year": "2025",
+   "position": "Prof. at Keimyung University",
+   "photo": "/files/files/thumbnails/478/010/150x180.crop.jpg"
+  },
+  {
+   "section": "Ph.D",
+   "name": "Sungryul Huh",
+   "degree": "Ph.D",
+   "year": "2024",
+   "position": "CEO at COILS",
+   "photo": "/files/files/thumbnails/150/010/150x180.crop.jpg"
+  },
+  {
+   "section": "Ph.D",
+   "name": "Hyunwoong Kim",
+   "degree": "Ph.D",
+   "year": "2024",
+   "position": "Samsung Electronics",
+   "photo": "/files/files/thumbnails/619/009/150x180.crop.jpg"
+  },
+  {
+   "section": "Ph.D",
+   "name": "Haerim Kim",
+   "degree": "Ph.D",
+   "year": "2023",
+   "position": "Samsung Electronics",
+   "photo": "/files/files/thumbnails/044/009/150x180.crop.jpg"
+  },
+  {
+   "section": "Ph.D",
+   "name": "Yujun Shin",
+   "degree": "Ph.D",
+   "year": "2022",
+   "position": "Prof. at Keimyung University",
+   "photo": "/files/files/thumbnails/746/008/150x180.crop.jpg"
+  },
+  {
+   "section": "Ph.D",
+   "name": "Jangyong Ahn",
+   "degree": "Ph.D",
+   "year": "2022",
+   "position": "ETRI",
+   "photo": "/files/files/thumbnails/743/008/150x180.crop.jpg"
+  },
+  {
+   "section": "Ph.D",
+   "name": "Kyunghwan Song",
+   "degree": "Ph.D",
+   "year": "2022",
+   "position": "Samsung Electronics",
+   "photo": "/files/files/thumbnails/691/008/150x180.crop.jpg"
+  },
+  {
+   "section": "Ph.D",
+   "name": "Bumjin Park",
+   "degree": "Ph.D",
+   "year": "2022",
+   "position": "Prof. at Gyeongkuk National University",
+   "photo": "/files/files/thumbnails/460/008/150x180.crop.jpg"
+  },
+  {
+   "section": "Ph.D",
+   "name": "Jedok Kim",
+   "degree": "Ph.D",
+   "year": "2022",
+   "position": "Samsung Electronics",
+   "photo": "/files/files/thumbnails/114/008/150x180.crop.jpg"
+  },
+  {
+   "section": "Ph.D",
+   "name": "Jongwook Kim",
+   "degree": "Ph.D",
+   "year": "2021",
+   "position": "SK Hynix",
+   "photo": "/files/files/thumbnails/013/008/150x180.crop.jpg"
+  },
+  {
+   "section": "Ph.D",
+   "name": "Suna Choi",
+   "degree": "Ph.D",
+   "year": "2020",
+   "position": "ETRI",
+   "photo": "/files/files/thumbnails/460/007/150x180.crop.jpg"
+  },
+  {
+   "section": "Ph.D",
+   "name": "Jaehyoung Park",
+   "degree": "Ph.D",
+   "year": "2020",
+   "position": "Samsung Electronics",
+   "photo": "/files/files/thumbnails/462/007/150x180.crop.jpg"
+  },
+  {
+   "section": "Ph.D",
+   "name": "Dongwook Kim",
+   "degree": "Ph.D",
+   "year": "2019",
+   "position": "Prof. at Tech University of Korea",
+   "photo": "/files/files/thumbnails/107/007/150x180.crop.jpg"
+  },
+  {
+   "section": "Ph.D",
+   "name": "Jaeyong Cho",
+   "degree": "Ph.D",
+   "year": "2019",
+   "position": "CTO at Huwin",
+   "photo": "/files/files/thumbnails/109/007/150x180.crop.jpg"
+  },
+  {
+   "section": "Ph.D",
+   "name": "Kibeom Kim",
+   "degree": "Ph.D",
+   "year": "2019",
+   "position": "Prof. at Soonchunhyang University",
+   "photo": "/files/files/thumbnails/111/007/150x180.crop.jpg"
+  },
+  {
+   "section": "Ph.D",
+   "name": "Karam Hwang",
+   "degree": "Ph.D",
+   "year": "2018",
+   "position": "Samsung Electronics",
+   "photo": "/files/files/thumbnails/112/007/150x180.crop.jpg"
+  },
+  {
+   "section": "MS",
+   "name": "Eunyoung Mun",
+   "degree": "MS",
+   "year": "2026",
+   "position": "KORAIL",
+   "photo": "/files/files/thumbnails/734/011/150x180.crop.jpg"
+  },
+  {
+   "section": "MS",
+   "name": "Pilhoo Jeong",
+   "degree": "MS",
+   "year": "2026",
+   "position": "KORAIL",
+   "photo": "/files/files/thumbnails/731/011/150x180.crop.jpg"
+  },
+  {
+   "section": "MS",
+   "name": "Dongkyun Kim",
+   "degree": "MS",
+   "year": "2026",
+   "position": "",
+   "photo": "/files/files/thumbnails/728/011/150x180.crop.jpg"
+  },
+  {
+   "section": "MS",
+   "name": "Seungmin Ha",
+   "degree": "MS",
+   "year": "2026",
+   "position": "Hyundai Motors",
+   "photo": "/files/files/thumbnails/447/011/150x180.crop.jpg"
+  },
+  {
+   "section": "MS",
+   "name": "Gagyeong Park",
+   "degree": "MS",
+   "year": "2023",
+   "position": "Ph.D at KAIST (Department of. Aerospace Engineering)",
+   "photo": "/files/files/thumbnails/974/008/150x180.crop.jpg"
+  },
+  {
+   "section": "MS",
+   "name": "Semin Choi",
+   "degree": "MS",
+   "year": "2022",
+   "position": "Samsung Electronics",
+   "photo": "/files/files/thumbnails/634/008/150x180.crop.jpg"
+  },
+  {
+   "section": "MS",
+   "name": "Andrés S. Brito Calderón",
+   "degree": "MS",
+   "year": "2020",
+   "position": "Ph.D at SUTD (Electrical Engineering)",
+   "photo": "/files/files/thumbnails/618/008/150x180.crop.jpg"
+  },
+  {
+   "section": "MS",
+   "name": "Seokhyeon Son",
+   "degree": "MS",
+   "year": "2022",
+   "position": "Hyundai Motors",
+   "photo": "/files/files/thumbnails/427/008/150x180.crop.jpg"
+  },
+  {
+   "section": "MS",
+   "name": "Nguyen Minh Nghiem (Neil)",
+   "degree": "MS",
+   "year": "2021",
+   "position": "Vinfast",
+   "photo": "/files/files/thumbnails/052/008/150x180.crop.jpg"
+  },
+  {
+   "section": "MS",
+   "name": "Dawon Jeong",
+   "degree": "MS",
+   "year": "2021",
+   "position": "Samsung Electronics",
+   "photo": "/files/files/thumbnails/933/007/150x180.crop.jpg"
+  },
+  {
+   "section": "MS",
+   "name": "Kiwon Hwang",
+   "degree": "MS",
+   "year": "2013",
+   "position": "ASML",
+   "photo": "/files/files/thumbnails/148/007/150x180.crop.jpg"
+  },
+  {
+   "section": "MS",
+   "name": "Sunghwan Kim",
+   "degree": "MS",
+   "year": "2014",
+   "position": "Hyundai Motors Group",
+   "photo": "/files/files/thumbnails/146/007/150x180.crop.jpg"
+  },
+  {
+   "section": "MS",
+   "name": "Sungkyu Kim",
+   "degree": "MS",
+   "year": "2014",
+   "position": "LG Electronics, CTO",
+   "photo": "/files/files/thumbnails/144/007/150x180.crop.jpg"
+  },
+  {
+   "section": "MS",
+   "name": "Hwansoo Moon",
+   "degree": "MS",
+   "year": "2015",
+   "position": "Hyundai Motors Group",
+   "photo": "/files/files/thumbnails/142/007/150x180.crop.jpg"
+  },
+  {
+   "section": "MS",
+   "name": "Minho Kim",
+   "degree": "MS",
+   "year": "2015",
+   "position": "Mando, Global R&D Center",
+   "photo": "/files/files/thumbnails/140/007/150x180.crop.jpg"
+  },
+  {
+   "section": "MS",
+   "name": "Jesung Yoo",
+   "degree": "MS",
+   "year": "2015",
+   "position": "LG Chemical, R&D Center",
+   "photo": "/files/layouts/wis_layouts/resources/images/sub/no_img.jpg"
+  },
+  {
+   "section": "MS",
+   "name": "Hongkyun Kim",
+   "degree": "MS",
+   "year": "2018",
+   "position": "Synopsys, Portugal",
+   "photo": "/files/files/thumbnails/130/007/150x180.crop.jpg"
+  },
+  {
+   "section": "MS",
+   "name": "Chungjae Choe",
+   "degree": "MS",
+   "year": "2020",
+   "position": "KETI",
+   "photo": "/files/files/thumbnails/121/007/150x180.crop.jpg"
+  },
+  {
+   "section": "MS",
+   "name": "Chanjun Park",
+   "degree": "MS",
+   "year": "2020",
+   "position": "Samsung Electronics",
+   "photo": "/files/files/thumbnails/115/007/150x180.crop.jpg"
+  },
+  {
+   "section": "MS",
+   "name": "Kiback Jung",
+   "degree": "MS",
+   "year": "2020",
+   "position": "Deepscent",
+   "photo": "/files/files/thumbnails/113/007/150x180.crop.jpg"
+  },
+  {
+   "section": "Honorary Alumni",
+   "name": "Junsung Choi",
+   "degree": "Postdoctoral researcher / Research professor",
+   "year": "2023",
+   "position": "Prof. at Chungbuk National University",
+   "photo": "/files/files/thumbnails/270/009/150x180.crop.jpg"
+  },
+  {
+   "section": "Honorary Alumni",
+   "name": "Amirhossein Hajiaghajani",
+   "degree": "Research Intern",
+   "year": "2018",
+   "position": "Apple",
+   "photo": "/files/files/thumbnails/340/008/150x180.crop.jpg"
+  },
+  {
+   "section": "Honorary Alumni",
+   "name": "Ki-Cheol Yoon",
+   "degree": "Postdoctoral researcher",
+   "year": "2018",
+   "position": "Gacheon University Gil Medical Center",
+   "photo": "/files/files/thumbnails/337/008/150x180.crop.jpg"
+  }
+ ]
+}

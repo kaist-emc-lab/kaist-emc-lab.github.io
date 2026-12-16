@@ -1,0 +1,263 @@
+[
+ {
+  "slug": "overview",
+  "title": "Overview",
+  "sections": [
+   {
+    "title": "Overview of Research Field",
+    "figures": [
+     {
+      "img": "/files/files/attach/images/6853/859/006/373d6f16132a8688e2f6f44557d300b3.jpg",
+      "caption": ""
+     }
+    ],
+    "text": []
+   }
+  ]
+ },
+ {
+  "slug": "emc",
+  "title": "Electromagnetic Compatibility",
+  "sections": [
+   {
+    "title": "Overview of Electromagnetic Compatibility",
+    "figures": [
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0101.jpg",
+      "caption": "EMC Mechanism"
+     },
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0102.jpg",
+      "caption": "EMI Classification"
+     },
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0103.jpg",
+      "caption": "EMC and Noise Coupling Mechanisms"
+     }
+    ],
+    "text": [
+     "The electromagnetic compatibility (EMC) research requires various research field to evaluate the interoperability of electronic devices. It concerns the ability of electronic devices, equipment, and systems to function properly in their electromagnetic environment without causing electromagnetic interference (EMI) to other devices or being affected by such interference. Not only must the devices be immune to external interference, but they also need to be evaluated for their susceptibility to external electromagnetic disturbances.",
+     "This research helps minimize the risks of malfunctions, damages, or performance degradation caused by interference. Various techniques such as shielding and filtering are being studied to address and analyze EMC issues. Overall, EMC plays a crucial role in maintaining the performance of electronic devices in today's increasingly complex and interconnected technological environment."
+    ]
+   },
+   {
+    "title": "EMF Human Exposure Analysis",
+    "figures": [
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0104.jpg",
+      "caption": "EMF Evaluation Method from EV Wireless Charging System"
+     },
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0105.jpg",
+      "caption": "EMF Measurement Setup and Evaluation Method Generated from Mobile Devices"
+     }
+    ],
+    "text": [
+     "We live with various electromagnetic source that generates electromagnetic fields (EMF). These electromagnetic fields are associated with a variety of technologies, including wireless communication, power supply, and home appliances. Electromagnetic waves are utilized in various frequency bands, ranging from kHz frequencies used in applications like wireless charging for electric vehicles to GHz frequencies used in communication systems for mobile devices. However, concerns about the effects of electromagnetic waves on the human body have been increasing in recent years, particularly due to the rapid advancement of wireless communication technology, which has further emphasized these concerns.",
+     "The EMF electromagnetic wave characteristics appear differently depending on the frequency band, which requires an analysis of the effect of the EMF on the human body. Moreover, there exist EMF exposure standards for each frequency band. In the low-frequency range, such as that used in electric vehicles, electromagnetic waves are primarily associated with power supply systems. On the other hand, radio-frequency (RF)-range electromagnetic waves are used in wireless communication, including wireless internet, and mobile devices. Consequently, international safety guidelines and regulations have been established, and regulations and policies are being implemented to maintain safe exposure levels. Current density (J), E-Field, B-Field, Power Density, etc. are divided into frequency bands, and the separation distance and measurement setups are different for each application. Therefore, measurements and simulations considering the actual system environment, measurement environment, and frequency characteristics are necessary."
+    ]
+   },
+   {
+    "title": "EMC Noise Analysis",
+    "figures": [
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0106.jpg",
+      "caption": "Electromagnetic Inteference Measurement and Analysis"
+     },
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0107.jpg",
+      "caption": "Research of Electromangetic Pulse (EMP)"
+     }
+    ],
+    "text": [
+     "The electromagnetic compatibility (EMC) problems can be broadly divided into two categories: Electromagnetic Interference (EMI) issues that cause interference to the operation of other devices by generating electromagnetic waves externally, and Electromagnetic Susceptibility (EMS) issues that cause malfunctions due to external electromagnetic waves. Both of these issues need to be analyzed and addressed to ensure the proper operation and prevent accidents of electronic devices.",
+     "Research is being conducted to predict EMC problems in advance, identify noise sources, and analyze their correlation. Various methods for measuring noise source impedance and analyzing the relationship with noise are being studied. In addition to conducted emission noise measurements that propagate along conductors, research on measuring, analyzing, and mitigating radiated emission noise has been actively carried out due to the commercialization and application of recent wireless power transfer technologies in the mobility industry.",
+     "Furthermore, EMC issues are deeply associated not only with the electronics and mobility industries but also with security concerns. With the advancement of electrical engineering, electromagnetic waves can be used as weapons rather than just being blocked or controlled. One notable example is the issue of Electromagnetic Pulse (EMP), which refers to high-power electromagnetic pulses. Currently, various studies are being conducted to protect electronic devices or equipment in facilities from external high-power electromagnetic waves, including noise path analysis."
+    ]
+   },
+   {
+    "title": "EMC Component Measurement and Modeling",
+    "figures": [
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0108.jpg",
+      "caption": "MLCC and EMI Choke Impedance Measurement and Modeling"
+     },
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0109.jpg",
+      "caption": "3D modeling and analysis of EMI filter and MLCC"
+     }
+    ],
+    "text": [
+     "Passive and active components such as a capacitor, MOSFET, and Electromagnetic Interference (EMI) filter play an important role in electronic devices for satisfying Electromagnetic Compatibility (EMC), and tens to tens of thousands of components are used depending on the system. EMC components inevitably include parasitic components such as equivalent series inductance (ESL) and equivalent series resistance(ESR), However, the parasitic components are difficult to predict accurately and greatly affect system performance.",
+     "During the design process of electronic devices, the circuit and electromagnetic analysis allow engineers to analyze and predict the EMC and system performance. This analysis can identify potential problems and optimize performance. For accurate prediction of EMC performance, precise measurement-based EMC component modeling is required. If an inaccurate model is reflected, prediction accuracy may decrease, resulting in an over-fitting or under-fitting design. Therefore, it is necessary to measure and model EMC components accurately.",
+     "EMI sources and noise paths are predicted and analyzed through simulation before actual product implementation. To improve the correlation between measurement and simulation, research on modeling EMC components in 3D analysis and equivalent circuits has been carried out. Research on dynamic modeling that can reflect the characteristics of components depending on the circuit operation condition is being conducted. In addition, the research on predicting noise coupling paths and reducing EMI noise using the EMC components model is being studied."
+    ]
+   },
+   {
+    "title": "AI-based EMC Design and Analysis",
+    "figures": [
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0110.jpg",
+      "caption": "AI-based EMC Design for E-Vehicle"
+     },
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0111.jpg",
+      "caption": "Human Exposure Prediction based on AI and GIS Data"
+     }
+    ],
+    "text": [
+     "Artificial Intelligence (AI)-based design and analysis of Electromagnetic Compatibility (EMC) provides several important benefits. Firstly, it enhances design optimization by utilizing machine learning algorithms to analyze data, identify potential EMC issues, and propose optimized solutions. This leads to improved EMC performance, reduced electromagnetic interference (EMI), and enhanced system reliability. Secondly, AI-based analysis enables early detection of EMC problems during the design phase, allowing for proactive modifications and mitigation strategies before costly physical prototypes are built. Additionally, it improves speed and efficiency by automating data analysis, simulations, and optimization, thereby reducing the time required to achieve EMC compliance and shortening the product development cycle.",
+     "AI-based analysis reduces costs by replacing expensive physical testing with virtual simulations and predictive modeling, preventing unnecessary design iterations, rework, and physical prototypes. Overall, AI-based design and analysis of EMC offer improved optimization, early issue detection, speed, efficiency, handling of complex interactions, predictive maintenance, and cost savings, leading to better EMC performance and reliability in electronic systems."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "sipi",
+  "title": "Signal and Power Integrity",
+  "sections": [
+   {
+    "title": "Overview of Signal and Power Integrity",
+    "figures": [
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0201.jpg",
+      "caption": "Signal Integrity Issue in High-Speed Channel"
+     },
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0202.jpg",
+      "caption": "Power Integrity Issue in Package Structure"
+     }
+    ],
+    "text": [
+     "Signal integrity refers to the ability of a digital or analog signal to maintain its quality and integrity as it travels through a circuit or transmission medium. It involves preserving the signal's shape, amplitude, and timing, ensuring that the receiver can accurately interpret the transmitted information. In high-speed systems, factors like reflections, crosstalk, and noise can cause signal degradation, resulting in errors, timing issues, or even complete signal loss. Signal integrity analysis aims to understand and mitigate these issues through proper design techniques, including controlled impedance matching, transmission line routing, termination, and equalization.",
+     "Power integrity deals with the reliable delivery of power to integrated circuits (ICs) and other electronic components within a system. It focuses on maintaining a stable and noise-free power distribution network (PDN) to ensure that ICs receive the required voltage and current with minimal fluctuations and noise. Power integrity issues, such as excessive voltage drop, ground bounce, or power supply noise, can lead to functional failures, reduced performance, or even damage to the circuitry. Power integrity analysis involves evaluating the PDN's impedance profile, decoupling capacitors, power plane designs, and routing techniques to minimize power distribution problems and ensure proper power delivery."
+    ]
+   },
+   {
+    "title": "Signal Integrity Modeling of Advanced Package Component",
+    "figures": [
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0203.jpg",
+      "caption": "Modeling of DRAM Package Component"
+     },
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0204.jpg",
+      "caption": "Signal Integrity Modeling of Through-silicon via(TSV) and Tab-Routing"
+     }
+    ],
+    "text": [
+     "Signal and power integrity modeling for packages, such as high-speed integrated circuits (ICs), system-in-package (SiP), multi-chip modules (MCM), and 3D-ICs, is crucial to ensure the reliable operation of high-speed circuits, minimize signal degradation, mitigate crosstalk and EMI. These modeling techniques enable designers to predict and address potential issues early in the design phase, reducing costly iterations and improving overall product performance and reliability. With increasing data rates and frequencies, signal integrity becomes critical to ensure that signals propagate correctly without distortion or degradation.",
+     "Signal integrity modeling helps identify and mitigate issues like signal reflection, crosstalk, ringing, and attenuation. By analyzing transmission line effects, impedance matching, and termination schemes, designers can optimize the package design to maintain signal quality and minimize signal integrity problems."
+    ]
+   },
+   {
+    "title": "Channel Structure Design of High-Speed / Bandwidth System",
+    "figures": [
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0205.jpg",
+      "caption": "High Speed Channel Improvement through Impedance Compensation"
+     },
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0206.jpg",
+      "caption": "High Speed and Low Power Through-Silicon Via Enabler for HBM"
+     }
+    ],
+    "text": [
+     "The design of high-speed and high-bandwidth channels for advanced package is an essential technology for ensuring signal integrity (SI) of next-generation high-speed channels. As the data rates and channel densities increase, various signal integrity issues arise, such as channel loss, phase delay, impedance mismatching, and crosstalk. To address these serious signal integrity problems, novel channel structures are proposed and analyzed considering signal integrity and manufacture process with 3D-electromagnetic simulation and circuit simulation.",
+     "Through silicon via (TSV) with oxide well to reduce leakage current due to conductivity of silicon, a channel structure with vertical tabbed via to reduce crosstalk, and a compensation structure to reduce impedance mismatching were proposed and analyzed. These channel design techniques, the next-generation high-speed and high-bandwidth channels are designed."
+    ]
+   },
+   {
+    "title": "AI-based Signal and Power Integrity Design",
+    "figures": [
+     {
+      "img": "/files/files/attach/images/9306/312/009/918e87cc2c567a73f5447f6ab24f6670.jpg",
+      "caption": "Decoupling Capacitor Optimization for Multi-Power Domain"
+     },
+     {
+      "img": "/files/files/attach/images/9306/312/009/25b03f8dd04facfc780ab543ce8614ce.jpg",
+      "caption": "Power Integrity Optimization of Package Substrate for 3D-ICs"
+     }
+    ],
+    "text": [
+     "With the growth of the electronics industry, high-speed, wide-band, and small-sized electronic components development is required to process extensive amounts of information. These changes have been accelerated and developed into more complex, difficult signal and power integrity (SI & PI) problems such as massive coupling, power and signal interference. Newly occurring SI & PI problems must be analyzed and resolved for the next-generation electronic components. Artificial intelligence (AI) can be used to effectively solve these SI & PI problems.",
+     "First, it can replace measurements and simulations that require a long time and development. Through the ability of understanding the correlation between data, it is possible to immediately infer the performance of the electronic component by identifying the relationship between independent and dependent variables. This enable simple and quick system design and dramatically reduce the time required for product development. Second, a new optimal design method can be proposed considering the interaction of the entire system. Therefore, it is possible to propose a new global optimum design suitable for each environment and next-generation electronic parts."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "wpt",
+  "title": "Wireless Power Transfer",
+  "sections": [
+   {
+    "title": "Overview of Wireless Power Transfer",
+    "figures": [
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0301.jpg",
+      "caption": "Overview of Wireless Power Transfer"
+     }
+    ],
+    "text": [
+     "Wireless power transfer (WPT) technology, also known as wireless charging or wireless energy transfer, is a revolutionary approach that enables the transmission of electrical energy from a power source to a receiving device without the need for physical cables or direct electrical contact.",
+     "Wireless power transfer technology offers several advantages. It eliminates the need for physical connectors and cables, reducing clutter and simplifying charging processes. Users can simply place their devices on a charging pad or within a designated charging area, and power transfer occurs automatically. This convenience and ease of use make wireless charging an attractive solution for a wide range of applications.",
+     "However, wireless power transfer also presents challenges that researchers strive to address. These challenges include optimizing power transfer efficiency, extending the range of wireless charging, ensuring safety, and minimizing electromagnetic interference. Ongoing research and development efforts aim to overcome these obstacles and further enhance the capabilities and adoption of wireless power transfer technology."
+    ]
+   },
+   {
+    "title": "Wireless Power Transfer System Design",
+    "figures": [
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0302.jpg",
+      "caption": "Wireless Power Transfer System Design for Diverse Application"
+     },
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0303.jpg",
+      "caption": "Wireless Power Transfer System Design Optimization"
+     }
+    ],
+    "text": [
+     "Our laboratory is engaged in research on system design methods that ensure high efficiency across a range of charging environments. One of our primary focuses is the design of a wireless charging pad consisting of multiple transmitting coils, which offers versatility in accommodating receiving coils with varying specifications.",
+     "In addition, we are conducting research on developing algorithms that enable optimal operations for these charging pads. By utilizing the methodologies of our laboratory, it becomes possible to achieve maximum efficiency by precisely optimizing the operations based on the size and location of each receiving coil in relation to its corresponding transmitting coil. These advancements pave the way for enhanced performance and seamless wireless charging experiences in diverse charging scenarios. In addition to the design of wireless charging pads, our research also focuses on compensation circuit design. We recognize the importance of minimizing switch loss, as it directly affects the overall efficiency and performance of wireless power transfer systems. Through meticulous analysis and experimentation, we strive to develop circuit designs that effectively mitigate switch loss, ensuring that energy is efficiently transferred from the power source to the receiving device.",
+     "Furthermore, our laboratory is dedicated to advancing the field of wireless power transfer through the development of a coupling coefficient extraction method between coils. The coupling coefficient is a critical parameter that determines the efficiency of energy transfer between the transmitting and receiving coils. Our team is actively researching and refining techniques to accurately measure and extract this coefficient, enabling us to optimize the design and configuration of wireless charging systems. By understanding and controlling the coupling coefficient, we can achieve higher power transfer efficiency and improve the overall performance of wireless charging technology."
+    ]
+   },
+   {
+    "title": "EMF/EMI Reduction Method in Wireless Power Transfer System",
+    "figures": [
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0304.jpg",
+      "caption": "EMF/EMI Reduction using Reactive Shiedling Coil in Wireless Power Transfer System"
+     },
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0305.jpg",
+      "caption": "EMF/EMI Reduction through Controlling Power Electronics Circuit"
+     }
+    ],
+    "text": [
+     "In our laboratory, we are dealing with wireless charging EMC related issues. The wireless charging system is a technology that transfers energy through a magnetic field and has excellent convenience and safety features, but a leakage magnetic field around the system is inevitably generated. There is a possibility that this leakage magnetic field may cause electromagnetic field (EMF) problems related to human body effects or electromagnetic interference (EMI) problems related to interference of electronic devices. In order to provide a safe radio wave environment for wireless charging users, a lot of research has been conducted on solving EMF/EMI problems.",
+     "First, research on reactive shielding was conducted. Reactive shielding method doesn’t require additional materials or additional power sources. By using the leakage magnetic field itself as a power source, it is a method of shielding by adjusting the magnitude and phase of the current flowing through the coil through a combination of the shielding coil and the capacitor. It is attracting a lot of attention as a shielding method that has the advantage of not being complex and having excellent shielding performance.",
+     "In addition, research on shielding methods through current phase difference adjustment between transmit/receive coils was conducted. Passive, active, and reactive shielding methods have limitations in that they require additional materials. Therefore, there is a need for a way to reduce the stray magnetic field by simply adjusting the transmit/receive capacitors without additional materials. While previous studies have suggested resonance methods that maximize wireless charging efficiency or capacity, this study is differentiated in that it proposes a resonance method that minimizes leakage magnetic fields.",
+     "Finally, a study was conducted on how to reduce EMF/EMI through power circuit control. Wireless charging systems usually include power circuits such as PFCs, converters, and inverters. In particular, a DC-DC converter is essential for voltage regulation of the receiver, and the fundamental and harmonic components of the current change depending on the converter duty. In this study, a method for minimizing EMF/EMI was presented through duty control of the DC-DC converter in the receiver."
+    ]
+   },
+   {
+    "title": "Object Detection using Wireless Power Transfer System",
+    "figures": [
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0306.jpg",
+      "caption": "Object Detection using WPT System"
+     },
+     {
+      "img": "/files/layouts/wis_layouts/resources/images/sub/sub02/img_0307.jpg",
+      "caption": "Train Position Tracking System using WPT System"
+     }
+    ],
+    "text": [
+     "Wireless power transfer (WPT) is a technology that transmits energy to a load in the form of electromagnetic waves without a transmission line, providing various conveniences and safety. However, A foreign object in the charging area during power transfer causes system malfunction and efficiency reduction. In addition, since the impact on the system varies depending on the type of foreign substances, Foreign object detection (FOD) that distinguishes and detects foreign substances is required. A symmetrical coil with a pressure sensor designed to distinguish and detect substances in the charging area during wireless power transfer is proposed and designed.",
+     "WPT is being developed to supply electric power to electric trains, using a source coil in/on the railway track and a pick-up coil on the train. A number of benefits can be obtained by eliminating the catenary and pantograph currently used for railway electric power supply. However, the WPT employs coils, and the electromagnetic field generated by the WPT can interfere with conventional train detection methods, such as track circuits and RFID installed on the tracks. Train position information is critical for railway operation, especially for high-speed trains. Ferrite position identification (FPID), which provides train position information is proposed and designed."
+    ]
+   }
+  ]
+ }
+]

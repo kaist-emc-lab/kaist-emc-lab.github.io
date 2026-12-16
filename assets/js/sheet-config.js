@@ -1,0 +1,18 @@
+/*
+  Google Sheets connection for the Publications page.
+  SHEET_ID is the long id in the spreadsheet address:
+    https://docs.google.com/spreadsheets/d/<SHEET_ID>/edit
+  The spreadsheet must be shared as "Anyone with the link: Viewer".
+  Tab names must match the names below. Leave SHEET_ID empty to use
+  data/publications.json only.
+*/
+window.EMC_SHEET = {
+  SHEET_ID: "",
+  TABS: {
+    international_journal: "International Journal",
+    domestic_journal: "Domestic Journal",
+    international_conference: "International Conference",
+    domestic_conference: "Domestic Conference",
+    patent: "Patent",
+  },
+};

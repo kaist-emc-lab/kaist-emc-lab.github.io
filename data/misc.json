@@ -1,0 +1,144 @@
+{
+ "partners": [
+  {
+   "img": "/files/files/thumbnails/372/008/350x120.crop.jpg",
+   "link": "https://www.samsung.com/semiconductor/kr/"
+  },
+  {
+   "img": "/files/files/thumbnails/371/008/350x120.crop.jpg",
+   "link": "https://www.etri.re.kr/intro.html"
+  },
+  {
+   "img": "/files/files/thumbnails/370/008/350x120.crop.jpg",
+   "link": "https://www.add.re.kr/kps"
+  },
+  {
+   "img": "/files/files/thumbnails/369/008/350x120.crop.jpg",
+   "link": "https://www.hyundai.com/kr/ko/e"
+  },
+  {
+   "img": "/files/files/thumbnails/368/008/350x120.crop.jpg",
+   "link": "https://home.kepco.co.kr/kepco/main.do"
+  },
+  {
+   "img": "/files/files/thumbnails/367/008/350x120.crop.jpg",
+   "link": "https://www.skhynix.com/"
+  },
+  {
+   "img": "/files/files/thumbnails/366/008/350x120.crop.jpg",
+   "link": "https://www.lge.co.kr/"
+  },
+  {
+   "img": "/files/files/thumbnails/358/008/350x120.crop.jpg",
+   "link": "https://www.huwin.co.kr/kr/index.php"
+  },
+  {
+   "img": "/files/files/thumbnails/254/008/350x120.crop.jpg",
+   "link": "https://www.rra.go.kr/ko/index.do"
+  },
+  {
+   "img": "/files/files/thumbnails/250/008/350x120.crop.jpg",
+   "link": "https://www.nrf.re.kr/index"
+  },
+  {
+   "img": "/files/files/thumbnails/746/011/350x120.crop.jpg",
+   "link": ""
+  },
+  {
+   "img": "/files/files/thumbnails/243/008/350x120.crop.jpg",
+   "link": "https://emclab.mst.edu/"
+  },
+  {
+   "img": "/files/files/thumbnails/248/008/350x120.crop.jpg",
+   "link": "https://nsr.kird.re.kr/main.do"
+  },
+  {
+   "img": "/files/files/thumbnails/237/008/350x120.crop.jpg",
+   "link": "https://www.lignex1.com/web/kor/main.do"
+  },
+  {
+   "img": "/files/files/thumbnails/134/009/350x120.crop.jpg",
+   "link": "https://cpstech.co.kr/"
+  },
+  {
+   "img": "/files/files/thumbnails/234/008/350x120.crop.jpg",
+   "link": "https://www.hhi.co.kr/"
+  },
+  {
+   "img": "/files/files/thumbnails/231/008/350x120.crop.jpg",
+   "link": "https://www.khu.ac.kr/kor/main/index.do"
+  },
+  {
+   "img": "/files/files/thumbnails/227/008/350x120.crop.jpg",
+   "link": "https://sites.google.com/view/aelab"
+  },
+  {
+   "img": "/files/files/thumbnails/223/008/350x120.crop.jpg",
+   "link": "http://ftglobal.co.kr/"
+  },
+  {
+   "img": "/files/files/thumbnails/216/008/350x120.crop.jpg",
+   "link": "http://teraenergy.co.kr/"
+  },
+  {
+   "img": "/files/files/thumbnails/214/008/350x120.crop.jpg",
+   "link": "https://ssu.ac.kr/"
+  },
+  {
+   "img": "/files/files/thumbnails/208/008/350x120.crop.jpg",
+   "link": "https://ferrarispower.com/"
+  },
+  {
+   "img": "/files/files/thumbnails/203/008/350x120.crop.jpg",
+   "link": "http://www.amotech.co.kr/wp/"
+  },
+  {
+   "img": "/files/files/thumbnails/197/008/350x120.crop.jpg",
+   "link": "https://www.hanonsystems.com/KR"
+  }
+ ],
+ "cad": [
+  {
+   "img": "/files/files/thumbnails/568/008/350x120.crop.jpg",
+   "link": "https://www.emcos.com/"
+  },
+  {
+   "img": "/files/files/thumbnails/560/008/350x120.crop.jpg",
+   "link": "https://www.huwin.co.kr/kr/product/product_list.php?cate=1"
+  },
+  {
+   "img": "/files/files/thumbnails/199/008/350x120.crop.jpg",
+   "link": "https://www.ansys.com/support"
+  },
+  {
+   "img": "/files/files/thumbnails/185/008/350x120.crop.jpg",
+   "link": "https://www.cadence.com/en_US/home.html"
+  },
+  {
+   "img": "/files/files/thumbnails/184/008/350x120.crop.jpg",
+   "link": "https://www.teledyne.com/en-us"
+  },
+  {
+   "img": "/files/files/thumbnails/182/008/350x120.crop.jpg",
+   "link": "https://www.agilent.com/"
+  },
+  {
+   "img": "/files/files/thumbnails/181/008/350x120.crop.jpg",
+   "link": "https://www.keysight.com/kr/ko/home.html"
+  }
+ ],
+ "lectures": [
+  {
+   "code": "MO642",
+   "title": "Wireless Power Transfer System"
+  },
+  {
+   "code": "MO506",
+   "title": "Fundamentals of Vehicular Electric Systems"
+  },
+  {
+   "code": "MO500",
+   "title": "Introduction to Mobility Systems"
+  }
+ ]
+}
