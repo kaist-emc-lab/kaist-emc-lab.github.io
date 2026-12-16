@@ -15,11 +15,14 @@
  "themes": {
   "emc": {
    "desc": "Evaluating and reducing electromagnetic interference so that electronic devices and systems work reliably together, and assessing human exposure to electromagnetic fields.",
-   "topics": "EMF human exposure · EMC noise analysis · component measurement and modeling · AI-based EMC design"
+   "topics": "EMF human exposure · EMC noise analysis · component measurement and modeling · AI-based EMC design",
+   "cover": "/files/covers/emc.jpg"
   },
   "sipi": {
    "desc": "Keeping signals clean and power delivery stable in high-speed channels and advanced semiconductor packages.",
-   "topics": "Advanced package modeling · high-speed channel design · AI-based SI/PI design"
+   "topics": "Advanced package modeling · high-speed channel design · AI-based SI/PI design",
+   "cover": "/files/covers/sipi.jpg",
+   "wide": true
   },
   "wpt": {
    "desc": "Designing wireless charging systems for electric vehicles, railways and robots, with low leakage fields and high efficiency.",

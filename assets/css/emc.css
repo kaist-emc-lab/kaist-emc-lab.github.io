@@ -205,3 +205,6 @@ table.emc-table th{font-size:13px}
 .omni-footer-small{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:8px 22px}
 .emc-credit a{color:inherit;text-decoration:underline}
 .omni-footer-bottom{flex-wrap:wrap;gap:10px 16px}
+.omni-row.emc-row-wide{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+.omni-row.emc-row-wide:not(.omni-flip){grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+@media (max-width:900px){.omni-row.emc-row-wide,.omni-row.emc-row-wide:not(.omni-flip){grid-template-columns:1fr}}

@@ -150,7 +150,7 @@ def build_home():
     themes = [r for r in RES if r['slug'] != 'overview']
     cards = ''
     for r in themes:
-        fig = next((f['img'] for s in r['sections'] for f in s['figures'] if f['img']), '')
+        fig = CFG['themes'][r['slug']].get('cover') or next((f['img'] for s in r['sections'] for f in s['figures'] if f['img']), '')
         meta = CFG['themes'][r['slug']]
         cards += f'''<a class="omni-theme-card" href="/research/{r['slug']}/"><img src="{e(fig)}" alt="{e(r['title'])}" loading="lazy">
 <span class="omni-theme-card-text"><span class="omni-theme-card-title">{e(r['title'])}</span><span class="omni-theme-card-desc">{e(meta['desc'])}</span><span class="omni-theme-card-methods">{e(meta['topics'])}</span></span></a>'''
@@ -195,9 +195,9 @@ def build_research():
     ovimg = next((f['img'] for s in ov['sections'] for f in s['figures']), '')
     rows = ''
     for i, r in enumerate(themes):
-        fig = next((f['img'] for s in r['sections'] for f in s['figures'] if f['img']), '')
+        fig = CFG['themes'][r['slug']].get('cover') or next((f['img'] for s in r['sections'] for f in s['figures'] if f['img']), '')
         meta = CFG['themes'][r['slug']]
-        rows += f'''<div class="omni-row{' omni-flip' if i % 2 else ''}"><div class="omni-media"><img src="{e(fig)}" alt="{e(r['title'])}" loading="lazy"></div>
+        rows += f'''<div class="omni-row{' omni-flip' if i % 2 else ''}{' emc-row-wide' if meta.get('wide') else ''}"><div class="omni-media"><img src="{e(fig)}" alt="{e(r['title'])}" loading="lazy"></div>
 <div><h3>{e(r['title'])}</h3><p>{e(meta['desc'])}</p><p class="omni-meta">Topics: {e(meta['topics'])}</p><p><a class="omni-more" href="/research/{r['slug']}/">Explore this theme →</a></p></div></div>'''
     body = intro('Research', 'Problems we work on', CFG['research_intro'])
     if ovimg:
@@ -211,7 +211,7 @@ def build_research():
     page('research', 'Research', body)
     for r in themes:
         meta = CFG['themes'][r['slug']]
-        fig = next((f['img'] for s in r['sections'] for f in s['figures'] if f['img']), '')
+        fig = CFG['themes'][r['slug']].get('cover') or next((f['img'] for s in r['sections'] for f in s['figures'] if f['img']), '')
         hero = f'''<div class="omni-theme-hero"><div class="omni-intro"><span class="omni-kicker">Research theme</span><h1>{e(r['title'])}</h1><p>{e(meta['desc'])}</p>
 <div class="omni-crumbs"><a href="/research/">Research</a> / {e(r['title'])}</div></div><div class="omni-media"><img src="{e(fig)}" alt="{e(r['title'])}" style="width:100%;border-radius:12px;background:#fff;display:block"></div></div>'''
         topics = ''
