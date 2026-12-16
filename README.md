@@ -4,14 +4,16 @@ https://kaist-emc-lab.github.io/ 의 소스입니다. 디자인은 [Oxford OMNI 
 
 Jekyll을 쓰지 않는 정적 사이트입니다(`.nojekyll`). `data/*.json`을 고친 뒤 `python tools/build.py`를 실행하면 HTML이 다시 만들어집니다 (Python 3.12 이상, 추가 패키지 없음).
 
-## 연구실적 (Publications) — 구글 시트 연동
+## 연구실적 (Publications)과 프로젝트 — 구글 시트 연동
 
 Publications 페이지는 방문할 때마다 구글 시트에서 실적을 읽어 표시합니다. **시트에 행을 추가하면 홈페이지에 바로 반영됩니다.** 빌드나 커밋이 필요 없습니다.
 
 - 시트 주소(ID)는 `assets/js/sheet-config.js`의 `SHEET_ID`에 있습니다.
 - 탭 이름은 `International Journal`, `Domestic Journal`, `International Conference`, `Domestic Conference`, `Patent` 그대로 두세요. 첫 행(머리글)도 바꾸지 마세요.
 - 시트는 "링크가 있는 모든 사용자: 뷰어"로 공유되어 있어야 합니다.
-- 시트를 읽지 못하면 `data/publications.json`(이전 시점 사본)을 대신 보여줍니다.
+- 논문 탭의 `Link` 열에 주소를 넣으면 제목이 링크가 되고, `Note` 열에 `Early Access` 같은 문구를 넣으면 제목 옆에 배지로 표시됩니다. 정식 게재되면 `Note`를 지우고 Volume/Issue/Pages를 채우면 됩니다.
+- Projects 페이지는 `Ongoing Project`, `Finished Project` 탭(열: Title, Sponsor, Start, End)을 읽습니다. 과제가 끝나면 행을 잘라서 `Finished Project` 탭 맨 위에 붙여 넣으면 됩니다.
+- 시트를 읽지 못하면 `data/publications.json`, `data/projects.json`(이전 시점 사본)을 대신 보여줍니다.
 
 ## 그 밖의 내용 고치기
 
@@ -19,7 +21,6 @@ Publications 페이지는 방문할 때마다 구글 시트에서 실적을 읽�
 | --- | --- |
 | 교수, 초빙교수(`visiting_professors`), 연구원, 학생, 졸업생 | `data/people.json` |
 | 뉴스 / 갤러리 | `data/news.json`, `data/gallery.json` |
-| 프로젝트 | `data/projects.json` |
 | 연구 분야 설명 | `data/research.json` |
 | 협력기관, CAD 툴, 강의 | `data/misc.json` |
 | 첫 화면 문구, 주소, 신입생 모집 안내 | `data/site.json` |

@@ -18,7 +18,7 @@
     no: "no", "번호": "no", year: "year", "연도": "year", authors: "authors", author: "authors", "저자": "authors",
     title: "title", "제목": "title", "논문명": "title", journal: "venue", conference: "venue", venue: "venue", "학술지": "venue", "학회": "venue",
     volume: "volume", vol: "volume", issue: "issue", "no.": "issue", pages: "pages", page: "pages", date: "date", "날짜": "date",
-    location: "location", "장소": "location", link: "link", doi: "link", url: "link",
+    location: "location", "장소": "location", note: "note", "비고": "note", link: "link", doi: "link", url: "link",
     inventors: "inventors", "발명자": "inventors", country: "country", "국가": "country", "application no": "application_no", "출원번호": "application_no",
     "registration no": "registration_no", "등록번호": "registration_no", "발명 명칭": "title", assignee: "assignee", "발명 기관": "assignee",
     filed: "filed", "출원일자": "filed", registered: "registered", "등록일자": "registered", status: "status", "특허 상태": "status",
@@ -77,8 +77,9 @@
     if (vi) bits.push(vi);
     if (r.location) bits.push(esc(r.location));
     if (r.date) bits.push(esc(r.date)); else if (r.year) bits.push(esc(r.year));
+    const badge = r.note ? ` <span class="emc-badge">${esc(r.note)}</span>` : "";
     const title = r.link ? `<a class="emc-pub-title" href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.title)}</a>` : `<span class="emc-pub-title">${esc(r.title)}</span>`;
-    return `<li class="emc-pub"><span class="emc-pub-no">${esc(r.no ? Math.round(parseFloat(r.no)) || r.no : total - i)}</span><div>${title}<div class="emc-pub-meta">${esc(r.authors)}${bits.length ? (r.authors ? " · " : "") + bits.join(" · ") : ""}</div></div></li>`;
+    return `<li class="emc-pub"><span class="emc-pub-no">${esc(r.no ? Math.round(parseFloat(r.no)) || r.no : total - i)}</span><div>${title}${badge}<div class="emc-pub-meta">${esc(r.authors)}${bits.length ? (r.authors ? " · " : "") + bits.join(" · ") : ""}</div></div></li>`;
   }
   function patentTable(rows) {
     return `<div class="emc-table-wrap"><table class="emc-table"><thead><tr><th>Title</th><th>Inventors</th><th>Country</th><th>Application no.</th><th>Registration no.</th><th>Filed</th><th>Registered</th><th>Status</th></tr></thead><tbody>${rows
@@ -97,8 +98,8 @@
     if (home && source === "sheet") { const rows = sortRows(data.international_journal, "international_journal").slice(0, 4);
       home.innerHTML = rows.map((r) => `<li class="emc-pub"><span class="emc-pub-no">${esc(yearOf(r))}</span><div><span class="emc-pub-title">${esc(r.title)}</span><div class="emc-pub-meta">${esc(r.authors)}${r.venue ? " · <em>" + esc(r.venue) + "</em>" : ""}</div></div></li>`).join(""); }
     if (!tabs) return;
-    const list = document.getElementById("pub-list"), years = document.getElementById("pub-years"), search = document.getElementById("pub-search"), src = document.getElementById("pub-source");
-    src.innerHTML = source === "sheet" ? `Live from the lab's <a href="https://docs.google.com/spreadsheets/d/${esc(CFG.SHEET_ID)}" target="_blank" rel="noopener">Google Sheet</a>.` : "";
+    const list = document.getElementById("pub-list"), years = document.getElementById("pub-years"), search = document.getElementById("pub-search");
+    const CUT = 2020, label = (y) => (!y ? "Other" : +y <= CUT ? `${CUT} and earlier` : y), slug = (l) => l.split(" ")[0];
     let active = KEYS.includes(location.hash.slice(1)) ? location.hash.slice(1) : KEYS[0];
     tabs.innerHTML = KEYS.map((k) => `<button type="button" role="tab" data-key="${k}">${LABELS[k]}<small>${(data[k] || []).length}</small></button>`).join("");
     function render() {
@@ -108,10 +109,10 @@
       const total = rows.length;
       rows = rows.map((r, i) => [r, i]).filter(([r]) => !q || Object.values(r).join(" ").toLowerCase().includes(q));
       const groups = new Map();
-      rows.forEach((x) => { const y = yearOf(x[0]) || "Other"; if (!groups.has(y)) groups.set(y, []); groups.get(y).push(x); });
-      years.innerHTML = '<span class="omni-label">Year</span>' + [...groups.keys()].map((y) => `<a href="#year-${y}">${y}</a>`).join("");
+      rows.forEach((x) => { const y = label(yearOf(x[0])); if (!groups.has(y)) groups.set(y, []); groups.get(y).push(x); });
+      years.innerHTML = '<span class="omni-label">Year</span>' + [...groups.keys()].map((y) => `<a href="#year-${slug(y)}">${y}</a>`).join("");
       if (!rows.length) { list.innerHTML = '<p class="emc-empty">No matching entries.</p>'; return; }
-      list.innerHTML = [...groups].map(([y, items]) => `<h2 id="year-${y}" class="omni-year">${y}</h2>` +
+      list.innerHTML = [...groups].map(([y, items]) => `<h2 id="year-${slug(y)}" class="omni-year">${y}</h2>` +
         (active === "patent" ? patentTable(items.map((x) => x[0])) : `<ol class="emc-pub-list">${items.map(([r, i]) => pubItem(r, i, total)).join("")}</ol>`)).join("");
     }
     tabs.addEventListener("click", (ev) => { const b = ev.target.closest("button"); if (!b) return; active = b.dataset.key; history.replaceState(null, "", "#" + active); render(); });

@@ -117,10 +117,14 @@
    "우리 연구실 박사 졸업생이신 황가람 박사님께서 미국 스탠퍼드대에서 열린 세계 최고 권위의 반도체 학회 '핫칩스 2026(Hot Chips 2026)'에 삼성전자 대표 발표자로 참가하셨습니다. 전 세계 반도체 기업들의 기술 경연장인 '핫칩스' 무대에서, 선배님께서 삼성전자의 차세대 핵심 메모리인 'LPDDR5X-PIM'의 세부 사양을 직접 발표하시며 글로벌 반도체 산업의 기술 혁신을 이끄는 모습을 보여주셨습니다. 글로벌 기업 대표로서 최첨단 기술 혁신을 세계 최초로 발표하며 무대를 빛내주시며 연구실 구성원 모두에게 큰 자부심과 귀감이 되었습니다. 감사합니다!",
    "출처: https://www.mk.co.kr/news/it/12136338"
   ],
-  "images": [],
+  "images": [
+   {
+    "img": "/files/inline/news-11929-1.jpg"
+   }
+  ],
   "links": [],
   "date": "2026-09-03",
-  "thumb": ""
+  "thumb": "/files/thumbs/inline/news-11929-1.jpg"
  },
  {
   "id": "11891",
@@ -403,6 +407,9 @@
   "images": [
    {
     "img": "/files/files/attach/images/154/121/011/e6593f4bea29fbe9316e2835d8adeaa2.jpg"
+   },
+   {
+    "img": "/files/inline/news-11121-1.jpg"
    }
   ],
   "links": [],
@@ -869,6 +876,9 @@
   "images": [
    {
     "img": "/files/files/attach/images/154/383/009/c8e84449eb0df9853229caf250c71066.jpg"
+   },
+   {
+    "img": "/files/inline/news-9383-1.jpg"
    }
   ],
   "links": [],
@@ -1038,10 +1048,17 @@
    "https://ee.kaist.ac.kr/notices/%EA%B9%80%EC%A0%95%ED%98%B8-%EA%B5%90%EC%88%98%EB%8B%98-kaist-%EC%B4%88%EC%84%B8%EB%8C%80-%ED%98%91%EC%97%85%EC%97%B0%EA%B5%AC%EC%8B%A4-%EA%B0%9C%EC%86%8C/",
    "https://youtu.be/MQpS1g5AZdg?si=dEqlvjQcwQaP49c4"
   ],
-  "images": [],
+  "images": [
+   {
+    "img": "/files/attach-news/8952.jpg"
+   },
+   {
+    "img": "/files/inline/news-8939-1.jpg"
+   }
+  ],
   "links": [],
   "date": "2023-01-11",
-  "thumb": ""
+  "thumb": "/files/thumbs/attach-news/8952.jpg"
  },
  {
   "id": "8916",
@@ -1071,11 +1088,17 @@
   "images": [
    {
     "img": "/files/files/attach/images/154/849/008/58fa68a964fa1bc28d01e0a8126e2c98.jpg"
+   },
+   {
+    "img": "/files/inline/news-8849-1.jpg"
+   },
+   {
+    "img": "/files/inline/news-8849-2.jpg"
    }
   ],
   "links": [],
   "date": "2022-11-18",
-  "thumb": ""
+  "thumb": "/files/thumbs/inline/news-8849-1.jpg"
  },
  {
   "id": "8846",
@@ -1089,11 +1112,17 @@
   "images": [
    {
     "img": "/files/files/attach/images/154/846/008/a9775247eff75a320616d68730c2f0d5.jpg"
+   },
+   {
+    "img": "/files/inline/news-8846-1.jpg"
+   },
+   {
+    "img": "/files/inline/news-8846-2.jpg"
    }
   ],
   "links": [],
   "date": "2022-11-18",
-  "thumb": ""
+  "thumb": "/files/thumbs/inline/news-8846-1.jpg"
  },
  {
   "id": "8823",
@@ -1392,11 +1421,14 @@
   "images": [
    {
     "img": "/files/files/attach/images/154/136/008/5778d22d7c41aec1409f2b32a4198326.jpg"
+   },
+   {
+    "img": "/files/inline/news-8136-1.jpg"
    }
   ],
   "links": [],
   "date": "2021-12-09",
-  "thumb": ""
+  "thumb": "/files/thumbs/inline/news-8136-1.jpg"
  },
  {
   "id": "8098",

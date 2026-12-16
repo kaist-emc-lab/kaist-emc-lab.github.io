@@ -1,0 +1,16 @@
+/* Click an e-mail address to copy it. */
+(() => {
+  document.addEventListener("click", async (ev) => {
+    const b = ev.target.closest("[data-copy]");
+    if (!b) return;
+    const text = b.dataset.copy;
+    let ok = false;
+    try { await navigator.clipboard.writeText(text); ok = true; } catch (e) {
+      try { const t = document.createElement("textarea"); t.value = text; t.style.position = "fixed"; t.style.opacity = "0"; document.body.appendChild(t); t.select(); ok = document.execCommand("copy"); t.remove(); } catch (e2) {}
+    }
+    if (!ok) return;
+    if (!b.dataset.label) b.dataset.label = b.textContent;
+    b.textContent = "Copied!"; b.classList.add("is-copied");
+    clearTimeout(b._t); b._t = setTimeout(() => { b.textContent = b.dataset.label; b.classList.remove("is-copied"); }, 1400);
+  });
+})();

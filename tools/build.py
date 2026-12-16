@@ -42,9 +42,11 @@ def page(path, title, body, desc='', scripts=''):
 <body>
 <header class="omni-header" data-dark="true">
   <div class="omni-brand">
+    <a href="https://www.kaist.ac.kr" class="emc-kaist-logo" aria-label="KAIST"><img src="/assets/img/kaist-white.png" alt="KAIST" width="103" height="30"></a>
+    <span class="omni-brand-divider" aria-hidden="true"></span>
     <a href="/" class="omni-home" aria-label="KAIST EMC Lab home">
       <img class="emc-logo-img" src="/assets/img/emc-logo-white.png" alt="EMC" width="1108" height="354">
-      <span class="omni-lab-name">Electromagnetic<br>Compatibility Lab<br>KAIST</span>
+      <span class="omni-lab-name">KAIST<br>Electromagnetic Compatibility LAB</span>
     </a>
   </div>
   <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
@@ -62,27 +64,21 @@ def page(path, title, body, desc='', scripts=''):
         <a class="omni-footer-accent" href="/contact/">Contact us</a>
       </div>
       <div>
-        <span class="omni-footer-heading">Lab</span>
-        <a href="/research/">Research</a>
-        <a href="/publications/">Publications</a>
-        <a href="/projects/">Projects</a>
-        <a href="/gallery/">Gallery</a>
-      </div>
-      <div>
         <span class="omni-footer-heading">Elsewhere</span>
         <a href="https://www.kaist.ac.kr">KAIST</a>
-        <a href="https://gt.kaist.ac.kr">Cho Chun Shik Graduate School of Mobility</a>
+        <a href="https://mo.kaist.ac.kr">Cho Chun Shik Graduate School of Mobility</a>
         <a href="https://github.com/kaist-emc-lab">GitHub</a>
       </div>
     </div>
     <div class="omni-footer-bottom">
       <span>&copy; {YEAR} KAIST EMC Lab</span>
       <span class="omni-footer-small">
-        <input type="checkbox" class="dark-toggle" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
+        <label class="emc-theme"><span>Dark mode</span><input type="checkbox" class="dark-toggle" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)"></label>
       </span>
     </div>
   </div>
 </footer>
+<script src="/assets/js/site.js"></script>
 {scripts}
 </body>
 </html>
@@ -102,6 +98,25 @@ def intro(kicker, h1, p='', crumbs=''):
 
 def button(link, text, style=''):
     return f'<div class="button-wrapper"><a class="button" href="{link}" data-style="{style}"><span>{e(text)}</span></a></div>'
+
+def mail_btn(addr, cls='emc-copy'):
+    a = e(addr).replace('@', '&#64;')
+    return f'<button type="button" class="{cls}" data-copy="{a}" title="Click to copy">{a}</button>'
+
+def mailify(text):
+    """turn e-mail addresses inside a text into click-to-copy buttons"""
+    return re.sub(r'[\w.+-]+@[\w-]+(?:\.[\w-]+)+', lambda m: mail_btn(m.group(0), 'emc-copy emc-copy-inline'), e(text))
+
+def year_layout(items, key, render, cutoff, nav_id):
+    """left year navigation + grouped content; years <= cutoff are merged into '<cutoff> and earlier'"""
+    groups = collections.OrderedDict()
+    for it in items:
+        y = it['date'][:4]
+        label = y if y.isdigit() and int(y) > cutoff else f'{cutoff} and earlier'
+        groups.setdefault(label, []).append(it)
+    nav = ''.join(f'<a href="#y-{l.split()[0]}">{l}</a>' for l in groups)
+    content = ''.join(f'<h2 id="y-{l.split()[0]}" class="omni-year">{l}</h2>{render(g, l)}' for l, g in groups.items())
+    return f'<div class="omni-pub-layout"><div class="omni-year-nav" role="navigation" aria-label="Jump to year"><span class="omni-label">Year</span>{nav}</div><div>{content}</div></div>'
 
 def initials(name):
     parts = [p for p in re.split(r'\s+', name) if p]
@@ -139,12 +154,14 @@ def build_home():
         meta = CFG['themes'][r['slug']]
         cards += f'''<a class="omni-theme-card" href="/research/{r['slug']}/"><img src="{e(fig)}" alt="{e(r['title'])}" loading="lazy">
 <span class="omni-theme-card-text"><span class="omni-theme-card-title">{e(r['title'])}</span><span class="omni-theme-card-desc">{e(meta['desc'])}</span><span class="omni-theme-card-methods">{e(meta['topics'])}</span></span></a>'''
-    hero = f'''<div class="omni-hero"><div class="omni-hero-text">
+    hero = f'''<div class="omni-hero emc-hero-full"><div class="omni-hero-text">
 <span class="omni-kicker">Cho Chun Shik Graduate School of Mobility · KAIST</span>
 <h1>{e(CFG['headline'])}</h1><p>{e(CFG['subhead'])}</p>
-<div class="omni-actions">{button('/research/', 'Explore our research')}{button('/publications/', 'Browse publications', 'bare')}</div></div>
-<div class="emc-hero-img"><img src="{e(CFG['hero_image'])}" alt="KAIST EMC Lab"></div></div>'''
-    body = sec(hero, dark=True)
+<div class="omni-actions">{button('/research/', 'Explore our research')}{button('/publications/', 'Browse publications', 'bare')}</div></div></div>'''
+    body = f'''<section class="background emc-hero-bg" data-dark="true" data-size="1" style="--emc-hero:url('{e(CFG['hero_image'])}')">
+{hero}
+</section>
+'''
     body += sec(f'''<div class="omni-section-head"><div><h2>Research themes</h2><p>Three connected areas, from electromagnetic compatibility of electronic systems to high-speed packaging and wireless power.</p></div><a class="omni-more" href="/research/">All research →</a></div>
 <div class="omni-theme-cards emc-three">{cards}</div>''', dark=True)
     stats = [('international_journal', 'International journal papers'), ('international_conference', 'International conference papers'),
@@ -158,26 +175,14 @@ def build_home():
     body += sec(f'<div class="omni-section-head"><h2>Latest news</h2><a class="omni-more" href="/news/">All news →</a></div><div class="omni-news-cards">{nc}</div>', tone='soft')
     body += sec(f'<div class="omni-join"><h3>Joining the lab</h3><p>{e(CFG["recruit_en"])} <a href="/contact/">How to reach us</a>.</p></div>', size='tight')
     if CFG.get('banner_on', True):
-        chips = ''.join(f'<li>{e(d)}</li>' for d in CFG.get('recruit_depts', []))
-        mail = e(CFG['recruit_email'])
+        depts = ' / '.join(e(d) for d in CFG.get('recruit_depts', []))
         body = f'''<div class="emc-banner" id="emc-banner" role="dialog" aria-modal="true" aria-labelledby="emc-banner-title" hidden>
 <div class="emc-banner-card">
 <button type="button" class="emc-banner-x" data-close aria-label="닫기">×</button>
-<div class="emc-banner-top">
-<svg class="emc-banner-wave" viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C60 20 110 20 160 110 S270 200 320 110 S430 20 480 110 S560 180 600 120"/><path d="M0 140 C70 60 120 60 170 130 S280 200 330 130 S440 60 490 130 S570 180 600 150"/><path d="M0 100 C50 0 100 0 150 90 S260 190 310 90 S420 0 470 90 S550 170 600 90"/></svg>
-<img src="/assets/img/emc-logo-white.png" alt="EMC" class="emc-banner-logo">
-<span class="emc-banner-badge"><i></i>상시 모집 · Now recruiting</span>
-<h2 id="emc-banner-title">신입생 모집 안내</h2>
-<p>KAIST EMC Lab에서 함께 연구할 석·박사과정 신입생을 찾습니다.</p>
-</div>
-<div class="emc-banner-body">
+<h2 id="emc-banner-title">&lt; 신입생 모집 안내 &gt;</h2>
 <p>{e(CFG['recruit_ko'])}</p>
-<span class="emc-banner-label">지원 가능 학과</span><ul class="emc-banner-chips">{chips}</ul>
-<a class="emc-banner-contact" href="mailto:{mail}">
-<span class="emc-banner-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6.5h18v11H3z M3 7l9 6.5L21 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
-<span><small>{e(CFG['recruit_role'])}</small><b>{e(CFG['recruit_person'])}</b><em>{mail.replace('@', '&#64;')}</em></span>
-<span class="emc-banner-go" aria-hidden="true">→</span></a>
-</div>
+<p class="emc-banner-depts">({depts})</p>
+<p class="emc-banner-who">{e(CFG['recruit_role'])}: {e(CFG['recruit_person'])} · {mail_btn(CFG['recruit_email'], 'emc-copy emc-copy-inline')}</p>
 <div class="emc-banner-foot"><button type="button" data-close="today">오늘 하루 보지 않기</button><button type="button" data-close>닫기</button></div>
 </div></div>
 ''' + body
@@ -218,51 +223,51 @@ def build_research():
         page(f'research/{r["slug"]}', r['title'], body, desc=meta['desc'])
 
 # ---------------------------------------------------------------- people
-def member_card(m, role):
+def member_card(m, role, pending=False):
     photo = f'<img src="{e(m["photo"])}" alt="Portrait of {e(m["name"])}" loading="lazy">' if m.get('photo') else f'<span class="omni-initials">{initials(m["name"])}</span>'
-    mail = f'<span class="emc-member-mail">{e(m["email"]).replace("@", "&#64;")}</span>' if m.get('email') else ''
-    area = f'<span class="emc-member-area">{"<br>".join(e(a) for a in m["research"])}</span>' if m.get('research') else ''
+    mail = mail_btn(m['email'], 'emc-copy emc-member-mail') if m.get('email') else ''
+    research = m.get('research') or (['Currently being discussed'] if pending else [])
+    area = f'<span class="emc-member-area">{"<br>".join(e(a) for a in research)}</span>' if research else ''
     return f'<div class="omni-member emc-member"><span class="omni-member-photo">{photo}</span><span class="omni-member-name">{e(m["name"])}</span><span class="omni-member-role">{e(role)}</span>{mail}{area}</div>'
 
+def prof_block(v, photo, first=True):
+    roles = ''.join(f'<li>{e(x)}</li>' for x in v.get('roles', []))
+    cols = ''.join(f'<div class="emc-card"><span class="omni-label">{e(x["title"])}</span><ul>{"".join("<li>"+e(i)+"</li>" for i in x["items"])}</ul></div>' for x in v.get('sections', []))
+    contact = ' · '.join(mailify(c) for c in v.get('contact', []))
+    img = f'<img src="{e(photo)}" alt="Portrait of {e(v["name"])}">' if photo else ''
+    return f'''<div class="emc-prof" style="margin-top:{'0' if first else '56px'}">{img}<div><h2>{e(v['name'])}</h2>{'<p class="omni-meta" style="margin:0">'+contact+'</p>' if contact else ''}<ul>{roles}</ul></div></div>
+{'<div class="emc-cols">'+cols+'</div>' if cols else ''}'''
+
 def build_people():
-    P = PEOPLE['professor']
-    roles = ''.join(f'<li>{e(x)}</li>' for x in P['roles'])
-    cols = ''.join(f'<div class="emc-card"><span class="omni-label">{e(s["title"])}</span><ul>{"".join("<li>"+e(i)+"</li>" for i in s["items"])}</ul></div>' for s in P['sections'])
-    contact = ' · '.join(e(c).replace('@', '&#64;') for c in P['contact'])
-    body = intro('People', 'The team', CFG['people_intro'])
-    body += sec(f'''<div class="omni-left"><h2 style="margin:0 0 28px">Professor</h2></div>
-<div class="emc-prof"><img src="{e(CFG['professor_photo'])}" alt="Portrait of {e(P['name'])}"><div><h2>{e(P['name'])}</h2><p class="omni-meta" style="margin:0">{contact}</p><ul>{roles}</ul></div></div>
-<div class="emc-cols">{cols}</div>''')
-    vp = PEOPLE.get('visiting_professors') or []
-    if vp:
-        blocks = ''
-        for v in vp:
-            vroles = ''.join(f'<li>{e(x)}</li>' for x in v.get('roles', []))
-            vcols = ''.join(f'<div class="emc-card"><span class="omni-label">{e(x["title"])}</span><ul>{"".join("<li>"+e(i)+"</li>" for i in x["items"])}</ul></div>' for x in v.get('sections', []))
-            vcontact = ' · '.join(e(c).replace('@', '&#64;') for c in v.get('contact', []))
-            vphoto = f'<img src="{e(v["photo"])}" alt="Portrait of {e(v["name"])}">' if v.get('photo') else ''
-            blocks += f'''<div class="emc-prof" style="margin-top:{'0' if not blocks else '56px'}">{vphoto}<div><h2>{e(v['name'])}</h2>{'<p class="omni-meta" style="margin:0">'+vcontact+'</p>' if vcontact else ''}<ul>{vroles}</ul></div></div>
-{'<div class="emc-cols">'+vcols+'</div>' if vcols else ''}'''
-        body += sec(f'<div class="omni-left"><h2 style="margin:0 0 28px">Visiting Professor</h2></div>{blocks}', tone='soft')
-    else:
-        body += sec('<div class="omni-left"><h2 style="margin:0 0 12px">Visiting Professor</h2><p class="omni-meta">To be updated.</p></div>', size='tight')
+    head = lambda t: f'<div class="omni-left"><h2 style="margin:0 0 28px">{t}</h2></div>'
     groups = collections.OrderedDict()
     for m in PEOPLE['members']: groups.setdefault(m['group'], []).append(m)
-    inner = ''
-    for g, ms in groups.items():
-        cards = ''.join(member_card(m, ' · '.join(x for x in [m.get('degree'), m.get('note')] if x) or g.rstrip('s')) for m in ms)
-        inner += f'<div class="omni-left"><h2 style="margin:{"0" if not inner else "64px"} 0 28px">{e(g)}</h2></div><div class="omni-members emc-compact">{cards}</div>'
-    body += sec(inner)
+    def cards(g):
+        pending = g in ('Ph.D. Candidates', 'M.S. Candidates')
+        return '<div class="omni-members emc-compact">' + ''.join(member_card(m, ' · '.join(x for x in [m.get('degree'), m.get('note')] if x) or g.rstrip('s'), pending) for m in groups.get(g, [])) + '</div>'
     al = ''
     secs = collections.OrderedDict()
     for a in PEOPLE['alumni']: secs.setdefault(a['section'], []).append(a)
-    for s, items in secs.items():
+    for s_, items in secs.items():
         rows = ''
         for a in items:
             av = f'<img src="{e(a["photo"])}" alt="" loading="lazy">' if a.get('photo') else f'<span class="omni-initials">{initials(a["name"])}</span>'
             rows += f'<div class="omni-person"><span class="omni-avatar">{av}</span><span><span class="omni-person-name">{e(a["name"])}</span><span class="omni-person-role">{e(a["degree"])}{" · "+e(a["year"]) if a["year"] else ""}</span><span class="omni-person-role">{e(a["position"])}</span></span></div>'
-        al += f'<div class="omni-left"><h3 style="margin:{"0" if not al else "44px"} 0 20px">{e(s)}</h3></div><div class="omni-alumni">{rows}</div>'
-    body += sec(f'<div class="omni-left"><h2 style="margin:0 0 28px">Alumni</h2></div>{al}', tone='soft')
+        al += f'<div class="omni-left"><h3 style="margin:{"0" if not al else "44px"} 0 20px">{e(s_)}</h3></div><div class="omni-alumni">{rows}</div>'
+    vp = PEOPLE.get('visiting_professors') or []
+    vhtml = ''.join(prof_block(v, v.get('photo'), i == 0) for i, v in enumerate(vp)) or '<p class="omni-meta">To be updated.</p>'
+    tabs = [('professor', 'Professor', prof_block(PEOPLE['professor'], CFG['professor_photo'])),
+            ('visiting-professor', 'Visiting Professor', vhtml),
+            ('phd', 'Ph.D. Candidates', cards('Ph.D. Candidates')),
+            ('ms', 'M.S. Candidates', cards('M.S. Candidates')),
+            ('alumni', 'Alumni', al),
+            ('researchers', 'Researchers', cards('Researchers')),
+            ('staff', 'Staff', cards('Staff'))]
+    body = intro('People', 'The team', CFG['people_intro'])
+    nav = ''.join(f'<a href="#{i}">{t}</a>' for i, t, _ in tabs)
+    body += f'<div class="emc-ptabs-wrap"><nav class="emc-ptabs" aria-label="People sections">{nav}</nav></div>\n'
+    for k, (i, t, html_) in enumerate(tabs):
+        body += f'<div id="{i}" class="emc-anchor"></div>' + sec(head(t) + html_, tone='soft' if k % 2 else '')
     page('people', 'People', body)
 
 # ---------------------------------------------------------------- publications (rendered in the browser from Google Sheets)
@@ -270,50 +275,42 @@ def build_publications():
     body = intro('Publications', 'Journals, conferences and patents', 'Newest first. Pick a category, jump to a year or search by title, author or venue.')
     body += sec('''<div class="emc-tabs" role="tablist" id="pub-tabs"></div>
 <div class="omni-pub-toolbar"><div class="search-box omni-search"><input type="text" class="search-input" id="pub-search" placeholder="Search title, author or venue" aria-label="Search publications"></div></div>
-<p class="emc-src" id="pub-source"></p>
 <div class="omni-pub-layout"><div class="omni-year-nav" role="navigation" aria-label="Jump to year" id="pub-years"><span class="omni-label">Year</span></div><div id="pub-list"><p class="emc-empty">Loading publications…</p></div></div>
 <noscript><p>Publications are listed in <a href="/data/publications.json">data/publications.json</a>.</p></noscript>''')
     page('publications', 'Publications', body, scripts='<script src="/assets/js/sheet-config.js"></script><script src="/assets/js/publications.js"></script>')
 
 # ---------------------------------------------------------------- projects
 def build_projects():
-    def lst(items): return '<ol class="emc-proj">' + ''.join(f'<li><span><b>{e(p["title"])}</b><br><span class="sp">{e(p["sponsor"])}</span></span><span class="pd">{e(p["period"])}</span></li>' for p in items) + '</ol>'
-    body = intro('Projects', 'Funded research projects', f'{len(PROJ["ongoing"])} on-going and {len(PROJ["finished"])} finished projects with industry and government partners.')
-    body += sec(f'<div class="omni-left"><h2 style="margin:0 0 16px">On-going projects</h2></div>{lst(PROJ["ongoing"])}')
-    body += sec(f'<div class="omni-left"><h2 style="margin:0 0 16px">Finished projects</h2></div>{lst(PROJ["finished"])}', tone='soft')
+    def lst(items, i): return f'<ol class="emc-proj" id="{i}">' + ''.join(f'<li><span><b>{e(p["title"])}</b><br><span class="sp">{e(p["sponsor"])}</span></span><span class="pd">{e(p["start"])} ~ {e(p["end"])}</span></li>' for p in items) + '</ol>'
+    body = intro('Projects', 'Funded research projects', 'On-going and finished projects with industry and government partners.')
+    body += sec(f'<div class="omni-left"><h2 style="margin:0 0 16px">On-going projects <small class="emc-count" id="proj-ongoing-n">{len(PROJ["ongoing"])}</small></h2></div>{lst(PROJ["ongoing"], "proj-ongoing")}')
+    body += sec(f'<div class="omni-left"><h2 style="margin:0 0 16px">Finished projects <small class="emc-count" id="proj-finished-n">{len(PROJ["finished"])}</small></h2></div>{lst(PROJ["finished"], "proj-finished")}', tone='soft')
     pl = ''.join((f'<a href="{e(p["link"])}" target="_blank" rel="noopener">' if p['link'] else '<span>') + f'<img src="{e(p["img"])}" alt="Partner logo" loading="lazy">' + ('</a>' if p['link'] else '</span>') for p in MISC['partners'] if p['img'])
     body += sec(f'<div class="omni-left"><h2 style="margin:0 0 20px">Research alliance</h2></div><div class="emc-partners">{pl}</div>')
-    page('projects', 'Projects', body)
+    page('projects', 'Projects', body, scripts='<script src="/assets/js/sheet-config.js"></script><script src="/assets/js/projects.js"></script>')
 
 # ---------------------------------------------------------------- news
+PLACEHOLDER = '<span class="emc-ph"><img src="/assets/img/emc-logo.png" alt=""></span>'
+
 def build_news():
     body = intro('News', 'News & notice', 'Awards, papers, people and lab life, newest first.')
-    years = collections.OrderedDict()
-    for n in NEWS: years.setdefault(n['date'][:4], []).append(n)
-    inner = ''; recent = 3; ys = list(years)
-    for i, (y, items) in enumerate(years.items()):
-        if i == recent: inner += f'<details class="omni-earlier"><summary>Show earlier news ({ys[-1]}–{ys[recent]}) ↓</summary>'
+    def render(items, label):
         lis = ''
         for n in items:
-            th = f'<img src="{e(n["thumb"])}" alt="" loading="lazy">' if n.get('thumb') else ''
-            lis += f'<li><span class="omni-news-date">{md(n["date"])}</span><a class="omni-news-thumb" href="/news/{n["id"]}/" tabindex="-1" aria-hidden="true">{th}</a><span class="omni-news-text"><span class="omni-pill">{cat(n["title"])}</span><a class="omni-news-title" href="/news/{n["id"]}/">{e(n["title"])}</a></span></li>'
-        inner += f'<h2 class="omni-year">{y}</h2><ol class="omni-news-list">{lis}</ol>'
-    if len(ys) > recent: inner += '</details>'
-    body += sec(inner)
+            th = f'<img src="{e(n["thumb"])}" alt="" loading="lazy">' if n.get('thumb') else PLACEHOLDER
+            d = md(n['date']) if label.isdigit() else f'{md(n["date"])}, {n["date"][:4]}'
+            lis += f'<li><span class="omni-news-date">{d}</span><a class="omni-news-thumb" href="/news/{n["id"]}/" tabindex="-1" aria-hidden="true">{th}</a><span class="omni-news-text"><span class="omni-pill">{cat(n["title"])}</span><a class="omni-news-title" href="/news/{n["id"]}/">{e(n["title"])}</a></span></li>'
+        return f'<ol class="omni-news-list">{lis}</ol>'
+    body += sec(year_layout(NEWS, 'date', render, 2021, 'news'))
     page('news', 'News', body)
     post_pages(NEWS, 'news', 'News', 'News')
 
 def build_gallery():
     body = intro('Gallery', 'Lab life in pictures', 'Conferences, defenses, workshops and lab events since 2014.')
-    years = collections.OrderedDict()
-    for g in GAL: years.setdefault(g['date'][:4], []).append(g)
-    inner = ''; recent = 2; ys = list(years)
-    for i, (y, items) in enumerate(years.items()):
-        cards = ''.join(f'<a href="/gallery/{g["id"]}/"><span class="th">{"<img src=\""+e(g["thumb"])+"\" alt=\"\" loading=\"lazy\">" if g.get("thumb") else ""}</span><span class="dt">{e(g["date"])} · {len(g["images"])} photos</span><span class="tt">{e(g["title"])}</span></a>' for g in items)
-        blk = f'<div class="emc-gal">{cards}</div>'
-        if i < recent: inner += f'<h2 class="omni-year">{y}</h2>{blk}'
-        else: inner += f'<details class="omni-earlier" style="margin-top:28px"><summary>{y} ({len(items)}) ↓</summary>{blk}</details>'
-    body += sec(inner)
+    def render(items, label):
+        cards = ''.join(f'<a href="/gallery/{g["id"]}/"><span class="th">{"<img src=\""+e(g["thumb"])+"\" alt=\"\" loading=\"lazy\">" if g.get("thumb") else PLACEHOLDER}</span><span class="dt">{e(g["date"])} · {len(g["images"])} photos</span><span class="tt">{e(g["title"])}</span></a>' for g in items)
+        return f'<div class="emc-gal">{cards}</div>'
+    body += sec(year_layout(GAL, 'date', render, 2021, 'gallery'))
     page('gallery', 'Gallery', body)
     post_pages(GAL, 'gallery', 'Gallery', 'Gallery')
 
@@ -321,8 +318,8 @@ def build_contact():
     body = intro('Contact', 'Get in touch', 'We are at the Cho Chun Shik Graduate School of Mobility, KAIST Munji Campus, Daejeon.')
     body += sec(f'''<div class="omni-contact"><div class="omni-contact-cards">
 <div class="omni-aside-card"><span class="omni-label">Address</span><address class="omni-address">KAIST EMC Lab<br>{e(CFG['address_line1'])}<br>{e(CFG['address_line2'])}</address></div>
-<div class="omni-aside-card"><span class="omni-label">Professor</span><p>{e(PEOPLE['professor']['name'])}<br>{'<br>'.join(e(c).replace('@','&#64;') for c in PEOPLE['professor']['contact'])}</p></div>
-<div class="omni-aside-card"><span class="omni-label">Prospective students · 신입생 모집 안내</span><p>{e(CFG['recruit_ko'])}</p><p>{e(CFG['recruit_contact']).replace('@','&#64;')}</p></div>
+<div class="omni-aside-card"><span class="omni-label">Professor</span><p>{e(PEOPLE['professor']['name'])}<br>{'<br>'.join(mailify(c) for c in PEOPLE['professor']['contact'])}</p></div>
+<div class="omni-aside-card"><span class="omni-label">Prospective students · 신입생 모집 안내</span><p>{e(CFG['recruit_ko'])} ({' / '.join(e(d) for d in CFG.get('recruit_depts', []))})</p><p>{e(CFG['recruit_role'])}: {e(CFG['recruit_person'])} · {mail_btn(CFG['recruit_email'], 'emc-copy emc-copy-inline')}</p></div>
 </div><div class="omni-contact-map"><h3>Getting here</h3><p>{e(CFG['address_line1'])}, {e(CFG['address_line2'])}</p>
 <a class="omni-link" href="https://www.google.com/maps/search/?api=1&query=KAIST+Munji+Campus" target="_blank" rel="noopener">Open in Maps ↗</a></div></div>''', size='page')
     page('contact', 'Contact', body)

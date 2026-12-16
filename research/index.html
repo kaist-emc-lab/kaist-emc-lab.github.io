@@ -18,9 +18,11 @@
 <body>
 <header class="omni-header" data-dark="true">
   <div class="omni-brand">
+    <a href="https://www.kaist.ac.kr" class="emc-kaist-logo" aria-label="KAIST"><img src="/assets/img/kaist-white.png" alt="KAIST" width="103" height="30"></a>
+    <span class="omni-brand-divider" aria-hidden="true"></span>
     <a href="/" class="omni-home" aria-label="KAIST EMC Lab home">
       <img class="emc-logo-img" src="/assets/img/emc-logo-white.png" alt="EMC" width="1108" height="354">
-      <span class="omni-lab-name">Electromagnetic<br>Compatibility Lab<br>KAIST</span>
+      <span class="omni-lab-name">KAIST<br>Electromagnetic Compatibility LAB</span>
     </a>
   </div>
   <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
@@ -55,27 +57,21 @@
         <a class="omni-footer-accent" href="/contact/">Contact us</a>
       </div>
       <div>
-        <span class="omni-footer-heading">Lab</span>
-        <a href="/research/">Research</a>
-        <a href="/publications/">Publications</a>
-        <a href="/projects/">Projects</a>
-        <a href="/gallery/">Gallery</a>
-      </div>
-      <div>
         <span class="omni-footer-heading">Elsewhere</span>
         <a href="https://www.kaist.ac.kr">KAIST</a>
-        <a href="https://gt.kaist.ac.kr">Cho Chun Shik Graduate School of Mobility</a>
+        <a href="https://mo.kaist.ac.kr">Cho Chun Shik Graduate School of Mobility</a>
         <a href="https://github.com/kaist-emc-lab">GitHub</a>
       </div>
     </div>
     <div class="omni-footer-bottom">
       <span>&copy; 2026 KAIST EMC Lab</span>
       <span class="omni-footer-small">
-        <input type="checkbox" class="dark-toggle" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
+        <label class="emc-theme"><span>Dark mode</span><input type="checkbox" class="dark-toggle" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)"></label>
       </span>
     </div>
   </div>
 </footer>
+<script src="/assets/js/site.js"></script>
 
 </body>
 </html>

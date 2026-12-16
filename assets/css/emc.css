@@ -88,64 +88,54 @@ table.emc-table th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;
 .omni-row .omni-media img,.omni-theme-hero .omni-media img{object-fit:contain;height:auto;position:static}
 .omni-brand{flex:0 0 auto}
 @media (max-width:1000px){.omni-lab-name{display:none}header.omni-header nav{gap:4px 20px}}
-.emc-logo-img{display:block;height:34px;width:auto;max-height:none}
-/* recruiting notice */
-.emc-banner{position:fixed;inset:0;z-index:1000;background:rgba(5,10,20,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:20px;animation:emc-fade .25s ease-out}
+.emc-logo-img{display:block;height:30px;width:auto;max-height:none}
+/* recruiting notice (simple) */
+.emc-banner{position:fixed;inset:0;z-index:1000;background:rgba(5,10,20,.5);display:flex;align-items:center;justify-content:center;padding:20px}
 .emc-banner[hidden]{display:none}
-@keyframes emc-fade{from{opacity:0}to{opacity:1}}
-@keyframes emc-pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
-@keyframes emc-pulse{0%{box-shadow:0 0 0 0 rgba(74,222,128,.6)}100%{box-shadow:0 0 0 9px rgba(74,222,128,0)}}
-.emc-banner-card{position:relative;background:#fff;color:#111827;max-width:500px;width:100%;max-height:calc(100vh - 40px);overflow:auto;border-radius:22px;text-align:left;box-shadow:0 30px 80px rgba(0,0,0,.45);animation:emc-pop .35s cubic-bezier(.2,.8,.2,1)}
-.emc-banner-top{position:relative;overflow:hidden;padding:30px 32px 28px;color:#fff;background:radial-gradient(120% 140% at 100% 0%,#1766c9 0%,#0b3f8f 38%,#0b1220 100%)}
-.emc-banner-wave{position:absolute;left:0;right:0;bottom:-10px;width:100%;height:150px;opacity:.28}
-.emc-banner-wave path{fill:none;stroke:#8cc4ff;stroke-width:1.4}
-.emc-banner-wave path:nth-child(2){stroke:#fff;opacity:.5}
-.emc-banner-logo{position:relative;display:block;height:20px;width:auto;margin-bottom:22px;opacity:.95}
-.emc-banner-badge{position:relative;display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.04em;padding:6px 12px 6px 10px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22)}
-.emc-banner-badge i{width:8px;height:8px;border-radius:50%;background:#4ade80;animation:emc-pulse 1.6s infinite}
-.emc-banner-top h2{position:relative;margin:14px 0 8px;font-family:"Noto Sans KR",var(--heading);font-size:32px;font-weight:700;line-height:1.2;letter-spacing:-.02em;color:#fff;text-align:left}
-.emc-banner-top p{position:relative;margin:0;font-size:15px;line-height:1.6;color:rgba(255,255,255,.82)}
-.emc-banner-body{padding:24px 32px 8px}
-.emc-banner-body>p{margin:0 0 18px;font-size:15px;line-height:1.75;color:#374151}
-.emc-banner-label{display:block;font-size:11.5px;font-weight:700;letter-spacing:.08em;color:#64748b;margin-bottom:8px}
-.emc-banner-chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0}
-.emc-banner-chips li{font-size:13.5px;font-weight:600;color:#0b4f9c;background:#e8f1fc;border-radius:999px;padding:6px 13px;margin:0}
-.emc-banner-contact{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;background:#f4f7fb;border:1px solid #e2e8f0;text-decoration:none;color:#111827;transition:border-color .15s,background .15s,transform .15s}
-.emc-banner-contact:hover{border-color:#0d5bb5;background:#eef4fc;transform:translateY(-1px)}
-.emc-banner-ico{flex:0 0 42px;height:42px;border-radius:12px;background:#0d5bb5;color:#fff;display:flex;align-items:center;justify-content:center}
-.emc-banner-ico svg{width:22px;height:22px}
-.emc-banner-contact small{display:block;font-size:12px;color:#64748b}
-.emc-banner-contact b{display:block;font-size:15.5px;line-height:1.35}
-.emc-banner-contact em{display:block;font-style:normal;font-size:13.5px;color:#0d5bb5;word-break:break-all}
-.emc-banner-go{margin-left:auto;font-size:20px;color:#0d5bb5}
-.emc-banner-foot{display:flex;justify-content:space-between;align-items:center;padding:12px 24px 14px;margin-top:14px;border-top:1px solid #eef2f7}
-.emc-banner-foot button{border:0;background:none;font:inherit;font-size:13.5px;color:#64748b;cursor:pointer;padding:8px}
+.emc-banner-card{position:relative;background:#fff;color:#111827;max-width:400px;width:100%;border-radius:10px;border-top:4px solid #0d5bb5;padding:26px 26px 0;text-align:center;box-shadow:0 16px 48px rgba(0,0,0,.3)}
+.emc-banner-card h2{margin:0 0 14px;font-family:"Noto Sans KR",var(--heading);font-size:19px;font-weight:700;color:#111827;text-align:center}
+.emc-banner-card p{margin:0 0 10px;font-size:14px;line-height:1.75;color:#374151;text-align:left}
+.emc-banner-card .emc-banner-depts{color:#64748b;font-size:13px}
+.emc-banner-card .emc-banner-who{font-weight:600;color:#111827}
+.emc-banner-foot{display:flex;justify-content:space-between;margin:16px -26px 0;padding:8px 18px;border-top:1px solid #eef2f7}
+.emc-banner-foot button{border:0;background:none;font:inherit;font-size:13px;color:#64748b;cursor:pointer;padding:6px 8px}
 .emc-banner-foot button:hover{color:#111827}
-.emc-banner-x{position:absolute;z-index:2;top:14px;right:14px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
-.emc-banner-x:hover{background:rgba(255,255,255,.3)}
-@media (max-width:480px){.emc-banner-top{padding:26px 22px 24px}.emc-banner-top h2{font-size:27px}.emc-banner-body{padding:20px 22px 6px}}
-@media (prefers-reduced-motion:reduce){.emc-banner,.emc-banner-card,.emc-banner-badge i{animation:none}}
-/* compact size */
-.emc-banner-card{max-width:370px;border-radius:18px}
-.emc-banner-top{padding:20px 22px 18px}
-.emc-banner-wave{height:100px}
-.emc-banner-logo{height:14px;margin-bottom:14px}
-.emc-banner-badge{font-size:11px;padding:4px 10px 4px 8px;gap:6px}
-.emc-banner-badge i{width:6px;height:6px}
-.emc-banner-top h2{font-size:22px;margin:10px 0 5px}
-.emc-banner-top p{font-size:13px}
-.emc-banner-body{padding:16px 22px 4px}
-.emc-banner-body>p{font-size:13px;line-height:1.65;margin-bottom:12px}
-.emc-banner-label{font-size:10.5px;margin-bottom:6px}
-.emc-banner-chips{gap:6px;margin-bottom:14px}
-.emc-banner-chips li{font-size:12px;padding:4px 10px}
-.emc-banner-contact{padding:10px 12px;gap:10px;border-radius:12px}
-.emc-banner-ico{flex-basis:34px;height:34px;border-radius:10px}
-.emc-banner-ico svg{width:18px;height:18px}
-.emc-banner-contact small{font-size:11px}
-.emc-banner-contact b{font-size:13.5px}
-.emc-banner-contact em{font-size:12.5px}
-.emc-banner-go{font-size:16px}
-.emc-banner-foot{padding:6px 14px 8px;margin-top:10px}
-.emc-banner-foot button{font-size:12.5px}
-.emc-banner-x{top:10px;right:10px;width:28px;height:28px;font-size:18px}
+.emc-banner-x{position:absolute;top:6px;right:8px;border:0;background:none;font-size:22px;line-height:1;color:#94a3b8;cursor:pointer;padding:6px}
+/* header brand */
+.emc-kaist-logo{display:flex;align-items:center}
+.emc-kaist-logo img{display:block;height:26px;width:auto}
+.omni-lab-name{font-size:13px;line-height:1.35}
+@media (max-width:1000px){.emc-kaist-logo,.omni-brand-divider{display:none}}
+/* hero with full background image */
+section.background.emc-hero-bg{position:relative;background-color:#0b1220!important;background-image:linear-gradient(90deg,rgba(11,18,32,.88) 0%,rgba(11,18,32,.66) 50%,rgba(11,18,32,.38) 100%),var(--emc-hero)!important;background-size:cover!important;background-position:center!important;background-repeat:no-repeat!important}
+section.background.emc-hero-bg:before{display:none}
+.emc-hero-full{display:block;grid-template-columns:none}
+.emc-hero-full .omni-hero-text{max-width:760px;padding:64px 0}
+.emc-hero-full .omni-hero-text p{color:rgba(255,255,255,.9)}
+/* dark mode switch */
+.emc-theme{display:inline-flex;align-items:center;gap:10px;font-size:13px;color:inherit;cursor:pointer}
+.dark-toggle{width:44px;height:24px;background:#334155;cursor:pointer;flex:0 0 auto}
+.dark-toggle:after{content:"";left:3px;top:3px;width:18px;height:18px;border-radius:50%;background:#fff;transform:none;transition:left .2s}
+.dark-toggle:checked{background:#0d5bb5}
+.dark-toggle:checked:after{content:"";left:23px}
+/* click-to-copy e-mail */
+.emc-copy{border:0;background:none;font:inherit;color:inherit;cursor:pointer;padding:0;text-align:left}
+.emc-copy:hover{color:var(--omni-accent);text-decoration:underline}
+.emc-copy.is-copied{color:#16a34a;text-decoration:none}
+.emc-copy-inline{display:inline;color:var(--omni-accent)}
+.emc-banner .emc-copy-inline{color:#0d5bb5}
+.emc-member-mail{display:block}
+/* people section tabs */
+.emc-ptabs-wrap{position:sticky;top:0;z-index:20;background:var(--background);border-bottom:1px solid var(--omni-line)}
+.emc-ptabs{display:flex;gap:6px 22px;flex-wrap:wrap;max-width:1160px;margin:0 auto;padding:12px 40px}
+.emc-ptabs a{font-size:14.5px;font-weight:600;color:var(--dark-gray);text-decoration:none;padding:4px 0}
+.emc-ptabs a:hover{color:var(--omni-accent)}
+.emc-anchor{scroll-margin-top:56px}
+@media (max-width:700px){.emc-ptabs{padding:10px 20px;gap:4px 16px}}
+/* misc */
+.emc-badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.03em;color:#9a5b00;background:#fdf0d5;border-radius:999px;padding:2px 9px;margin-left:6px;vertical-align:2px;white-space:nowrap}
+.emc-count{font-size:15px;font-weight:600;color:var(--gray);margin-left:6px}
+.emc-ph{display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:var(--omni-feature)}
+.emc-ph img{width:46%!important;height:auto!important;object-fit:contain!important;opacity:.35}
+.emc-gal .th .emc-ph img{transform:none!important}
+.omni-year-nav a{white-space:nowrap}

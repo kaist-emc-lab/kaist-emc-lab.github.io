@@ -1,5 +1,5 @@
 /*
-  Google Sheets connection for the Publications page.
+  Google Sheets connection for the Publications and Projects pages.
   SHEET_ID is the long id in the spreadsheet address:
     https://docs.google.com/spreadsheets/d/<SHEET_ID>/edit
   The spreadsheet must be shared as "Anyone with the link: Viewer".
@@ -15,4 +15,5 @@ window.EMC_SHEET = {
     domestic_conference: "Domestic Conference",
     patent: "Patent",
   },
+  PROJECT_TABS: { ongoing: "Ongoing Project", finished: "Finished Project" },
 };
