@@ -2,11 +2,6 @@
 :root{--title:"Raleway","Noto Sans KR",sans-serif;--heading:"Raleway","Noto Sans KR",sans-serif;--body:"Nunito Sans","Noto Sans KR",sans-serif}
 body{word-break:keep-all;overflow-wrap:anywhere}
 .emc-logo{display:flex;align-items:center;gap:14px;text-decoration:none}
-.emc-mark{font-family:var(--heading);font-weight:700;font-size:26px;letter-spacing:.04em;color:#fff;line-height:1}
-.emc-mark b{color:#5aa9ff;font-weight:700}
-.emc-kaist{font-family:var(--heading);font-weight:700;font-size:22px;letter-spacing:.06em;color:#fff;text-decoration:none}
-.emc-hero-img{border-radius:var(--rounded);overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.08);aspect-ratio:16/9;background:#070c16}
-.emc-hero-img img{width:100%;height:100%;object-fit:cover;display:block}
 .omni-theme-card img{aspect-ratio:16/9;object-fit:contain;background:#fff;width:100%}
 .omni-theme-cards.emc-three{grid-template-columns:repeat(3,1fr)}
 @media (max-width:900px){.omni-theme-cards.emc-three{grid-template-columns:1fr}}
@@ -53,8 +48,6 @@ a.emc-pub-title:hover{color:var(--omni-accent)}
 .emc-pub-meta{font-size:14.5px;color:var(--dark-gray);margin-top:4px;line-height:1.55}
 .emc-pub-meta em{color:var(--gray)}
 .emc-pub-list{list-style:none;margin:0;padding:0}
-.emc-src{font-size:13px;color:var(--gray);margin:0 0 18px}
-.emc-src a{color:inherit}
 .emc-table-wrap{overflow-x:auto}
 table.emc-table{width:100%;border-collapse:collapse;font-size:14px;text-align:left}
 table.emc-table th,table.emc-table td{padding:10px 12px;border-bottom:1px solid var(--omni-line);vertical-align:top;text-align:left}
@@ -82,7 +75,6 @@ table.emc-table th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;
 .emc-partners{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
 .emc-partners a,.emc-partners span{background:#fff;border:1px solid var(--omni-line);border-radius:10px;padding:10px;display:flex;align-items:center;justify-content:center;height:74px}
 .emc-partners img{max-width:100%;max-height:100%;object-fit:contain}
-.omni-funders-logos img{max-height:38px;width:auto}
 .omni-news-thumb img{object-fit:cover}
 .omni-row .omni-media,.omni-theme-hero .omni-media{background:#fff;aspect-ratio:auto;height:auto}
 .omni-row .omni-media img,.omni-theme-hero .omni-media img{object-fit:contain;height:auto;position:static}
@@ -205,7 +197,4 @@ table.emc-table th{font-size:13px}
 .omni-footer-small{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:8px 22px}
 .emc-credit a{color:inherit;text-decoration:underline}
 .omni-footer-bottom{flex-wrap:wrap;gap:10px 16px}
-.omni-row.emc-row-wide{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
-.omni-row.emc-row-wide:not(.omni-flip){grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
-@media (max-width:900px){.omni-row.emc-row-wide,.omni-row.emc-row-wide:not(.omni-flip){grid-template-columns:1fr}}
 a.omni-theme-card > img{object-fit:contain;background:#fff;aspect-ratio:2/1;padding:14px;box-sizing:border-box}

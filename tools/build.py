@@ -20,7 +20,6 @@ NAV = [('Research', '/research/'), ('People', '/people/'), ('Publications', '/pu
 def page(path, title, body, desc='', scripts=''):
     cur = '/' + path.split('/')[0] + '/' if path else '/'
     nav = ''.join(f'<a href="{h}"{" aria-current=\"page\"" if h == cur else ""}>{t}</a>' for t, h in NAV)
-    partners = ''.join(f'<a href="{e(p["link"])}" target="_blank" rel="noopener"><img src="{e(p["img"])}" alt="Partner logo" loading="lazy"></a>' for p in MISC['partners'] if p.get('img') and p.get('link'))
     full = f'{title} | {CFG["name"]}' if title else CFG['name']
     out = f'''<!DOCTYPE html>
 <html lang="en" data-dark="false">
@@ -107,7 +106,7 @@ def mailify(text):
     """turn e-mail addresses inside a text into click-to-copy buttons"""
     return re.sub(r'[\w.+-]+@[\w-]+(?:\.[\w-]+)+', lambda m: mail_btn(m.group(0), 'emc-copy emc-copy-inline'), e(text))
 
-def year_layout(items, key, render, cutoff, nav_id):
+def year_layout(items, render, cutoff):
     """left year navigation + grouped content; years <= cutoff are merged into '<cutoff> and earlier'"""
     groups = collections.OrderedDict()
     for it in items:
@@ -303,7 +302,7 @@ def build_news():
             d = md(n['date']) if label.isdigit() else f'{md(n["date"])}, {n["date"][:4]}'
             lis += f'<li><span class="omni-news-date">{d}</span><a class="omni-news-thumb" href="/news/{n["id"]}/" tabindex="-1" aria-hidden="true">{th}</a><span class="omni-news-text"><span class="omni-pill">{cat(n["title"])}</span><a class="omni-news-title" href="/news/{n["id"]}/">{e(n["title"])}</a></span></li>'
         return f'<ol class="omni-news-list">{lis}</ol>'
-    body += sec(year_layout(NEWS, 'date', render, 2021, 'news'))
+    body += sec(year_layout(NEWS, render, 2021))
     page('news', 'News', body)
     post_pages(NEWS, 'news', 'News', 'News')
 
@@ -312,7 +311,7 @@ def build_gallery():
     def render(items, label):
         cards = ''.join(f'<a href="/gallery/{g["id"]}/"><span class="th">{"<img src=\""+e(g["thumb"])+"\" alt=\"\" loading=\"lazy\">" if g.get("thumb") else PLACEHOLDER}</span><span class="dt">{e(g["date"])} · {len(g["images"])} photos</span><span class="tt">{e(g["title"])}</span></a>' for g in items)
         return f'<div class="emc-gal">{cards}</div>'
-    body += sec(year_layout(GAL, 'date', render, 2021, 'gallery'))
+    body += sec(year_layout(GAL, render, 2021))
     page('gallery', 'Gallery', body)
     post_pages(GAL, 'gallery', 'Gallery', 'Gallery')
 
