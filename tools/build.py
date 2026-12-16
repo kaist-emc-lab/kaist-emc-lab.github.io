@@ -67,7 +67,6 @@ def page(path, title, body, desc='', scripts=''):
         <span class="omni-footer-heading">Elsewhere</span>
         <a href="https://www.kaist.ac.kr">KAIST</a>
         <a href="https://mo.kaist.ac.kr">Cho Chun Shik Graduate School of Mobility</a>
-        <a href="https://github.com/kaist-emc-lab">GitHub</a>
       </div>
     </div>
     <div class="omni-footer-bottom">
