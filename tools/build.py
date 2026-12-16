@@ -162,12 +162,28 @@ def build_home():
     body += sec(f'<div class="omni-section-head"><h2>Latest news</h2><a class="omni-more" href="/news/">All news →</a></div><div class="omni-news-cards">{nc}</div>', tone='soft')
     body += sec(f'<div class="omni-join"><h3>Joining the lab</h3><p>{e(CFG["recruit_en"])} <a href="/contact/">How to reach us</a>.</p></div>', size='tight')
     if CFG.get('banner_on', True):
-        body = f'''<div class="emc-banner" id="emc-banner" role="dialog" aria-label="신입생 모집 안내" hidden>
-<div class="emc-banner-card"><button type="button" class="emc-banner-x" data-close aria-label="닫기">×</button>
-<span class="omni-kicker">Notice</span><h2>&lt; 신입생 모집 안내 &gt;</h2>
-<p>{e(CFG['recruit_ko'])}</p><p class="emc-banner-contact">{e(CFG['recruit_contact']).replace('@', '&#64;')}</p>
-<div class="emc-banner-actions"><a class="button" href="/contact/" data-style=""><span>Contact</span></a>
-<button type="button" class="emc-banner-today" data-close="today">오늘 하루 보지 않기</button><button type="button" class="emc-banner-today" data-close>닫기</button></div></div></div>
+        chips = ''.join(f'<li>{e(d)}</li>' for d in CFG.get('recruit_depts', []))
+        mail = e(CFG['recruit_email'])
+        body = f'''<div class="emc-banner" id="emc-banner" role="dialog" aria-modal="true" aria-labelledby="emc-banner-title" hidden>
+<div class="emc-banner-card">
+<button type="button" class="emc-banner-x" data-close aria-label="닫기">×</button>
+<div class="emc-banner-top">
+<svg class="emc-banner-wave" viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C60 20 110 20 160 110 S270 200 320 110 S430 20 480 110 S560 180 600 120"/><path d="M0 140 C70 60 120 60 170 130 S280 200 330 130 S440 60 490 130 S570 180 600 150"/><path d="M0 100 C50 0 100 0 150 90 S260 190 310 90 S420 0 470 90 S550 170 600 90"/></svg>
+<img src="/assets/img/emc-logo-white.png" alt="EMC" class="emc-banner-logo">
+<span class="emc-banner-badge"><i></i>상시 모집 · Now recruiting</span>
+<h2 id="emc-banner-title">신입생 모집 안내</h2>
+<p>KAIST EMC Lab에서 함께 연구할 석·박사과정 신입생을 찾습니다.</p>
+</div>
+<div class="emc-banner-body">
+<p>{e(CFG['recruit_ko'])}</p>
+<span class="emc-banner-label">지원 가능 학과</span><ul class="emc-banner-chips">{chips}</ul>
+<a class="emc-banner-contact" href="mailto:{mail}">
+<span class="emc-banner-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6.5h18v11H3z M3 7l9 6.5L21 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+<span><small>{e(CFG['recruit_role'])}</small><b>{e(CFG['recruit_person'])}</b><em>{mail.replace('@', '&#64;')}</em></span>
+<span class="emc-banner-go" aria-hidden="true">→</span></a>
+</div>
+<div class="emc-banner-foot"><button type="button" data-close="today">오늘 하루 보지 않기</button><button type="button" data-close>닫기</button></div>
+</div></div>
 ''' + body
     page('', '', body, scripts='<script src="/assets/js/sheet-config.js"></script><script src="/assets/js/publications.js"></script><script src="/assets/js/banner.js"></script>')
 
