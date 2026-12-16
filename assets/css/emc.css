@@ -125,3 +125,27 @@ table.emc-table th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;
 .emc-banner-x:hover{background:rgba(255,255,255,.3)}
 @media (max-width:480px){.emc-banner-top{padding:26px 22px 24px}.emc-banner-top h2{font-size:27px}.emc-banner-body{padding:20px 22px 6px}}
 @media (prefers-reduced-motion:reduce){.emc-banner,.emc-banner-card,.emc-banner-badge i{animation:none}}
+/* compact size */
+.emc-banner-card{max-width:370px;border-radius:18px}
+.emc-banner-top{padding:20px 22px 18px}
+.emc-banner-wave{height:100px}
+.emc-banner-logo{height:14px;margin-bottom:14px}
+.emc-banner-badge{font-size:11px;padding:4px 10px 4px 8px;gap:6px}
+.emc-banner-badge i{width:6px;height:6px}
+.emc-banner-top h2{font-size:22px;margin:10px 0 5px}
+.emc-banner-top p{font-size:13px}
+.emc-banner-body{padding:16px 22px 4px}
+.emc-banner-body>p{font-size:13px;line-height:1.65;margin-bottom:12px}
+.emc-banner-label{font-size:10.5px;margin-bottom:6px}
+.emc-banner-chips{gap:6px;margin-bottom:14px}
+.emc-banner-chips li{font-size:12px;padding:4px 10px}
+.emc-banner-contact{padding:10px 12px;gap:10px;border-radius:12px}
+.emc-banner-ico{flex-basis:34px;height:34px;border-radius:10px}
+.emc-banner-ico svg{width:18px;height:18px}
+.emc-banner-contact small{font-size:11px}
+.emc-banner-contact b{font-size:13.5px}
+.emc-banner-contact em{font-size:12.5px}
+.emc-banner-go{font-size:16px}
+.emc-banner-foot{padding:6px 14px 8px;margin-top:10px}
+.emc-banner-foot button{font-size:12.5px}
+.emc-banner-x{top:10px;right:10px;width:28px;height:28px;font-size:18px}
