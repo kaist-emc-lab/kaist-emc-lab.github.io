@@ -527,15 +527,6 @@
   ],
   "images": [
    {
-    "img": "/files/modules/editor/components/emoticon/tpl/images/msn/msn005.gif"
-   },
-   {
-    "img": "/files/modules/editor/components/emoticon/tpl/images/msn/msn040.gif"
-   },
-   {
-    "img": "/files/modules/editor/components/emoticon/tpl/images/msn/msn032.gif"
-   },
-   {
     "img": "/files/files/attach/images/154/130/010/bcfc11e0f960501a6f96f6d57a5ecfe1.jpg"
    },
    {
@@ -544,7 +535,7 @@
   ],
   "links": [],
   "date": "2024-09-05",
-  "thumb": "/files/thumbs/modules/editor/components/emoticon/tpl/images/msn/msn005.jpg"
+  "thumb": "/files/thumbs/files/attach/images/154/130/010/bcfc11e0f960501a6f96f6d57a5ecfe1.jpg"
  },
  {
   "id": "10105",
@@ -558,18 +549,6 @@
   ],
   "images": [
    {
-    "img": "/files/modules/editor/components/emoticon/tpl/images/msn/msn005.gif"
-   },
-   {
-    "img": "/files/modules/editor/components/emoticon/tpl/images/msn/msn019.gif"
-   },
-   {
-    "img": "/files/modules/editor/components/emoticon/tpl/images/msn/msn034.gif"
-   },
-   {
-    "img": "/files/modules/editor/components/emoticon/tpl/images/msn/msn032.gif"
-   },
-   {
     "img": "/files/files/attach/images/154/105/010/ef398eb413382994f4a4953d4eb8a25d.jpg"
    },
    {
@@ -581,7 +560,7 @@
   ],
   "links": [],
   "date": "2024-08-26",
-  "thumb": "/files/thumbs/modules/editor/components/emoticon/tpl/images/msn/msn005.jpg"
+  "thumb": "/files/thumbs/files/attach/images/154/105/010/ef398eb413382994f4a4953d4eb8a25d.jpg"
  },
  {
   "id": "10060",
@@ -665,15 +644,6 @@
   ],
   "images": [
    {
-    "img": "/files/modules/editor/components/emoticon/tpl/images/msn/msn040.gif"
-   },
-   {
-    "img": "/files/modules/editor/components/emoticon/tpl/images/msn/msn032.gif"
-   },
-   {
-    "img": "/files/modules/editor/components/emoticon/tpl/images/msn/msn019.gif"
-   },
-   {
     "img": "/files/files/attach/images/154/954/009/6d336780c5b7978ff413562013fdc46c.jpg"
    },
    {
@@ -691,7 +661,7 @@
   ],
   "links": [],
   "date": "2024-07-14",
-  "thumb": "/files/thumbs/modules/editor/components/emoticon/tpl/images/msn/msn040.jpg"
+  "thumb": "/files/thumbs/files/attach/images/154/954/009/6d336780c5b7978ff413562013fdc46c.jpg"
  },
  {
   "id": "9952",
@@ -706,15 +676,12 @@
   ],
   "images": [
    {
-    "img": "/files/modules/editor/components/emoticon/tpl/images/msn/msn040.gif"
-   },
-   {
     "img": "/files/files/attach/images/154/952/009/84e6ee2d80e57ca0da24842a3d69116d.jpg"
    }
   ],
   "links": [],
   "date": "2024-07-14",
-  "thumb": "/files/thumbs/modules/editor/components/emoticon/tpl/images/msn/msn040.jpg"
+  "thumb": "/files/thumbs/files/attach/images/154/952/009/84e6ee2d80e57ca0da24842a3d69116d.jpg"
  },
  {
   "id": "9691",
@@ -1098,7 +1065,7 @@
   ],
   "links": [],
   "date": "2022-11-18",
-  "thumb": "/files/thumbs/inline/news-8849-1.jpg"
+  "thumb": "/files/thumbs/files/attach/images/154/849/008/58fa68a964fa1bc28d01e0a8126e2c98.jpg"
  },
  {
   "id": "8846",
@@ -1122,7 +1089,7 @@
   ],
   "links": [],
   "date": "2022-11-18",
-  "thumb": "/files/thumbs/inline/news-8846-1.jpg"
+  "thumb": "/files/thumbs/files/attach/images/154/846/008/a9775247eff75a320616d68730c2f0d5.jpg"
  },
  {
   "id": "8823",
@@ -1428,7 +1395,7 @@
   ],
   "links": [],
   "date": "2021-12-09",
-  "thumb": "/files/thumbs/inline/news-8136-1.jpg"
+  "thumb": "/files/thumbs/files/attach/images/154/136/008/5778d22d7c41aec1409f2b32a4198326.jpg"
  },
  {
   "id": "8098",
