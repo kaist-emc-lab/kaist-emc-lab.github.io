@@ -7,7 +7,7 @@
   data/publications.json only.
 */
 window.EMC_SHEET = {
-  SHEET_ID: "",
+  SHEET_ID: "1d472GkLk1vL2sSGU6xKRTBHad03V7Ywn1Z2V1Ly2EWE",
   TABS: {
     international_journal: "International Journal",
     domestic_journal: "Domestic Journal",
