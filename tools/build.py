@@ -32,7 +32,7 @@ def page(path, title, body, desc='', scripts=''):
 <meta property="og:title" content="{e(full)}">
 <meta property="og:description" content="{e(desc or CFG['description'])}">
 <meta property="og:type" content="website">
-<link rel="icon" href="/assets/img/favicon.svg">
+<link rel="icon" type="image/png" href="/assets/img/favicon.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Raleway:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Roboto+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link href="/assets/css/base.css" rel="stylesheet">
@@ -42,7 +42,10 @@ def page(path, title, body, desc='', scripts=''):
 <body>
 <header class="omni-header" data-dark="true">
   <div class="omni-brand">
-    <a href="/" class="omni-home" aria-label="KAIST EMC Lab home"><img class="emc-logo-img" src="/assets/img/logo-white.png" alt="KAIST Electromagnetic Compatibility Lab" width="241" height="33"></a>
+    <a href="/" class="omni-home" aria-label="KAIST EMC Lab home">
+      <img class="emc-logo-img" src="/assets/img/emc-logo-white.png" alt="EMC" width="1108" height="354">
+      <span class="omni-lab-name">Electromagnetic<br>Compatibility Lab<br>KAIST</span>
+    </a>
   </div>
   <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
   <nav>{nav}</nav>
