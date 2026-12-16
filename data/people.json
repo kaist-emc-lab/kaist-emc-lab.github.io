@@ -48,7 +48,9 @@
   {
    "name": "Prof. Jiseong Kim",
    "photo": "/files/people/jiseong-kim.jpg",
-   "contact": [],
+   "contact": [
+    "M. js.kim@kaist.ac.kr"
+   ],
    "roles": [
     "Visiting Professor, Cho Chun Shik Graduate School of Mobility, KAIST (2022– )",
     "Research interests: signal and power integrity for high-speed digital systems, high-speed interconnect design, EMI/EMC, wireless power transfer"

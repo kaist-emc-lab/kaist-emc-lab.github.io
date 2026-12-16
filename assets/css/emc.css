@@ -126,7 +126,8 @@ section.background.emc-hero-bg:before{display:none}
 .emc-banner .emc-copy-inline{color:#0d5bb5}
 .emc-member-mail{display:block}
 /* people section tabs */
-.emc-ptabs-wrap{position:sticky;top:0;z-index:20;background:var(--background);border-bottom:1px solid var(--omni-line)}
+.emc-ptabs-wrap{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--background);border-bottom:1px solid var(--omni-line);box-shadow:0 4px 16px rgba(0,0,0,.08);transform:translateY(-110%);transition:transform .2s ease}
+.emc-ptabs-wrap.is-on{transform:none}
 .emc-ptabs{display:flex;gap:6px 22px;flex-wrap:wrap;max-width:1160px;margin:0 auto;padding:12px 40px}
 .emc-ptabs a{font-size:14.5px;font-weight:600;color:var(--dark-gray);text-decoration:none;padding:4px 0}
 .emc-ptabs a:hover{color:var(--omni-accent)}

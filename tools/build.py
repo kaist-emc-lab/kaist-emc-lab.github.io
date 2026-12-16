@@ -260,12 +260,14 @@ def build_people():
             ('visiting-professor', 'Visiting Professor', vhtml),
             ('phd', 'Ph.D. Candidates', cards('Ph.D. Candidates')),
             ('ms', 'M.S. Candidates', cards('M.S. Candidates')),
-            ('alumni', 'Alumni', al),
             ('researchers', 'Researchers', cards('Researchers')),
-            ('staff', 'Staff', cards('Staff'))]
+            ('staff', 'Staff', cards('Staff')),
+            ('alumni', 'Alumni', al)]
+    nav_order = ['professor', 'visiting-professor', 'phd', 'ms', 'alumni', 'researchers', 'staff']
+    titles = {i: t for i, t, _ in tabs}
     body = intro('People', 'The team', CFG['people_intro'])
-    nav = ''.join(f'<a href="#{i}">{t}</a>' for i, t, _ in tabs)
-    body += f'<div class="emc-ptabs-wrap"><nav class="emc-ptabs" aria-label="People sections">{nav}</nav></div>\n'
+    nav = ''.join(f'<a href="#{i}">{titles[i]}</a>' for i in nav_order)
+    body += f'<div class="emc-ptabs-wrap" id="emc-ptabs"><nav class="emc-ptabs" aria-label="People sections">{nav}</nav></div>\n'
     for k, (i, t, html_) in enumerate(tabs):
         body += f'<div id="{i}" class="emc-anchor"></div>' + sec(head(t) + html_, tone='soft' if k % 2 else '')
     page('people', 'People', body)

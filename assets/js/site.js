@@ -14,3 +14,12 @@
     clearTimeout(b._t); b._t = setTimeout(() => { b.textContent = b.dataset.label; b.classList.remove("is-copied"); }, 1400);
   });
 })();
+
+/* People page: the section menu slides in only after the visitor starts scrolling. */
+(() => {
+  const bar = document.getElementById("emc-ptabs");
+  if (!bar) return;
+  const update = () => bar.classList.toggle("is-on", window.scrollY > 240);
+  window.addEventListener("scroll", update, { passive: true });
+  update();
+})();
