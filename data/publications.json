@@ -2040,7 +2040,7 @@
    "venue": "EMC Europe, October 26, 2026",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/emceurope65281.2026.11733023"
   },
   {
    "no": 186,
@@ -2050,7 +2050,7 @@
    "venue": "ICEAA 2026",
    "date": "2026.08.20",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.23919/iceaa69870.2026.11725150"
   },
   {
    "no": 185,
@@ -2060,7 +2060,7 @@
    "venue": "EMCSIPI 2026",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsipi57967.2026.11772906"
   },
   {
    "no": 184,
@@ -2070,7 +2070,7 @@
    "venue": "EMCSIPI 2026",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsipi57967.2026.11772874"
   },
   {
    "no": 183,
@@ -2080,7 +2080,7 @@
    "venue": "EMCSIPI 2026",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsipi57967.2026.11772876"
   },
   {
    "no": 182,
@@ -2090,7 +2090,7 @@
    "venue": "EMCSIPI 2026",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsipi57967.2026.11772883"
   },
   {
    "no": 181,
@@ -2100,7 +2100,7 @@
    "venue": "WPTCE 2026",
    "date": "2026.09.22",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptce66920.2026.11691157"
   },
   {
    "no": 180,
@@ -2110,7 +2110,7 @@
    "venue": "WPTCE 2026",
    "date": "2026.09.22",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptce66920.2026.11691173"
   },
   {
    "no": 179,
@@ -2120,7 +2120,7 @@
    "venue": "WPTCE 2026",
    "date": "2026.09.22",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptce66920.2026.11691204"
   },
   {
    "no": 178,
@@ -2150,7 +2150,7 @@
    "venue": "CETRA 2026",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.5592/co/cetra.2026.2068"
   },
   {
    "no": 175,
@@ -2160,7 +2160,7 @@
    "venue": "APEMC 2026",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/apemc65388.2026.11593768"
   },
   {
    "no": 174,
@@ -2170,7 +2170,7 @@
    "venue": "INTERMAG 2026",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/intermagshortpapers68882.2026.11596322"
   },
   {
    "no": 173,
@@ -2190,7 +2190,7 @@
    "venue": "2025 IEEE EDAPS",
    "date": "2025-12-17",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/edaps66187.2025.11411744"
   },
   {
    "no": 171,
@@ -2200,7 +2200,7 @@
    "venue": "2025 IEEE EDAPS",
    "date": "2025-12-17",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/edaps66187.2025.11411745"
   },
   {
    "no": 170,
@@ -2210,7 +2210,7 @@
    "venue": "2025 APMC",
    "date": "2025-12-03",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/apmc65046.2025.11378824"
   },
   {
    "no": 169,
@@ -2230,7 +2230,7 @@
    "venue": "APMC 2025",
    "date": "2025-12-03",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/apmc65046.2025.11378331"
   },
   {
    "no": 167,
@@ -2240,7 +2240,7 @@
    "venue": "2025 WAI",
    "date": "2025-11-06",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wai67900.2025.11309325"
   },
   {
    "no": 166,
@@ -2270,7 +2270,7 @@
    "venue": "EMC Europe 2025",
    "date": "2025-09-04",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/emceurope61644.2025.11176386"
   },
   {
    "no": 163,
@@ -2280,7 +2280,7 @@
    "venue": "EMC Europe 2025",
    "date": "2025-09-02",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/emceurope61644.2025.11176231"
   },
   {
    "no": 162,
@@ -2290,7 +2290,7 @@
    "venue": "EMC Europe 2025",
    "date": "2025-09-02",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/emceurope61644.2025.11176215"
   },
   {
    "no": 161,
@@ -2300,7 +2300,7 @@
    "venue": "2025 IEEE International Symposium on Electromagnetic Compatibility, Signal & Power Integrity (EMC+SIPI)",
    "date": "2025-08-21",
    "location": "USA",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsipi52291.2025.11169790"
   },
   {
    "no": 160,
@@ -2310,7 +2310,7 @@
    "venue": "2025 IEEE International Symposium on Electromagnetic Compatibility, Signal & Power Integrity (EMC+SIPI)",
    "date": "2025-08-20",
    "location": "USA",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsipi52291.2025.11170183"
   },
   {
    "no": 159,
@@ -2320,7 +2320,7 @@
    "venue": "2025 IEEE International Symposium on Electromagnetic Compatibility, Signal & Power Integrity (EMC+SIPI)",
    "date": "2025-08-20",
    "location": "USA",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsipi52291.2025.11170244"
   },
   {
    "no": 158,
@@ -2330,7 +2330,7 @@
    "venue": "2025 IEEE International Symposium on Electromagnetic Compatibility, Signal & Power Integrity (EMC+SIPI)",
    "date": "2025-08-19",
    "location": "USA",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsipi52291.2025.11170156"
   },
   {
    "no": 157,
@@ -2350,7 +2350,7 @@
    "venue": "WPTCE 2025, June 4, 2025",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptce62521.2025.11062141"
   },
   {
    "no": 155,
@@ -2360,7 +2360,7 @@
    "venue": "WPTCE 2025",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptce62521.2025.11062148"
   },
   {
    "no": 154,
@@ -2380,7 +2380,7 @@
    "venue": "WPTCE 2025",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptce62521.2025.11062200"
   },
   {
    "no": 152,
@@ -2400,7 +2400,7 @@
    "venue": "APEMC 2025",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/apemc62958.2025.11051717"
   },
   {
    "no": 150,
@@ -2410,7 +2410,7 @@
    "venue": "APEMC 2025",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/apemc62958.2025.11051492"
   },
   {
    "no": 149,
@@ -2420,7 +2420,7 @@
    "venue": "APEMC 2025",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/apemc62958.2025.11051954"
   },
   {
    "no": 148,
@@ -2430,7 +2430,7 @@
    "venue": "SPI 2025 - 29th IEEE Workshop on Signal and Power Integrity",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/spi64682.2025.11014370"
   },
   {
    "no": 147,
@@ -2480,7 +2480,7 @@
    "venue": "2024 IEEE International Symposium On Antennas And Propagation (ISAP)",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/isap62502.2024.10846263"
   },
   {
    "no": 142,
@@ -2490,7 +2490,7 @@
    "venue": "2024 IEEE 33rd Conference on Electrical Performance of Electronic Packaging and Systems",
    "date": "2024-11-21",
    "location": "Canada",
-   "link": ""
+   "link": "https://doi.org/10.1109/epeps61853.2024.10754366"
   },
   {
    "no": 141,
@@ -2500,7 +2500,7 @@
    "venue": "2024 IEEE International Symposium on Electromagnetic Compatibility, Signal & Power Integrity (EMC+SIPI)",
    "date": "2024-10-09",
    "location": "USA",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsipi49824.2024.10705622"
   },
   {
    "no": 140,
@@ -2510,7 +2510,7 @@
    "venue": "2024 IEEE International Symposium on Electromagnetic Compatibility, Signal & Power Integrity (EMC+SIPI)",
    "date": "2024-10-09",
    "location": "USA",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsipi49824.2024.10705630"
   },
   {
    "no": 139,
@@ -2520,7 +2520,7 @@
    "venue": "2024 IEEE International Symposium on Electromagnetic Compatibility, Signal & Power Integrity (EMC+SIPI)",
    "date": "2024-10-09",
    "location": "USA",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsipi49824.2024.10705521"
   },
   {
    "no": 138,
@@ -2530,7 +2530,7 @@
    "venue": "2024 IEEE International Symposium on Electromagnetic Compatibility, Signal & Power Integrity (EMC+SIPI)",
    "date": "2024-10-09",
    "location": "USA",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsipi49824.2024.10705629"
   },
   {
    "no": 137,
@@ -2540,7 +2540,7 @@
    "venue": "2024 IEEE International Symposium on Electromagnetic Compatibility, Signal & Power Integrity (EMC+SIPI)",
    "date": "",
    "location": "USA",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsipi49824.2024.10705476"
   },
   {
    "no": 136,
@@ -2550,7 +2550,7 @@
    "venue": "2024 IEEE International Symposium on Electromagnetic Compatibility, Signal & Power Integrity (EMC+SIPI)",
    "date": "2024-10-09",
    "location": "USA",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsipi49824.2024.10705614"
   },
   {
    "no": 135,
@@ -2560,7 +2560,7 @@
    "venue": "2024 IEEE International Symposium on Electromagnetic Compatibility, Signal & Power Integrity (EMC+SIPI)",
    "date": "2024-10-09",
    "location": "USA",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsipi49824.2024.10705579"
   },
   {
    "no": 134,
@@ -2570,7 +2570,7 @@
    "venue": "2024 IEEE International Symposium on Electromagnetic Compatibility, Signal & Power Integrity (EMC+SIPI)",
    "date": "2024-10-09",
    "location": "USA",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsipi49824.2024.10705547"
   },
   {
    "no": 133,
@@ -2580,7 +2580,7 @@
    "venue": "2024 IEEE Joint International Symposium on Electromagnetic Compatibility, Signal & Power Integrity: EMC Japan / Asia-Pacific International Symposium on Electromagnetic Compatibility",
    "date": "2024-07-11",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.23919/emcjapan/apemcokinaw58965.2024.10584918"
   },
   {
    "no": 132,
@@ -2590,7 +2590,7 @@
    "venue": "2024 IEEE Joint International Symposium on Electromagnetic Compatibility, Signal & Power Integrity: EMC Japan / Asia-Pacific International Symposium on Electromagnetic Compatibility",
    "date": "2024-07-11",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.23919/emcjapan/apemcokinaw58965.2024.10584889"
   },
   {
    "no": 131,
@@ -2600,7 +2600,7 @@
    "venue": "2024 IEEE Joint International Symposium on Electromagnetic Compatibility, Signal & Power Integrity: EMC Japan / Asia-Pacific International Symposium on Electromagnetic Compatibility",
    "date": "2024-07-11",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.23919/emcjapan/apemcokinaw58965.2024.10585157"
   },
   {
    "no": 130,
@@ -2610,7 +2610,7 @@
    "venue": "2024 IEEE Joint International Symposium on Electromagnetic Compatibility, Signal & Power Integrity: EMC Japan / Asia-Pacific International Symposium on Electromagnetic Compatibility",
    "date": "2024-07-11",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.23919/emcjapan/apemcokinaw58965.2024.10585000"
   },
   {
    "no": 129,
@@ -2620,7 +2620,7 @@
    "venue": "2024 IEEE Joint International Symposium on Electromagnetic Compatibility, Signal & Power Integrity: EMC Japan / Asia-Pacific International Symposium on Electromagnetic Compatibility",
    "date": "2024-07-11",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.23919/emcjapan/apemcokinaw58965.2024.10584950"
   },
   {
    "no": 128,
@@ -2635,12 +2635,12 @@
   {
    "no": 127,
    "year": 2024,
-   "authors": "Seongho Woo, Hyunsoo Lee, Seungyoung Ahn",
+   "authors": "Sungryul Huh, Seongho Woo, Hyunsoo Lee, Seungyoung Ahn",
    "title": "Selective Activation of Transmitter Coils to Reduce Leakage Magnetic Fields in Wireless Power Transfer Systems with Multiple Transmitters",
    "venue": "2024 IEEE Wireless Power Technology Conference and Expo (WPTCE)",
    "date": "2024",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptce59894.2024.10557285"
   },
   {
    "no": 126,
@@ -2650,7 +2650,7 @@
    "venue": "2024 IEEE Wireless Power Technology Conference and Expo (WPTCE)",
    "date": "2024",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptce59894.2024.10557438"
   },
   {
    "no": 125,
@@ -2660,7 +2660,7 @@
    "venue": "2024 IEEE Wireless Power Technology Conference and Expo (WPTCE)",
    "date": "2024",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptce59894.2024.10557281"
   },
   {
    "no": 124,
@@ -2670,7 +2670,7 @@
    "venue": "2024 IEEE Wireless Power Technology Conference and Expo (WPTCE)",
    "date": "2024",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptce59894.2024.10557328"
   },
   {
    "no": 123,
@@ -2680,7 +2680,7 @@
    "venue": "2024 IEEE Electrical Design of Advanced Packaging and Systems (EDAPS)",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/edaps58880.2023.10468263"
   },
   {
    "no": 122,
@@ -2690,7 +2690,7 @@
    "venue": "2023 IEEE Electrical Design of Advanced Packaging and Systems (EDAPS)",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/edaps58880.2023.10468271"
   },
   {
    "no": 121,
@@ -2700,7 +2700,7 @@
    "venue": "2023 XXXVth General Assembly and Scientific Symposium of the International Union of Radio Science (URSI GASS)",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.23919/ursigass57860.2023.10265541"
   },
   {
    "no": 120,
@@ -2710,7 +2710,7 @@
    "venue": "2023 XXXVth General Assembly and Scientific Symposium of the International Union of Radio Science (URSI GASS)",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.23919/ursigass57860.2023.10265537"
   },
   {
    "no": 119,
@@ -2720,7 +2720,7 @@
    "venue": "2023 XXXVth General Assembly and Scientific Symposium of the International Union of Radio Science (URSI GASS)",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.23919/ursigass57860.2023.10265471"
   },
   {
    "no": 118,
@@ -2730,7 +2730,7 @@
    "venue": "2023 IEEE Symposium on Electromagnetic Compatibility & Signal/Power Integrity (EMC+ SIPI)",
    "date": "2023-07-29",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsipi50001.2023.10241663"
   },
   {
    "no": 117,
@@ -2740,7 +2740,7 @@
    "venue": "2023 IEEE Symposium on Electromagnetic Compatibility & Signal/Power Integrity (EMC+ SIPI)",
    "date": "2023-07-29",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsipi50001.2023.10241697"
   },
   {
    "no": 116,
@@ -2750,7 +2750,7 @@
    "venue": "2023 IEEE Symposium on Electromagnetic Compatibility & Signal/Power Integrity (EMC+ SIPI)",
    "date": "2023-07-29",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsipi50001.2023.10241743"
   },
   {
    "no": 115,
@@ -2760,7 +2760,7 @@
    "venue": "2023 IEEE Symposium on Electromagnetic Compatibility & Signal/Power Integrity (EMC+ SIPI)",
    "date": "2023-07-29",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsipi50001.2023.10241592"
   },
   {
    "no": 114,
@@ -2770,7 +2770,7 @@
    "venue": "2023 IEEE Symposium on Electromagnetic Compatibility & Signal/Power Integrity (EMC+ SIPI)",
    "date": "2023-07-29",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsipi50001.2023.10241728"
   },
   {
    "no": 113,
@@ -2780,7 +2780,7 @@
    "venue": "2023 IEEE Symposium on Electromagnetic Compatibility & Signal/Power Integrity (EMC+ SIPI)",
    "date": "2023-07-29",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsipi50001.2023.10241671"
   },
   {
    "no": 112,
@@ -2800,7 +2800,7 @@
    "venue": "2023 IEEE Wireless Power Technology Conference and Expo (WPTCE)",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptce56855.2023.10215696"
   },
   {
    "no": 110,
@@ -2810,7 +2810,7 @@
    "venue": "2023 IEEE Wireless Power Technology Conference and Expo (WPTCE)",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptce56855.2023.10216101"
   },
   {
    "no": 109,
@@ -2850,7 +2850,7 @@
    "venue": "2022 Asia-Pacific Microwave Conference (APMC)",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.23919/apmc55665.2022.9999937"
   },
   {
    "no": 105,
@@ -2860,7 +2860,7 @@
    "venue": "2022 IEEE Electrical Design of Advanced Packaging and Systems (EDAPS). IEEE, 2022",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/edaps56906.2022.9994990"
   },
   {
    "no": 104,
@@ -2910,7 +2910,7 @@
    "venue": "2022 Wireless Power Week (WPW)",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wpw54272.2022.9853951"
   },
   {
    "no": 99,
@@ -2920,7 +2920,7 @@
    "venue": "2022 Wireless Power Week (WPW)",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wpw54272.2022.9853977"
   },
   {
    "no": 98,
@@ -2930,7 +2930,7 @@
    "venue": "2022 Wireless Power Week (WPW)",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wpw54272.2022.9853954"
   },
   {
    "no": 97,
@@ -2940,7 +2940,7 @@
    "venue": "2022 Wireless Power Week (WPW)",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wpw54272.2022.9853967"
   },
   {
    "no": 96,
@@ -2950,7 +2950,7 @@
    "venue": "2022 Wireless Power Week (WPW)",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wpw54272.2022.9853934"
   },
   {
    "no": 95,
@@ -2960,7 +2960,7 @@
    "venue": "2022 IEEE MTT-S International Microwave Biomedical Conference (IMBioC)",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/imbioc52515.2022.9790118"
   },
   {
    "no": 94,
@@ -2970,7 +2970,7 @@
    "venue": "2022 International Conference on Electronics, Information, and Communication",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/iceic54506.2022.9748743"
   },
   {
    "no": 93,
@@ -2980,7 +2980,7 @@
    "venue": "2021 24th International Conference on Electrical Machines and Systems (ICEMS)",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.23919/icems52562.2021.9634575"
   },
   {
    "no": 92,
@@ -2990,7 +2990,7 @@
    "venue": "2021 24th International Conference on Electrical Machines and Systems (ICEMS)",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.23919/icems52562.2021.9634502"
   },
   {
    "no": 91,
@@ -3000,7 +3000,7 @@
    "venue": "2021 24th International Conference on Electrical Machines and Systems (ICEMS)",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.23919/icems52562.2021.9634472"
   },
   {
    "no": 90,
@@ -3010,7 +3010,7 @@
    "venue": "2021 International Conference on Information and Communication Technology Convergence",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/ictc52510.2021.9621100"
   },
   {
    "no": 89,
@@ -3020,7 +3020,7 @@
    "venue": "2021 IEEE 30th Conference on Electrical Performance of Electronic Packaging and Systems (EPEPS), 2021",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/epeps51341.2021.9609162"
   },
   {
    "no": 88,
@@ -3030,7 +3030,7 @@
    "venue": "2021 IEEE 30th Conference on Electrical Performance of Electronic Packaging and Systems (EPEPS), 2021",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/epeps51341.2021.9609195"
   },
   {
    "no": 87,
@@ -3040,7 +3040,7 @@
    "venue": "2021 IEEE International Joint EMC/SI/PI and EMC Europe Symposium",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/emc/si/pi/emceurope52599.2021.9559266"
   },
   {
    "no": 86,
@@ -3050,7 +3050,7 @@
    "venue": "IEEE Wireless Power Transfer Concferenece(WPTC), Jun. 2021",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptc51349.2021.9458154"
   },
   {
    "no": 85,
@@ -3060,7 +3060,7 @@
    "venue": "IEEE Wireless Power Transfer Concferenece(WPTC), Jun. 2021",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptc51349.2021.9458010"
   },
   {
    "no": 84,
@@ -3070,7 +3070,7 @@
    "venue": "IEEE Wireless Power Transfer Conference(WPTC), Jun. 2021",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptc51349.2021.9458135"
   },
   {
    "no": 83,
@@ -3080,7 +3080,7 @@
    "venue": "IEEE Wireless Power Transfer Concferenece(WPTC), Jun. 2021",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptc51349.2021.9458013"
   },
   {
    "no": 82,
@@ -3090,7 +3090,7 @@
    "venue": "IEEE Wireless Power Transfer Concferenece(WPTC), Jun. 2021",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptc51349.2021.9457960"
   },
   {
    "no": 81,
@@ -3100,7 +3100,7 @@
    "venue": "EMC Europe, September 2020",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/emceurope48519.2020.9245865"
   },
   {
    "no": 80,
@@ -3110,7 +3110,7 @@
    "venue": "EMC Europe, September 2020",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/emceurope48519.2020.9245748"
   },
   {
    "no": 79,
@@ -3120,7 +3120,7 @@
    "venue": "IEEE EMC + SIPI, August 2020",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/emcsi38923.2020.9191551"
   },
   {
    "no": 78,
@@ -3130,7 +3130,7 @@
    "venue": "Wireless Power Transfer Conference, Seoul, Korea, May. 2020",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptc48563.2020.9295608"
   },
   {
    "no": 77,
@@ -3140,7 +3140,7 @@
    "venue": "Wireless Power Transfer Conference, Seoul, Korea, May. 2020",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptc48563.2020.9295637"
   },
   {
    "no": 76,
@@ -3150,7 +3150,7 @@
    "venue": "Wireless Power Transfer Conference, Seoul, Korea, May. 2020",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptc48563.2020.9295565"
   },
   {
    "no": 75,
@@ -3160,7 +3160,7 @@
    "venue": "Wireless Power Transfer Conference, Seoul, Korea, May. 2020",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptc48563.2020.9295551"
   },
   {
    "no": 74,
@@ -3170,7 +3170,7 @@
    "venue": "International Conference on ICT Convergence (ICTC), Jeju, Korea, Oct. 2019",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/ictc46691.2019.8939956"
   },
   {
    "no": 73,
@@ -3210,7 +3210,7 @@
    "venue": "2019 IEEE Symposium on Electromagnetic Compatibility, Signal Integrity and Power Integrity(EMC&SI/PI), New Orleans, USA, Jul. 2019",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/isemc.2019.8825299"
   },
   {
    "no": 69,
@@ -3220,7 +3220,7 @@
    "venue": "IEEE Wireless Power Transfer Conference(WPTC), London, England, Jun. 2019",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptc45513.2019.9055550"
   },
   {
    "no": 68,
@@ -3230,7 +3230,7 @@
    "venue": "IEEE Wireless Power Transfer Conference(WPTC), London, England, Jun. 2019",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptc45513.2019.9055658"
   },
   {
    "no": 67,
@@ -3240,7 +3240,7 @@
    "venue": "IEEE Wireless Power Transfer Conference(WPTC), London, England, Jun. 2019",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wptc45513.2019.9055667"
   },
   {
    "no": 66,
@@ -3250,7 +3250,7 @@
    "venue": "Joint IEEE & APEMC 2018, Singapore, May 2018",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/isemc.2018.8394081"
   },
   {
    "no": 65,
@@ -3270,7 +3270,7 @@
    "venue": "Joint IEEE & APEMC 2018, Singapore, May 2018",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/isemc.2018.8394078"
   },
   {
    "no": 63,
@@ -3280,7 +3280,7 @@
    "venue": "IEEE International Magnetics Conference(Intermag), Singapore, Oct. 2018",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/intmag.2018.8508161"
   },
   {
    "no": 62,
@@ -3300,7 +3300,7 @@
    "venue": "IEEE 7th Asia-Pacific Conference on Antennas and Propagation(APCAP), Auckland, New Zealand, Aug. 2018",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/apcap.2018.8538104"
   },
   {
    "no": 60,
@@ -3350,7 +3350,7 @@
    "venue": "Wireless Power Transfer Conference 2017(WPTC), Taipei, Taiwan, May 2017",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wpt.2017.7953803"
   },
   {
    "no": 55,
@@ -3400,7 +3400,7 @@
    "venue": "IEEE Conference on Electromagnetic Field Computation(CEFC), Miami, USA, Nov. 2016",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/cefc.2016.7816323"
   },
   {
    "no": 50,
@@ -3420,7 +3420,7 @@
    "venue": "URSI Asia-Pacific Radio Science Conference(AP-RASC), Seoul, Korea, Aug. 2016",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/ursiap-rasc.2016.7601192"
   },
   {
    "no": 48,
@@ -3430,7 +3430,7 @@
    "venue": "4th International Conference of Asian Union of Magnetics Societies(ICAUMS), Tainan, Taiwan, Aug. 2016",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/icaums.2016.8479947"
   },
   {
    "no": 47,
@@ -3470,7 +3470,7 @@
    "venue": "2016 IEEE Wireless Power Transfer Conference (WPTC), Aveiro, Portugal, May 2016, pp. 1-4",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wpt.2016.7498850"
   },
   {
    "no": 43,
@@ -3490,7 +3490,7 @@
    "venue": "IEEE Electrical Design of Advanced Packaging System(EDAPS), Seoul, Korea, Dec. 2015",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/edaps.2015.7383663"
   },
   {
    "no": 41,
@@ -3530,7 +3530,7 @@
    "venue": "IEEE Wireless Power Transfer Conference(WPTC), Colorado, USA, May 2015, pp. 1-4",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wpt.2015.7140170"
   },
   {
    "no": 37,
@@ -3540,7 +3540,7 @@
    "venue": "IEEE International Magnetics Conference(Intermag), Beijing, China, May 2015, p. 1",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/intmag.2015.7156896"
   },
   {
    "no": 36,
@@ -3580,7 +3580,7 @@
    "venue": "Proceedings of 16th European Conference on Power Electronics and Applications (ECCE Europe), Lappeenranta, Finland, Aug. 2014, pp. 1-11",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/epe.2014.6910892"
   },
   {
    "no": 32,
@@ -3590,7 +3590,7 @@
    "venue": "IEEE Wireless Power Transfer Conference(WPTC), Jeju, Korea, May 2014, pp. 88-91",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wpt.2014.6839601"
   },
   {
    "no": 31,
@@ -3620,7 +3620,7 @@
    "venue": "IEEE Wireless Power Transfer Conference(WPTC), Jeju, Korea, May 2014, pp. 220-223",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wpt.2014.6839556"
   },
   {
    "no": 28,
@@ -3630,7 +3630,7 @@
    "venue": "IEEE Wireless Power Transfer Conference(WPTC), Jeju, Korea, May 2014, pp. 17-20",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wpt.2014.6839617"
   },
   {
    "no": 27,
@@ -3640,7 +3640,7 @@
    "venue": "IEEE Wireless Power Transfer Conference(WPTC), Jeju, Korea, May 2014, pp. 235-238",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wpt.2014.6839570"
   },
   {
    "no": 26,
@@ -3650,7 +3650,7 @@
    "venue": "IEEE Wireless Power Transfer Conference(WPTC), Jeju, Korea, May 2014, pp. 158-161",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wpt.2014.6839590"
   },
   {
    "no": 25,
@@ -3660,7 +3660,7 @@
    "venue": "IEEE Wireless Power Transfer Conference(WPTC), Jeju, Korea, May 2014, pp. 126-129",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wpt.2014.6839610"
   },
   {
    "no": 24,
@@ -3670,7 +3670,7 @@
    "venue": "Asia-Pacific Microwave Conference(APMC), Seoul, Korea, Nov. 2013, pp. 468-469",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/apmc.2013.6694833"
   },
   {
    "no": 23,
@@ -3720,7 +3720,7 @@
    "venue": "IEEE MTT-S Wireless Power Transfer Conference(WPTC), Perugia, Italy, May 2013, pp. 52-55",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/wpt.2013.6556879"
   },
   {
    "no": 18,
@@ -3760,7 +3760,7 @@
    "venue": "IEEE Electromagnetic Compatibility Symposium(EMC), USA, Aug. 2012",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/isemc.2012.6351659"
   },
   {
    "no": 14,
@@ -3770,7 +3770,7 @@
    "venue": "IEEE MTT-S International Microwave Workshop Series on Innovative Wireless Power Transmission(IMWS-IWPT), Kyoto, Japan, May 2012, pp. 65-68",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/imws.2012.6215821"
   },
   {
    "no": 13,
@@ -3790,7 +3790,7 @@
    "venue": "Asia-Pacific International Symposium on Electromagnetic Compatibility(APEMC), Singapore, May 2012, pp. 645-648",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/apemc.2012.6237964"
   },
   {
    "no": 11,
@@ -3820,7 +3820,7 @@
    "venue": "IEEE Electromagnetic Compatibility Symposium(EMC), california, USA, Aug. 2011, pp. 379-383",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/isemc.2011.6038340"
   },
   {
    "no": 8,
@@ -3870,7 +3870,7 @@
    "venue": "Electromagnetic Compatibility Europe Conference(EMC Europe),Wroclaw, Poland, Sep. 2010, pp. 269-272",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.23919/emc.2010.10826250"
   },
   {
    "no": 3,
@@ -3880,7 +3880,7 @@
    "venue": "Electromagnetic Compatibility Europe(EMC Europe), Wroclaw, Poland, Sep. 2010, pp. 832-835",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.23919/emc.2010.10826240"
   },
   {
    "no": 2,
@@ -3900,7 +3900,7 @@
    "venue": "IEEE Electromagnetic Compatibility Symposium(EMC), Florida, USA, Jul. 2010, pp. 625-630",
    "date": "",
    "location": "",
-   "link": ""
+   "link": "https://doi.org/10.1109/isemc.2010.5711349"
   }
  ],
  "domestic_conference": [
