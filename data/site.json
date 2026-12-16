@@ -21,8 +21,7 @@
   "sipi": {
    "desc": "Keeping signals clean and power delivery stable in high-speed channels and advanced semiconductor packages.",
    "topics": "Advanced package modeling · high-speed channel design · AI-based SI/PI design",
-   "cover": "/files/covers/sipi.jpg",
-   "wide": true
+   "cover": "/files/covers/sipi.jpg"
   },
   "wpt": {
    "desc": "Designing wireless charging systems for electric vehicles, railways and robots, with low leakage fields and high efficiency.",
