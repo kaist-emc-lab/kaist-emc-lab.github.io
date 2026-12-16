@@ -44,7 +44,43 @@
    }
   ]
  },
- "visiting_professors": [],
+ "visiting_professors": [
+  {
+   "name": "Prof. Jiseong Kim",
+   "photo": "/files/people/jiseong-kim.jpg",
+   "contact": [],
+   "roles": [
+    "Visiting Professor, Cho Chun Shik Graduate School of Mobility, KAIST (2022– )"
+   ],
+   "sections": [
+    {
+     "title": "Education",
+     "items": [
+      "Ph.D. in Electrical and Computer Engineering, University of Texas at Austin (2000)",
+      "M.S. in Electrical and Computer Engineering, University of Texas at Austin (1997)",
+      "B.S., Hong-Ik University, Seoul, Korea"
+     ]
+    },
+    {
+     "title": "Experience",
+     "items": [
+      "Visiting Professor, Cho Chun Shik Graduate School of Mobility, KAIST (2022– )",
+      "Associate Professor, Department of Electronics and Communication Engineering, Suwon Science College (2015–2022)",
+      "Principal Engineer, Samsung Electronics (2000– ): high-speed PCB and computer system design, power integrity, multiphase voltage regulators for high-speed CPUs, high-speed serial bus interfaces, low-power computer system design"
+     ]
+    },
+    {
+     "title": "Research Interests",
+     "items": [
+      "Signal and power integrity for high-speed digital systems",
+      "High-speed interconnect design",
+      "EMI/EMC",
+      "Wireless power transfer"
+     ]
+    }
+   ]
+  }
+ ],
  "members": [
   {
    "group": "Researchers",

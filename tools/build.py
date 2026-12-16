@@ -235,8 +235,15 @@ def build_people():
 <div class="emc-cols">{cols}</div>''')
     vp = PEOPLE.get('visiting_professors') or []
     if vp:
-        vcards = ''.join(member_card(m, m.get('affiliation') or m.get('degree') or 'Visiting Professor') for m in vp)
-        body += sec(f'<div class="omni-left"><h2 style="margin:0 0 28px">Visiting Professor</h2></div><div class="omni-members emc-compact">{vcards}</div>')
+        blocks = ''
+        for v in vp:
+            vroles = ''.join(f'<li>{e(x)}</li>' for x in v.get('roles', []))
+            vcols = ''.join(f'<div class="emc-card"><span class="omni-label">{e(x["title"])}</span><ul>{"".join("<li>"+e(i)+"</li>" for i in x["items"])}</ul></div>' for x in v.get('sections', []))
+            vcontact = ' · '.join(e(c).replace('@', '&#64;') for c in v.get('contact', []))
+            vphoto = f'<img src="{e(v["photo"])}" alt="Portrait of {e(v["name"])}">' if v.get('photo') else ''
+            blocks += f'''<div class="emc-prof" style="margin-top:{'0' if not blocks else '56px'}">{vphoto}<div><h2>{e(v['name'])}</h2>{'<p class="omni-meta" style="margin:0">'+vcontact+'</p>' if vcontact else ''}<ul>{vroles}</ul></div></div>
+{'<div class="emc-cols">'+vcols+'</div>' if vcols else ''}'''
+        body += sec(f'<div class="omni-left"><h2 style="margin:0 0 28px">Visiting Professor</h2></div>{blocks}', tone='soft')
     else:
         body += sec('<div class="omni-left"><h2 style="margin:0 0 12px">Visiting Professor</h2><p class="omni-meta">To be updated.</p></div>', size='tight')
     groups = collections.OrderedDict()
@@ -245,7 +252,7 @@ def build_people():
     for g, ms in groups.items():
         cards = ''.join(member_card(m, ' · '.join(x for x in [m.get('degree'), m.get('note')] if x) or g.rstrip('s')) for m in ms)
         inner += f'<div class="omni-left"><h2 style="margin:{"0" if not inner else "64px"} 0 28px">{e(g)}</h2></div><div class="omni-members emc-compact">{cards}</div>'
-    body += sec(inner, tone='soft')
+    body += sec(inner)
     al = ''
     secs = collections.OrderedDict()
     for a in PEOPLE['alumni']: secs.setdefault(a['section'], []).append(a)
@@ -255,7 +262,7 @@ def build_people():
             av = f'<img src="{e(a["photo"])}" alt="" loading="lazy">' if a.get('photo') else f'<span class="omni-initials">{initials(a["name"])}</span>'
             rows += f'<div class="omni-person"><span class="omni-avatar">{av}</span><span><span class="omni-person-name">{e(a["name"])}</span><span class="omni-person-role">{e(a["degree"])}{" · "+e(a["year"]) if a["year"] else ""}</span><span class="omni-person-role">{e(a["position"])}</span></span></div>'
         al += f'<div class="omni-left"><h3 style="margin:{"0" if not al else "44px"} 0 20px">{e(s)}</h3></div><div class="omni-alumni">{rows}</div>'
-    body += sec(f'<div class="omni-left"><h2 style="margin:0 0 28px">Alumni</h2></div>{al}')
+    body += sec(f'<div class="omni-left"><h2 style="margin:0 0 28px">Alumni</h2></div>{al}', tone='soft')
     page('people', 'People', body)
 
 # ---------------------------------------------------------------- publications (rendered in the browser from Google Sheets)
