@@ -13,8 +13,18 @@
  "recruit_ko": "EMC 연구실은 열정 있고 우수한 신입생을 상시 모집하고 있습니다. 연구실에 대해 궁금한 점이나 지원 관련 문의 사항이 있으시면 연구실 학생 대표에게 언제든 편하게 연락 주시기 바랍니다. (조천식모빌리티대학원 / 미래자동차학제전공 / AX학과)",
  "recruit_contact": "연구실 학생 대표: 이현수 박사과정 · hyunsoolee@kaist.ac.kr",
  "themes": {
-  "emc": {"desc": "Evaluating and reducing electromagnetic interference so that electronic devices and systems work reliably together, and assessing human exposure to electromagnetic fields.", "topics": "EMF human exposure · EMC noise analysis · component measurement and modeling · AI-based EMC design"},
-  "sipi": {"desc": "Keeping signals clean and power delivery stable in high-speed channels and advanced semiconductor packages.", "topics": "Advanced package modeling · high-speed channel design · AI-based SI/PI design"},
-  "wpt": {"desc": "Designing wireless charging systems for electric vehicles, railways and robots, with low leakage fields and high efficiency.", "topics": "WPT system design · EMF/EMI reduction · object detection"}
- }
+  "emc": {
+   "desc": "Evaluating and reducing electromagnetic interference so that electronic devices and systems work reliably together, and assessing human exposure to electromagnetic fields.",
+   "topics": "EMF human exposure · EMC noise analysis · component measurement and modeling · AI-based EMC design"
+  },
+  "sipi": {
+   "desc": "Keeping signals clean and power delivery stable in high-speed channels and advanced semiconductor packages.",
+   "topics": "Advanced package modeling · high-speed channel design · AI-based SI/PI design"
+  },
+  "wpt": {
+   "desc": "Designing wireless charging systems for electric vehicles, railways and robots, with low leakage fields and high efficiency.",
+   "topics": "WPT system design · EMF/EMI reduction · object detection"
+  }
+ },
+ "banner_on": true
 }

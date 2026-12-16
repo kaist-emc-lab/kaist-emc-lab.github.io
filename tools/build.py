@@ -161,7 +161,15 @@ def build_home():
     nc = ''.join(f'<a class="omni-news-card" href="/news/{n["id"]}/"><span class="omni-news-meta"><span>{my(n["date"])}</span><span class="omni-pill">{cat(n["title"])}</span></span><span class="omni-news-title">{e(n["title"])}</span><span class="omni-news-more">Read more →</span></a>' for n in NEWS[:3])
     body += sec(f'<div class="omni-section-head"><h2>Latest news</h2><a class="omni-more" href="/news/">All news →</a></div><div class="omni-news-cards">{nc}</div>', tone='soft')
     body += sec(f'<div class="omni-join"><h3>Joining the lab</h3><p>{e(CFG["recruit_en"])} <a href="/contact/">How to reach us</a>.</p></div>', size='tight')
-    page('', '', body, scripts='<script src="/assets/js/sheet-config.js"></script><script src="/assets/js/publications.js"></script>')
+    if CFG.get('banner_on', True):
+        body = f'''<div class="emc-banner" id="emc-banner" role="dialog" aria-label="신입생 모집 안내" hidden>
+<div class="emc-banner-card"><button type="button" class="emc-banner-x" data-close aria-label="닫기">×</button>
+<span class="omni-kicker">Notice</span><h2>&lt; 신입생 모집 안내 &gt;</h2>
+<p>{e(CFG['recruit_ko'])}</p><p class="emc-banner-contact">{e(CFG['recruit_contact']).replace('@', '&#64;')}</p>
+<div class="emc-banner-actions"><a class="button" href="/contact/" data-style=""><span>Contact</span></a>
+<button type="button" class="emc-banner-today" data-close="today">오늘 하루 보지 않기</button><button type="button" class="emc-banner-today" data-close>닫기</button></div></div></div>
+''' + body
+    page('', '', body, scripts='<script src="/assets/js/sheet-config.js"></script><script src="/assets/js/publications.js"></script><script src="/assets/js/banner.js"></script>')
 
 # ---------------------------------------------------------------- research
 def build_research():

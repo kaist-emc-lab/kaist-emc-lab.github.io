@@ -89,3 +89,13 @@ table.emc-table th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;
 .omni-brand{flex:0 0 auto}
 @media (max-width:1000px){.omni-lab-name{display:none}header.omni-header nav{gap:4px 20px}}
 .emc-logo-img{display:block;height:34px;width:auto;max-height:none}
+/* recruiting notice */
+.emc-banner{position:fixed;inset:0;z-index:1000;background:rgba(7,12,22,.55);display:flex;align-items:center;justify-content:center;padding:20px}
+.emc-banner[hidden]{display:none}
+.emc-banner-card{position:relative;background:#fff;color:#111827;max-width:520px;width:100%;border-radius:16px;padding:32px 32px 24px;text-align:left;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.emc-banner-card h2{margin:6px 0 14px;font-size:24px;text-align:left;color:#111827}
+.emc-banner-card p{margin:0 0 12px;line-height:1.7;color:#374151;font-size:15.5px}
+.emc-banner-contact{font-weight:600;color:#0d5bb5!important}
+.emc-banner-x{position:absolute;top:10px;right:14px;border:0;background:none;font-size:28px;line-height:1;cursor:pointer;color:#64748b;padding:6px}
+.emc-banner-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:20px}
+.emc-banner-today{border:0;background:none;font:inherit;font-size:14px;color:#64748b;cursor:pointer;text-decoration:underline;padding:6px 0}
