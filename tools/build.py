@@ -142,7 +142,11 @@ def post_pages(items, base, kicker, back):
         links = ''.join(f'<p><a href="{e(l["href"])}" target="_blank" rel="noopener">{e(l["text"] or l["href"])}</a></p>' for l in p.get('links', []))
         imgs = ''.join(f'<a href="{e(im["img"])}" target="_blank" rel="noopener"><img src="{e(im["img"])}" alt="{e(p["title"])}" loading="lazy"></a>' for im in p['images'])
         prev = items[i+1] if i+1 < len(items) else None; nxt = items[i-1] if i > 0 else None
-        navh = '<div class="post-nav"><span>' + (f'Previous post<br><a href="/{base}/{prev["id"]}/">{e(prev["title"])}</a>' if prev else '') + '</span><span>' + (f'Next post<br><a href="/{base}/{nxt["id"]}/">{e(nxt["title"])}</a>' if nxt else '') + '</span></div>'
+        def navcard(q, cls, label):
+            if not q:
+                return '<span class="emc-pn-empty"></span>'
+            return f'<a class="emc-pn {cls}" href="/{base}/{q["id"]}/"><span class="emc-pn-label">{label}</span><span class="emc-pn-title">{e(q["title"])}</span></a>'
+        navh = f'<nav class="emc-postnav" aria-label="More posts">{navcard(prev, "prev", "Previous")}<a class="emc-pn-list" href="/{base}/">List</a>{navcard(nxt, "next", "Next")}</nav>'
         body = intro(f'{kicker} · {p["date"]}', p['title'], crumbs=f'<a href="/{base}/">{back}</a> / {e(p["date"])}')
         body += sec(f'<div class="emc-post">{paras}{links}{"<div class=\"emc-post-imgs\">"+imgs+"</div>" if imgs else ""}</div>', size='page')
         body += sec(navh, size='page')
@@ -154,7 +158,7 @@ def dyn_post(base, name):
     """empty shell for posts written through the write page; filled in by assets/js/posts.js"""
     body = intro(name, 'Loading…', crumbs=f'<a href="/{base}/">{name}</a>')
     body += sec(f'<div class="emc-post" id="emc-dyn-post" data-board="{base}"></div>', size='page')
-    body += sec('<div class="post-nav" id="emc-dyn-nav"></div>', size='page')
+    body += sec('<nav class="emc-postnav" id="emc-dyn-nav" aria-label="More posts"></nav>', size='page')
     page(f'{base}/post', name, body, scripts=POST_JS)
 
 # ---------------------------------------------------------------- home
