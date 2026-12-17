@@ -104,6 +104,8 @@ section.background.emc-hero-bg:before{display:none}
 .emc-hero-full{display:block;grid-template-columns:none}
 .emc-hero-full .omni-hero-text{max-width:760px;padding:64px 0}
 .emc-hero-full .omni-hero-text p{color:rgba(255,255,255,.9)}
+/* keep the home headline on one line when the window is wide enough */
+@media (min-width:1150px){.emc-hero-full .omni-hero-text{max-width:none}.emc-hero-full .omni-hero-text h1{white-space:nowrap}.emc-hero-full .omni-hero-text p{max-width:760px}}
 /* dark mode switch */
 .emc-theme{display:inline-flex;align-items:center;gap:10px;font-size:13px;color:inherit;cursor:pointer}
 .dark-toggle{width:44px;height:24px;background:#334155;cursor:pointer;flex:0 0 auto}
