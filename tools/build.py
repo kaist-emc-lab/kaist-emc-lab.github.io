@@ -191,7 +191,7 @@ def build_home():
              ('domestic_journal', 'Domestic journal papers'), ('domestic_conference', 'Domestic conference papers'), ('patent', 'Registered patents')]
     sh = ''.join(f'<a class="emc-stat" href="/publications/#{k}"><b data-count="{k}">{len(PUBS[k])}</b><span>{t}</span></a>' for k, t in stats)
     latest = PUBS['international_journal'][:4]
-    lp = ''.join(f'<li class="emc-pub"><span class="emc-pub-no">{e(r["year"])}</span><div><span class="emc-pub-title">{e(r["title"])}</span><div class="emc-pub-meta">{e(r["authors"])}{" · <em>"+e(r["venue"])+"</em>" if r["venue"] else ""}</div></div></li>' for r in latest)
+    lp = ''.join(f'<li class="emc-pub"><span class="emc-pub-no">{e(r["year"])}</span><div><span class="emc-pub-title">{e(r["title"])}</span><div class="emc-pub-meta">{e(r["authors"])}</div>{"<div class=\"emc-pub-meta emc-pub-venue\"><em>"+e(r["venue"])+"</em></div>" if r["venue"] else ""}</div></li>' for r in latest)
     body += sec(f'''<div class="omni-section-head"><div><h2>Publications</h2><p>Research output of the lab since 2010.</p></div><a class="omni-more" href="/publications/">All publications →</a></div>
 <div class="emc-stats">{sh}</div><ol class="emc-pub-list" id="home-pubs" style="margin-top:26px">{lp}</ol>''')
     nc = ''.join(f'<a class="omni-news-card" href="/news/{n["id"]}/" data-date="{n["date"]}"><span class="omni-news-meta"><span>{my(n["date"])}</span><span class="omni-pill">{cat(n["title"])}</span></span><span class="omni-news-title">{e(n["title"])}</span><span class="omni-news-more">Read more →</span></a>' for n in NEWS[:3])

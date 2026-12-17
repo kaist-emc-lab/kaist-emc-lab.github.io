@@ -79,7 +79,7 @@
     if (r.date) bits.push(esc(r.date)); else if (r.year) bits.push(esc(r.year));
     const badge = r.note ? ` <span class="emc-badge">${esc(r.note)}</span>` : "";
     const title = r.link ? `<a class="emc-pub-title" href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.title)}</a>` : `<span class="emc-pub-title">${esc(r.title)}</span>`;
-    return `<li class="emc-pub"><span class="emc-pub-no">${esc(r.no ? Math.round(parseFloat(r.no)) || r.no : total - i)}</span><div>${title}${badge}<div class="emc-pub-meta">${esc(r.authors)}${bits.length ? (r.authors ? " · " : "") + bits.join(" · ") : ""}</div></div></li>`;
+    return `<li class="emc-pub"><span class="emc-pub-no">${esc(r.no ? Math.round(parseFloat(r.no)) || r.no : total - i)}</span><div>${title}${badge}${r.authors ? `<div class="emc-pub-meta">${esc(r.authors)}</div>` : ""}${bits.length ? `<div class="emc-pub-meta emc-pub-venue">${bits.join(" · ")}</div>` : ""}</div></li>`;
   }
   function patentTable(rows) {
     return `<div class="emc-table-wrap"><table class="emc-table"><thead><tr><th>Title</th><th>Inventors</th><th>Country</th><th>Application no.</th><th>Registration no.</th><th>Filed</th><th>Registered</th><th>Status</th></tr></thead><tbody>${rows
@@ -96,7 +96,7 @@
     counts.forEach((el) => { const k = el.dataset.count; if (data[k]) el.textContent = data[k].length; });
     const home = document.getElementById("home-pubs");
     if (home && source === "sheet") { const rows = sortRows(data.international_journal, "international_journal").slice(0, 4);
-      home.innerHTML = rows.map((r) => `<li class="emc-pub"><span class="emc-pub-no">${esc(yearOf(r))}</span><div><span class="emc-pub-title">${esc(r.title)}</span><div class="emc-pub-meta">${esc(r.authors)}${r.venue ? " · <em>" + esc(r.venue) + "</em>" : ""}</div></div></li>`).join(""); }
+      home.innerHTML = rows.map((r) => `<li class="emc-pub"><span class="emc-pub-no">${esc(yearOf(r))}</span><div><span class="emc-pub-title">${esc(r.title)}</span><div class="emc-pub-meta">${esc(r.authors)}</div>${r.venue ? `<div class="emc-pub-meta emc-pub-venue"><em>${esc(r.venue)}</em></div>` : ""}</div></li>`).join(""); }
     if (!tabs) return;
     const list = document.getElementById("pub-list"), years = document.getElementById("pub-years"), search = document.getElementById("pub-search");
     const CUT = 2020, label = (y) => (!y ? "Other" : +y <= CUT ? `${CUT} and earlier` : y), slug = (l) => l.split(" ")[0];
