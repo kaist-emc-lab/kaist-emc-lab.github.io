@@ -12,7 +12,7 @@ Publications 페이지는 방문할 때마다 구글 시트에서 실적을 읽�
 - 탭 이름은 `International Journal`, `Domestic Journal`, `International Conference`, `Domestic Conference`, `Patent` 그대로 두세요. 첫 행(머리글)도 바꾸지 마세요.
 - 시트는 "링크가 있는 모든 사용자: 뷰어"로 공유되어 있어야 합니다.
 - 논문 탭의 `Link` 열에 주소를 넣으면 제목이 링크가 되고, `Note` 열에 `Early Access` 같은 문구를 넣으면 제목 옆에 배지로 표시됩니다. 정식 게재되면 `Note`를 지우고 Volume/Issue/Pages를 채우면 됩니다.
-- Projects 페이지는 `Ongoing Project`, `Finished Project` 탭(열: Title, Sponsor, Start, End)을 읽습니다. 과제가 끝나면 행을 잘라서 `Finished Project` 탭 맨 위에 붙여 넣으면 됩니다.
+- Projects 페이지는 `Ongoing Project`, `Finished Project` 탭(열: `Title, Sponsor, Start, End` 또는 `Organization, Acronym, Research area, Project name, Start, End`. 홈페이지에는 과제명, 기관, 기간만 표시)을 읽습니다. 과제가 끝나면 행을 잘라서 `Finished Project` 탭 맨 위에 붙여 넣으면 됩니다.
 - 시트를 읽지 못하면 `data/publications.json`, `data/projects.json`(이전 시점 사본)을 대신 보여줍니다.
 
 ## 그 밖의 내용 고치기

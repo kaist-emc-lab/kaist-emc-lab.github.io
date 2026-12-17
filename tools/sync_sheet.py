@@ -37,7 +37,10 @@ PUB_FIELDS = {
     'filed': 'filed', '출원일자': 'filed', 'registered': 'registered', '등록일자': 'registered', 'status': 'status', '특허 상태': 'status',
     'patent firm': 'firm', '특허 사무소': 'firm',
 }
-PROJECT_FIELDS = {'title': 'title', '과제명': 'title', 'sponsor': 'sponsor', '지원기관': 'sponsor', 'start': 'start', '시작일': 'start', 'end': 'end', '종료일': 'end'}
+# Both project layouts are read: "Title, Sponsor, Start, End" and
+# "Organization, Acronym, Research area, Project name, Start, End" (the extra columns are not used).
+PROJECT_FIELDS = {'title': 'title', 'project name': 'title', '과제명': 'title', 'sponsor': 'sponsor', 'organization': 'sponsor', '지원기관': 'sponsor', '기관': 'sponsor',
+                  'start': 'start', '시작일': 'start', 'end': 'end', '종료일': 'end'}
 
 MAX_SIDE, THUMB_SIDE, MAX_BYTES = 1600, 480, 25 * 1024 * 1024
 ID_RE = re.compile(r'^[A-Za-z0-9_-]{1,40}$')
@@ -187,6 +190,10 @@ def records(rows, fields, template):
         if not o.get('title'):
             continue
         rec = {k: o.get(k, '') for k in template}
+        for k in ('start', 'end'):   # project dates are stored as YYYY.MM.DD whatever was typed
+            m = re.match(r'^(\d{4})\D+(\d{1,2})(?:\D+(\d{1,2}))?', str(rec.get(k, '')))
+            if k in rec and m:
+                rec[k] = '.'.join([m.group(1), m.group(2).zfill(2)] + ([m.group(3).zfill(2)] if m.group(3) else []))
         for k in ('no', 'year'):
             if isinstance(template.get(k), int) and re.match(r'^\d+(\.0+)?$', str(rec.get(k, ''))):
                 rec[k] = int(float(rec[k]))

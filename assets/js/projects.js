@@ -4,7 +4,10 @@
   const CFG = window.EMC_SHEET || {};
   if (!CFG.SHEET_ID || !CFG.PROJECT_TABS) return;
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const HEAD = { title: "title", "과제명": "title", sponsor: "sponsor", "지원기관": "sponsor", start: "start", "시작일": "start", end: "end", "종료일": "end" };
+  // Both sheet layouts are read: "Title, Sponsor, Start, End" and
+  // "Organization, Acronym, Research area, Project name, Start, End" (the extra columns are not shown).
+  const HEAD = { title: "title", "project name": "title", "과제명": "title", sponsor: "sponsor", organization: "sponsor", "지원기관": "sponsor", "기관": "sponsor",
+    start: "start", "시작일": "start", end: "end", "종료일": "end" };
   function parseCSV(text) {
     const rows = []; let row = [], cur = "", q = false;
     for (let i = 0; i < text.length; i++) { const c = text[i];
@@ -31,7 +34,9 @@
     if (n) n.textContent = rows.length;
   };
   window.addEventListener("DOMContentLoaded", async () => {
-    try { const [a, b] = await Promise.all([load(CFG.PROJECT_TABS.ongoing), load(CFG.PROJECT_TABS.finished)]); render("proj-ongoing", a); render("proj-finished", b); }
-    catch (e) { console.warn("Project sheet not reachable, showing built-in list", e); }
+    // Each tab is handled on its own, so a problem with one does not hold back the other.
+    for (const [tab, id] of [[CFG.PROJECT_TABS.ongoing, "proj-ongoing"], [CFG.PROJECT_TABS.finished, "proj-finished"]]) {
+      load(tab).then((rows) => render(id, rows)).catch((e) => console.warn(`Project tab "${tab}" not readable, showing built-in list`, e));
+    }
   });
 })();
