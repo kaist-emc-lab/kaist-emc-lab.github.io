@@ -146,6 +146,15 @@ def post_pages(items, base, kicker, back):
         body += sec(navh, size='page')
         page(f'{base}/{p["id"]}', p['title'], body, desc=' '.join(p['paragraphs'])[:160])
 
+POST_JS = '<script src="/assets/js/sheet-config.js"></script><script src="/assets/js/posts.js"></script>'
+WRITE = '<p class="emc-write-row"><a id="emc-write" class="emc-write" hidden target="_blank" rel="noopener">글쓰기 (관리자)</a></p>'
+def dyn_post(base, name):
+    """empty shell for posts written through the write page; filled in by assets/js/posts.js"""
+    body = intro(name, 'Loading…', crumbs=f'<a href="/{base}/">{name}</a>')
+    body += sec(f'<div class="emc-post" id="emc-dyn-post" data-board="{base}"></div>', size='page')
+    body += sec('<div class="post-nav" id="emc-dyn-nav"></div>', size='page')
+    page(f'{base}/post', name, body, scripts=POST_JS)
+
 # ---------------------------------------------------------------- home
 def build_home():
     themes = [r for r in RES if r['slug'] != 'overview']
@@ -172,7 +181,7 @@ def build_home():
     lp = ''.join(f'<li class="emc-pub"><span class="emc-pub-no">{e(r["year"])}</span><div><span class="emc-pub-title">{e(r["title"])}</span><div class="emc-pub-meta">{e(r["authors"])}{" · <em>"+e(r["venue"])+"</em>" if r["venue"] else ""}</div></div></li>' for r in latest)
     body += sec(f'''<div class="omni-section-head"><div><h2>Publications</h2><p>Research output of the lab since 2010.</p></div><a class="omni-more" href="/publications/">All publications →</a></div>
 <div class="emc-stats">{sh}</div><ol class="emc-pub-list" id="home-pubs" style="margin-top:26px">{lp}</ol>''')
-    nc = ''.join(f'<a class="omni-news-card" href="/news/{n["id"]}/"><span class="omni-news-meta"><span>{my(n["date"])}</span><span class="omni-pill">{cat(n["title"])}</span></span><span class="omni-news-title">{e(n["title"])}</span><span class="omni-news-more">Read more →</span></a>' for n in NEWS[:3])
+    nc = ''.join(f'<a class="omni-news-card" href="/news/{n["id"]}/" data-date="{n["date"]}"><span class="omni-news-meta"><span>{my(n["date"])}</span><span class="omni-pill">{cat(n["title"])}</span></span><span class="omni-news-title">{e(n["title"])}</span><span class="omni-news-more">Read more →</span></a>' for n in NEWS[:3])
     body += sec(f'<div class="omni-section-head"><h2>Latest news</h2><a class="omni-more" href="/news/">All news →</a></div><div class="omni-news-cards">{nc}</div>', tone='soft')
     body += sec(f'<div class="omni-join"><h3>Joining the lab</h3><p>{e(CFG["recruit_en"])} <a href="/contact/">How to reach us</a>.</p></div>', size='tight')
     if CFG.get('banner_on', True):
@@ -187,7 +196,7 @@ def build_home():
 <div class="emc-banner-foot"><button type="button" data-close="today">오늘 하루 보지 않기</button><button type="button" data-close>닫기</button></div>
 </div></div>
 ''' + body
-    page('', '', body, scripts='<script src="/assets/js/sheet-config.js"></script><script src="/assets/js/publications.js"></script><script src="/assets/js/banner.js"></script>')
+    page('', '', body, scripts='<script src="/assets/js/sheet-config.js"></script><script src="/assets/js/publications.js"></script><script src="/assets/js/posts.js"></script><script src="/assets/js/banner.js"></script>')
 
 # ---------------------------------------------------------------- research
 def fig_rows(figs, alt):
@@ -321,27 +330,22 @@ def build_news():
         for n in items:
             th = f'<img src="{e(n["thumb"])}" alt="" loading="lazy">' if n.get('thumb') else PLACEHOLDER
             d = md(n['date']) if label.isdigit() else f'{md(n["date"])}, {n["date"][:4]}'
-            lis += f'<li><span class="omni-news-date">{d}</span><a class="omni-news-thumb" href="/news/{n["id"]}/" tabindex="-1" aria-hidden="true">{th}</a><span class="omni-news-text"><span class="omni-pill">{cat(n["title"])}</span><a class="omni-news-title" href="/news/{n["id"]}/">{e(n["title"])}</a></span></li>'
+            lis += f'<li data-date="{n["date"]}"><span class="omni-news-date">{d}</span><a class="omni-news-thumb" href="/news/{n["id"]}/" tabindex="-1" aria-hidden="true">{th}</a><span class="omni-news-text"><span class="omni-pill">{cat(n["title"])}</span><a class="omni-news-title" href="/news/{n["id"]}/">{e(n["title"])}</a></span></li>'
         return f'<ol class="omni-news-list">{lis}</ol>'
-    body += sec(year_layout(NEWS, render, 2021))
-    page('news', 'News', body)
+    body += sec(f'<div data-posts="news">{year_layout(NEWS, render, 2021)}</div>' + WRITE)
+    page('news', 'News', body, scripts=POST_JS)
+    dyn_post('news', 'News')
     post_pages(NEWS, 'news', 'News', 'News')
 
 def build_gallery():
     body = intro('Gallery', 'Lab life in pictures', 'Conferences, defenses, workshops and lab events since 2014.')
     def render(items, label):
-        cards = ''.join(f'<a href="/gallery/{g["id"]}/"><span class="th">{"<img src=\""+e(g["thumb"])+"\" alt=\"\" loading=\"lazy\">" if g.get("thumb") else PLACEHOLDER}</span><span class="dt">{e(g["date"])} · {len(g["images"])} photos</span><span class="tt">{e(g["title"])}</span></a>' for g in items)
+        cards = ''.join(f'<a href="/gallery/{g["id"]}/" data-date="{g["date"]}"><span class="th">{"<img src=\""+e(g["thumb"])+"\" alt=\"\" loading=\"lazy\">" if g.get("thumb") else PLACEHOLDER}</span><span class="dt">{e(g["date"])} · {len(g["images"])} photos</span><span class="tt">{e(g["title"])}</span></a>' for g in items)
         return f'<div class="emc-gal">{cards}</div>'
-    # #emc-gal-write gets the "글쓰기" button, and posts written on the website are
-    # added to the grid, by assets/js/gallery.js (see tools/gallery-write/README.md).
-    gal_js = '<script src="/assets/js/sheet-config.js"></script><script src="/assets/js/gallery.js"></script>'
-    body += sec('<div id="emc-gal-write" class="emc-gal-write"></div>' + year_layout(GAL, render, 2021))
-    page('gallery', 'Gallery', body, scripts=gal_js)
+    body += sec(f'<div data-posts="gallery">{year_layout(GAL, render, 2021)}</div>' + WRITE)
+    page('gallery', 'Gallery', body, scripts=POST_JS)
+    dyn_post('gallery', 'Gallery')
     post_pages(GAL, 'gallery', 'Gallery', 'Gallery')
-    # One shared page for posts stored in the Google Sheet: /gallery/post/?id=...
-    shell = intro('Gallery', 'Gallery', crumbs='<a href="/gallery/">Gallery</a>')
-    shell += sec('<div class="emc-post" id="emc-gal-post"><p class="emc-empty">Loading…</p></div><noscript><p>This post needs JavaScript. <a href="/gallery/">Back to the gallery</a></p></noscript>', size='page')
-    page('gallery/post', 'Gallery', shell, scripts=gal_js)
 
 def build_contact():
     P = PEOPLE['professor']

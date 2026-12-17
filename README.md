@@ -15,10 +15,6 @@ Publications 페이지는 방문할 때마다 구글 시트에서 실적을 읽�
 - Projects 페이지는 `Ongoing Project`, `Finished Project` 탭(열: Title, Sponsor, Start, End)을 읽습니다. 과제가 끝나면 행을 잘라서 `Finished Project` 탭 맨 위에 붙여 넣으면 됩니다.
 - 시트를 읽지 못하면 `data/publications.json`, `data/projects.json`(이전 시점 사본)을 대신 보여줍니다.
 
-## 갤러리 글쓰기
-
-Gallery 페이지에서 연구실 Google 계정으로 로그인해 글과 사진을 올릴 수 있습니다. 설정과 운영 방법은 [`tools/gallery-write/README.md`](tools/gallery-write/README.md)에 있습니다. 설정 전에는 글쓰기 버튼이 보이지 않습니다.
-
 ## 그 밖의 내용 고치기
 
 | 내용 | 파일 |
@@ -40,3 +36,11 @@ Gallery 페이지에서 연구실 Google 계정으로 로그인해 글과 사진
 ## 출처
 
 디자인은 [Oxford OMNI Lab 웹사이트](https://github.com/oxford-omni-lab/oxford-omni-lab.github.io)를 바탕으로 했고, 그 사이트는 Greene Lab의 [Lab Website Template](https://github.com/greenelab/lab-website-template)(BSD 3-Clause)로 만들어졌습니다. 라이선스 전문은 `LICENSE-lab-website-template.md`에 있습니다.
+
+## News / Gallery 글쓰기 (구글 계정 전용)
+
+- 글쓰기 화면은 Google Apps Script 웹 앱입니다 (`tools/apps-script/Code.gs`, `Form.html` 이 원본). 연구실 구글 계정(emchompage)으로 로그인한 경우에만 열립니다 (배포 설정: 실행 = 나, 액세스 = 나만).
+- 올린 글은 구글 시트 `EMC Lab Publications` 의 `News` / `Gallery` 탭에 한 줄씩 저장되고 (열: `ID, Date, Title, Body, Images, Created`), 사진은 구글 드라이브 `EMC Homepage Photos` 폴더(링크가 있는 모든 사용자: 뷰어)에 저장됩니다.
+- 홈페이지는 `assets/js/posts.js` 가 이 두 탭을 읽어 기존 글 목록(정적 페이지)에 합쳐 보여 줍니다. 새 글의 주소는 `/news/post/#<ID>`, `/gallery/post/#<ID>` 입니다. 빌드나 push 없이 1~2분 안에 반영됩니다.
+- 글 수정은 시트에서 해당 줄을 직접 고치면 됩니다. 삭제는 글쓰기 화면의 "삭제" 버튼(사진도 휴지통으로 이동) 또는 시트에서 줄 삭제. 탭 이름과 첫 줄(헤더)은 바꾸지 마세요.
+- 글쓰기 화면 주소는 `assets/js/sheet-config.js` 의 `WRITE_URL` 에 넣으며, News / Gallery 페이지 아래 "글쓰기 (관리자)" 링크로 연결됩니다.
