@@ -2202,6 +2202,28 @@
  ],
  "international_conference": [
   {
+   "no": 189,
+   "year": 2026,
+   "authors": "Jinwook Lee, Seunghun Ryu, Sanguk Lee, Hyunwoo Kim, Seungyoung Ahn, Jiseong Kim",
+   "title": "Analysis and Design of a Multi-Channel Multi-Stage Common-Mode Filter Based on an EBG Structure",
+   "venue": "ICSJ 2026",
+   "date": "2026.11.12",
+   "location": "",
+   "link": "",
+   "note": "17-03, Session 17 (Automotive & EMC), 11월 12일 15:15"
+  },
+  {
+   "no": 188,
+   "year": 2026,
+   "authors": "Junhyeok Park, Seunghun Ryu, Hyunwoo Kim, Jinwook Lee, Seungyoung Ahn",
+   "title": "Design and Analysis of a Rotated Meshed Ground Plane for Impedance Variation Mitigation in High-Speed Channels",
+   "venue": "ICSJ 2026",
+   "date": "2026.11.12",
+   "location": "",
+   "link": "",
+   "note": "15-02, Session 15 (Signal/Power Integrity), 11월 12일 10:45"
+  },
+  {
    "no": 187,
    "year": 2026,
    "authors": "Sanguk Lee, Jaewon Rhee, Seungmin Ha, Jiseong Kim, Hongseok Kim, Dongil Shin, Semin Woo, Seokhyeon Son, Seungyoung Ahn",
@@ -4595,7 +4617,7 @@
    "year": 2025,
    "authors": "전유빈, 허성렬, 이재원, 이창민, 안승영",
    "title": "3상 무선충전 시스템에서 오정렬 상태의 성능 향상을 위한 공진 커패시턴스 튜닝 방법",
-   "venue": "국전자파학회 하계종합학술대회 2025",
+   "venue": "한국전자파학회 하계종합학술대회 2025",
    "date": "",
    "location": "",
    "link": "",
