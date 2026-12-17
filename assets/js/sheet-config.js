@@ -19,5 +19,5 @@ window.EMC_SHEET = {
   // News / Gallery posts written through the write page (tools/apps-script)
   POST_TABS: { news: "News", gallery: "Gallery" },
   // Address of the write page (Apps Script web app, opens for the lab account only). Empty = link hidden.
-  WRITE_URL: "",
+  WRITE_URL: "https://script.google.com/macros/s/AKfycbxfDS_SjDztmnZ1vmf-Bn8hByr_ID2b2SzOf1ANIloiD6i03P4gN72qqErC4lixEpz3pQ/exec",
 };
