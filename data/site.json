@@ -1,8 +1,8 @@
 {
  "name": "KAIST EMC Lab",
  "description": "KAIST Electromagnetic Compatibility Laboratory: research in electromagnetic compatibility, signal and power integrity, and wireless power transfer.",
- "headline": "Electromagnetics for mobility, semiconductors and wireless power.",
- "subhead": "The Electromagnetic Compatibility Laboratory at KAIST studies EMC, signal and power integrity, and wireless power transfer, including KAIST's Shaped Magnetic Field in Resonance (SMFIR) technology.",
+ "headline": "Where invisible fields move the world.",
+ "subhead": "Electromagnetic Compatibility Laboratory · KAIST.",
  "hero_image": "/files/files/thumbnails/888/006/1920x750.crop.jpg",
  "professor_photo": "/assets/img/professor.png",
  "research_intro": "From noise coupling inside a chip package to magnetic fields around a wireless charger, we model, measure and design electromagnetic behaviour in electronic systems.",
