@@ -31,7 +31,9 @@ def page(path, title, body, desc='', scripts=''):
 <meta property="og:title" content="{e(full)}">
 <meta property="og:description" content="{e(desc or CFG['description'])}">
 <meta property="og:type" content="website">
-<link rel="icon" type="image/png" href="/assets/img/favicon.png">
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+<link rel="icon" type="image/png" sizes="512x512" href="/assets/img/favicon.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Raleway:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Roboto+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link href="/assets/css/base.css" rel="stylesheet">
@@ -134,7 +136,9 @@ def my(d): return f'{MON[int(d[5:7])-1]} {d[:4]}' if len(d) >= 7 else d
 
 def post_pages(items, base, kicker, back):
     for i, p in enumerate(items):
-        paras = ''.join(f'<p>{e(t)}</p>' for t in p['paragraphs'])
+        # Posts copied from the sheet (tools/sync_sheet.py) get their web addresses linked, as on /news/post/.
+        text = (lambda t: re.sub(r'(https?://[^\s<]+)', r'<a href="\1" target="_blank" rel="noopener">\1</a>', e(t))) if p.get('source') == 'sheet' else e
+        paras = ''.join(f'<p>{text(t)}</p>' for t in p['paragraphs'])
         links = ''.join(f'<p><a href="{e(l["href"])}" target="_blank" rel="noopener">{e(l["text"] or l["href"])}</a></p>' for l in p.get('links', []))
         imgs = ''.join(f'<a href="{e(im["img"])}" target="_blank" rel="noopener"><img src="{e(im["img"])}" alt="{e(p["title"])}" loading="lazy"></a>' for im in p['images'])
         prev = items[i+1] if i+1 < len(items) else None; nxt = items[i-1] if i > 0 else None
@@ -311,8 +315,12 @@ def build_publications():
 # ---------------------------------------------------------------- projects
 def build_projects():
     def lst(items, i): return f'<ol class="emc-proj" id="{i}">' + ''.join(f'<li><span><b>{e(p["title"])}</b><br><span class="sp">{e(p["sponsor"])}</span></span><span class="pd">{e(p["start"])} ~ {e(p["end"])}</span></li>' for p in items) + '</ol>'
+    # On-going list: projects whose start date is still in the future are held back
+    # (same rule as assets/js/projects.js); the daily rebuild lets them appear on their start date.
+    today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).strftime('%Y.%m.%d')
+    ongoing = [p for p in PROJ['ongoing'] if not re.match(r'^\d{4}\.\d{2}\.\d{2}$', p['start']) or p['start'] <= today]
     body = intro('Projects', 'Funded research projects', 'On-going and finished projects with industry and government partners.')
-    body += sec(f'<div class="omni-left"><h2 style="margin:0 0 16px">On-going projects <small class="emc-count" id="proj-ongoing-n">{len(PROJ["ongoing"])}</small></h2></div>{lst(PROJ["ongoing"], "proj-ongoing")}')
+    body += sec(f'<div class="omni-left"><h2 style="margin:0 0 16px">On-going projects <small class="emc-count" id="proj-ongoing-n">{len(ongoing)}</small></h2></div>{lst(ongoing, "proj-ongoing")}')
     body += sec(f'<div class="omni-left"><h2 style="margin:0 0 16px">Finished projects <small class="emc-count" id="proj-finished-n">{len(PROJ["finished"])}</small></h2></div>{lst(PROJ["finished"], "proj-finished")}', tone='soft')
     pl = ''.join((f'<a href="{e(p["link"])}" target="_blank" rel="noopener">' if p['link'] else '<span>') + f'<img src="{e(p["img"])}" alt="Partner logo" loading="lazy">' + ('</a>' if p['link'] else '</span>') for p in MISC['partners'] if p['img'])
     body += sec(f'<div class="omni-left"><h2 style="margin:0 0 20px">Research alliance</h2></div><div class="emc-partners">{pl}</div>')
@@ -356,7 +364,7 @@ def build_contact():
     dl = ''.join(f'<div class="emc-contact-row"><dt>{k}</dt><dd>{v}</dd></div>' for k, v in rows)
     body = intro('Contact', 'Get in touch', 'We are at the Cho Chun Shik Graduate School of Mobility, KAIST Munji Campus, Daejeon.')
     body += sec(f'''<div class="emc-contact"><dl class="emc-contact-list">{dl}</dl>
-<div class="emc-map"><iframe title="Map: 193 Munji-ro, Yuseong-gu, Daejeon" src="https://www.google.com/maps?q=%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C+%EC%9C%A0%EC%84%B1%EA%B5%AC+%EB%AC%B8%EC%A7%80%EB%A1%9C+193&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div></div>''', size='page')
+<div class="emc-map"><iframe title="Map: 193 Munji-ro, Yuseong-gu, Daejeon" src="https://maps.google.com/maps?q=%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C+%EC%9C%A0%EC%84%B1%EA%B5%AC+%EB%AC%B8%EC%A7%80%EB%A1%9C+193&t=m&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div></div>''', size='page')
     page('contact', 'Contact', body)
 
 if __name__ == '__main__':
