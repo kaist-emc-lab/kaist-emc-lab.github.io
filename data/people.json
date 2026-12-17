@@ -21,7 +21,8 @@
     "items": [
      "Professor, Cho Chun Shik Graduate School of Mobility, KAIST",
      "Adjunct Professor, Department of Electrical Engineering, KAIST",
-     "Adjunct Professor, Division of Future Vehicle, KAIST"
+     "Adjunct Professor, Division of Future Vehicle, KAIST",
+     "Adjunct Professor, Department of AX, College of AI, KAIST"
     ]
    },
    {
@@ -52,14 +53,14 @@
     "M. js.kim@kaist.ac.kr"
    ],
    "roles": [
-    "Visiting Professor, Cho Chun Shik Graduate School of Mobility, KAIST (2022– )",
+    "Invited Professor, Cho Chun Shik Graduate School of Mobility, KAIST (2022– )",
     "Research interests: signal and power integrity for high-speed digital systems, high-speed interconnect design, EMI/EMC, wireless power transfer"
    ],
    "sections": [
     {
      "title": "Affiliation",
      "items": [
-      "Visiting Professor, Cho Chun Shik Graduate School of Mobility, KAIST"
+      "Invited Professor, Cho Chun Shik Graduate School of Mobility, KAIST"
      ]
     },
     {
@@ -73,7 +74,7 @@
     {
      "title": "Work Experience",
      "items": [
-      "Visiting Professor, Cho Chun Shik Graduate School of Mobility, KAIST (2022~ )",
+      "Invited Professor, Cho Chun Shik Graduate School of Mobility, KAIST (2022~ )",
       "Associate Professor, Department of Electronics and Communication Engineering, Suwon Science College (2015~2022)",
       "Research Professor, KAIST (2007~2015)",
       "Principal Engineer, Samsung Electronics (2000~2006)"
