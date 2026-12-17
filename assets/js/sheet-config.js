@@ -16,4 +16,8 @@ window.EMC_SHEET = {
     patent: "Patent",
   },
   PROJECT_TABS: { ongoing: "Ongoing Project", finished: "Finished Project" },
+  // News / Gallery posts written through the write page (tools/apps-script)
+  POST_TABS: { news: "News", gallery: "Gallery" },
+  // Address of the write page (Apps Script web app, opens for the lab account only). Empty = link hidden.
+  WRITE_URL: "",
 };

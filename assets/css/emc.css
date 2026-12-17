@@ -209,3 +209,8 @@ a.omni-theme-card > img{object-fit:contain;background:#fff;aspect-ratio:2/1;padd
 .emc-fig-wide img{width:100%;max-height:none}
 .emc-figs figcaption{flex:0 0 auto;font-size:15px;color:#374151;padding:10px 14px;border-top:1px solid #e2e8f0;text-align:center;background:#f8fafc}
 @media (max-width:900px){.emc-figs-2,.emc-figs-3{grid-template-columns:1fr}}
+
+/* write-page link (lab account only) */
+.emc-write-row{text-align:right;margin:28px 0 0}
+.emc-write{font-size:14px;color:var(--gray);text-decoration:none;border:1px solid var(--light-gray);border-radius:999px;padding:6px 14px}
+.emc-write:hover{color:var(--primary);border-color:var(--primary)}
