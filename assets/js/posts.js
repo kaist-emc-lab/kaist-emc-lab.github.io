@@ -117,7 +117,8 @@
     const nav = document.getElementById("emc-dyn-nav");
     if (nav) {
       const older = posts[i + 1], newer = posts[i - 1];
-      nav.innerHTML = `<span>${older ? `Previous post<br><a href="${url(board, older.id)}">${esc(older.title)}</a>` : ""}</span><span>${newer ? `Next post<br><a href="${url(board, newer.id)}">${esc(newer.title)}</a>` : ""}</span>`;
+      const card = (q, cls, label) => q ? `<a class="emc-pn ${cls}" href="${url(board, q.id)}"><span class="emc-pn-label">${label}</span><span class="emc-pn-title">${esc(q.title)}</span></a>` : '<span class="emc-pn-empty"></span>';
+      nav.innerHTML = card(older, "prev", "Previous") + `<a class="emc-pn-list" href="/${board}/">List</a>` + card(newer, "next", "Next");
     }
   }
 
