@@ -136,7 +136,9 @@ def my(d): return f'{MON[int(d[5:7])-1]} {d[:4]}' if len(d) >= 7 else d
 
 def post_pages(items, base, kicker, back):
     for i, p in enumerate(items):
-        paras = ''.join(f'<p>{e(t)}</p>' for t in p['paragraphs'])
+        # Posts copied from the sheet (tools/sync_sheet.py) get their web addresses linked, as on /news/post/.
+        text = (lambda t: re.sub(r'(https?://[^\s<]+)', r'<a href="\1" target="_blank" rel="noopener">\1</a>', e(t))) if p.get('source') == 'sheet' else e
+        paras = ''.join(f'<p>{text(t)}</p>' for t in p['paragraphs'])
         links = ''.join(f'<p><a href="{e(l["href"])}" target="_blank" rel="noopener">{e(l["text"] or l["href"])}</a></p>' for l in p.get('links', []))
         imgs = ''.join(f'<a href="{e(im["img"])}" target="_blank" rel="noopener"><img src="{e(im["img"])}" alt="{e(p["title"])}" loading="lazy"></a>' for im in p['images'])
         prev = items[i+1] if i+1 < len(items) else None; nxt = items[i-1] if i > 0 else None

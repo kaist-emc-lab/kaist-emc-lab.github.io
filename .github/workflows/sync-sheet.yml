@@ -1,0 +1,50 @@
+# Once a day: copy new News/Gallery posts and their photos from the lab's
+# Google Sheet and Drive into the repository, refresh the publication and
+# project copies, rebuild the pages and publish the result.
+# See tools/sync_sheet.py. Can also be started by hand from the Actions tab.
+name: Sync sheet
+
+on:
+  schedule:
+    - cron: "17 18 * * *"   # 03:17 in Korea
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-sheet
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Copy sheet content into the repository
+        id: sync
+        run: python tools/sync_sheet.py
+        continue-on-error: true
+      - name: Rebuild pages
+        run: python tools/build.py
+      - name: Publish changes
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Sync posts and publications from the Google Sheet"
+            git push
+          fi
+      - name: Report skipped parts
+        if: steps.sync.outcome == 'failure'
+        run: |
+          echo "tools/sync_sheet.py reported warnings (see the step above). What could be synced was published."
+          exit 1

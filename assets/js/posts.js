@@ -12,6 +12,8 @@
   const img = (v, w) => (/^https?:/.test(v) ? v : `https://lh3.googleusercontent.com/d/${encodeURIComponent(v)}=w${w}`);
   const md = (d) => `${MON[+d.slice(5, 7) - 1] || ""} ${+d.slice(8, 10) || ""}`.trim();
   const url = (board, id) => `/${board}/post/#${encodeURIComponent(id)}`;
+  // Posts already copied into the site by tools/sync_sheet.py have a normal page (/news/<id>/) and are in the static list.
+  const baked = (board, id) => !!document.querySelector(`a[href="/${board}/${encodeURIComponent(id)}/"]`);
 
   function parseCSV(text) {
     const rows = []; let row = [], cur = "", q = false;
@@ -67,6 +69,7 @@
 
   async function newsList() {
     (await load("news")).reverse().forEach((p) => {
+      if (baked("news", p.id)) return;
       const list = group(p.date.slice(0, 4), '<ol class="omni-news-list"></ol>'); if (!list) return;
       const inYear = +p.date.slice(0, 4) > CUT;
       const th = p.images[0] ? `<img src="${esc(img(p.images[0], 400))}" alt="" loading="lazy">` : (document.querySelector(".emc-ph") || { outerHTML: "" }).outerHTML;
@@ -75,6 +78,7 @@
   }
   async function galleryList() {
     (await load("gallery")).reverse().forEach((p) => {
+      if (baked("gallery", p.id)) return;
       const list = group(p.date.slice(0, 4), '<div class="emc-gal"></div>'); if (!list) return;
       const th = p.images[0] ? `<img src="${esc(img(p.images[0], 600))}" alt="" loading="lazy">` : (document.querySelector(".emc-ph") || { outerHTML: "" }).outerHTML;
       place(list, fromHtml(`<a href="${url("gallery", p.id)}" data-date="${p.date}"><span class="th">${th}</span><span class="dt">${p.date} · ${p.images.length} photos</span><span class="tt">${esc(p.title)}</span></a>`), p.date);
@@ -83,6 +87,7 @@
   async function homeNews() {
     const box = document.querySelector(".omni-news-cards"); if (!box) return;
     (await load("news")).reverse().forEach((p) => {
+      if (baked("news", p.id)) return;
       const cards = [...box.children], before = cards.find((x) => (x.dataset.date || "") <= p.date);
       if (!before) return;
       box.insertBefore(fromHtml(`<a class="omni-news-card" href="${url("news", p.id)}" data-date="${p.date}"><span class="omni-news-meta"><span>${MON[+p.date.slice(5, 7) - 1]} ${p.date.slice(0, 4)}</span><span class="omni-pill">${cat(p.title)}</span></span><span class="omni-news-title">${esc(p.title)}</span><span class="omni-news-more">Read more →</span></a>`), before);
@@ -93,6 +98,10 @@
   /* ---------- single post ---------- */
   async function single(el) {
     const board = el.dataset.board, id = decodeURIComponent(location.hash.slice(1));
+    // Once the daily sync has given this post its own page, send old /post/#id links there.
+    if (/^[A-Za-z0-9_-]+$/.test(id)) {
+      try { const r = await fetch(`/${board}/${id}/`, { method: "HEAD" }); if (r.ok) return location.replace(`/${board}/${id}/`); } catch (e) {}
+    }
     const posts = await load(board), i = posts.findIndex((p) => p.id === id), p = posts[i];
     const h1 = document.querySelector(".omni-intro h1");
     if (!p) { h1.textContent = "Post not found"; el.innerHTML = `<p><a href="/${board}/">Back to the list</a></p>`; return; }

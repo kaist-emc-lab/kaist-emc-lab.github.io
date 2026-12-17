@@ -44,3 +44,13 @@ Publications 페이지는 방문할 때마다 구글 시트에서 실적을 읽�
 - 홈페이지는 `assets/js/posts.js` 가 이 두 탭을 읽어 기존 글 목록(정적 페이지)에 합쳐 보여 줍니다. 새 글의 주소는 `/news/post/#<ID>`, `/gallery/post/#<ID>` 입니다. 빌드나 push 없이 1~2분 안에 반영됩니다.
 - 글 수정은 시트에서 해당 줄을 직접 고치면 됩니다. 삭제는 글쓰기 화면의 "삭제" 버튼(사진도 휴지통으로 이동) 또는 시트에서 줄 삭제. 탭 이름과 첫 줄(헤더)은 바꾸지 마세요.
 - 글쓰기 화면 주소는 `assets/js/sheet-config.js` 의 `WRITE_URL` 에 넣으며, News / Gallery 페이지 아래 "글쓰기 (관리자)" 링크로 연결됩니다.
+## 매일 자동 동기화 (검색 노출 · 백업)
+
+`.github/workflows/sync-sheet.yml` 이 매일 새벽 3시 17분(한국 시간)에 `tools/sync_sheet.py` → `tools/build.py` 를 실행하고, 바뀐 것이 있으면 저장소에 커밋합니다. GitHub 저장소의 **Actions** 탭에서 `Sync sheet` → **Run workflow** 로 바로 실행할 수도 있습니다.
+
+- 글쓰기 화면으로 올린 News / Gallery 글이 `data/news.json`, `data/gallery.json` 에 들어가고 사진은 `files/posts/` 로 복사됩니다. 그 글은 `/news/<ID>/` 같은 일반 페이지가 되어 검색엔진과 링크 미리보기에 잡힙니다. 기존 `/news/post/#<ID>` 주소로 들어오면 새 주소로 넘어갑니다.
+- 이 글들의 원본은 계속 시트입니다. 시트에서 줄을 고치면 다음 실행 때 페이지가 바뀌고, 줄을 지우면 페이지와 사진도 지워집니다. `data/*.json` 에서 `"source": "sheet"` 인 항목은 직접 고치지 마세요 (다음 실행 때 덮어씁니다).
+- `data/publications.json`, `data/projects.json` (시트를 읽지 못할 때 쓰는 사본)도 시트 내용으로 갱신됩니다.
+- 시트를 읽지 못하거나 내용이 이상하면 (탭 없음, 줄 수 급감 등) 해당 부분은 건드리지 않고 실행이 실패로 표시됩니다. 사진을 내려받지 못한 글은 다음 날 다시 시도합니다.
+- 저장소에 60일 동안 아무 변화가 없으면 GitHub이 예약 실행을 멈춥니다. Actions 탭에서 다시 켜면 됩니다.
+
