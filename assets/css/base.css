@@ -284,28 +284,57 @@ header a {
 .nav-toggle {
   display: none;
   position: relative;
-  width: 30px;
-  height: 30px;
+  flex: 0 0 auto;
+  width: 40px;
+  height: 40px;
   margin: 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
   color: var(--text);
+  cursor: pointer;
   appearance: none;
+  -webkit-appearance: none;
+  -webkit-tap-highlight-color: transparent;
   transition: background var(--transition);
 }
 
+.nav-toggle:focus-visible {
+  outline: 2px solid #5aa9ff;
+  outline-offset: 2px;
+}
+
+/* Hamburger icon drawn in CSS (no icon font needed): three bars, turning into an X when open. */
+.nav-toggle:before,
 .nav-toggle:after {
-  content: "\f0c9";
+  content: "";
   position: absolute;
   left: 50%;
   top: 50%;
-  color: var(--text);
-  font-size: 15px;
-  font-family: "Font Awesome 6 Free";
-  font-weight: 900;
+  width: 22px;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
   transform: translate(-50%, -50%);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.nav-toggle:before {
+  box-shadow: 0 -7px 0 currentColor, 0 7px 0 currentColor;
+}
+
+.nav-toggle:after {
+  opacity: 0;
+}
+
+.nav-toggle:checked:before {
+  box-shadow: none;
+  transform: translate(-50%, -50%) rotate(45deg);
 }
 
 .nav-toggle:checked:after {
-  content: "\f00d";
+  opacity: 1;
+  transform: translate(-50%, -50%) rotate(-45deg);
 }
 
 nav {

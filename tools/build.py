@@ -345,7 +345,7 @@ def build_contact():
     dl = ''.join(f'<div class="emc-contact-row"><dt>{k}</dt><dd>{v}</dd></div>' for k, v in rows)
     body = intro('Contact', 'Get in touch', 'We are at the Cho Chun Shik Graduate School of Mobility, KAIST Munji Campus, Daejeon.')
     body += sec(f'''<div class="emc-contact"><dl class="emc-contact-list">{dl}</dl>
-<div class="emc-map"><iframe title="Map: 193 Munji-ro, Yuseong-gu, Daejeon" src="https://www.google.com/maps?q=%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C+%EC%9C%A0%EC%84%B1%EA%B5%AC+%EB%AC%B8%EC%A7%80%EB%A1%9C+193&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div></div>''', size='page')
+<div class="emc-map"><iframe title="Map: 193 Munji-ro, Yuseong-gu, Daejeon" src="https://maps.google.com/maps?q=%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C+%EC%9C%A0%EC%84%B1%EA%B5%AC+%EB%AC%B8%EC%A7%80%EB%A1%9C+193&t=m&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div></div>''', size='page')
     page('contact', 'Contact', body)
 
 if __name__ == '__main__':
