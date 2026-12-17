@@ -296,7 +296,10 @@ def build_people():
             ('alumni', 'Alumni', al)]
     nav_order = ['professor', 'visiting-professor', 'phd', 'ms', 'alumni', 'researchers', 'staff']
     titles = {i: t for i, t, _ in tabs}
-    body = intro('', 'Team EMC')
+    motto = ''.join(f'<span><b>{w[0]}</b>{e(w[1:])}</span>' for w in ('Exceptional Minds.', 'Mutual Growth.', 'Collective Excellence.'))
+    body = sec('<div class="omni-intro"><span class="omni-kicker">KAIST EMC Laboratory</span><h1>Team EMC</h1>'
+               f'<div class="emc-motto">{motto}</div>'
+               '<p>Meet the people who drive our research and shape our future.</p></div>', dark=True)
     nav = ''.join(f'<a href="#{i}">{titles[i]}</a>' for i in nav_order)
     body += f'<div class="emc-ptabs-wrap" id="emc-ptabs"><nav class="emc-ptabs" aria-label="People sections">{nav}</nav></div>\n'
     for k, (i, t, html_) in enumerate(tabs):
