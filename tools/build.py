@@ -95,7 +95,7 @@ def sec(inner, dark=False, tone='', size='1'):
 
 def intro(kicker, h1, p='', crumbs=''):
     c = f'<div class="omni-crumbs">{crumbs}</div>' if crumbs else ''
-    return sec(f'<div class="omni-intro"><span class="omni-kicker">{e(kicker)}</span><h1>{e(h1)}</h1>{"<p>"+e(p)+"</p>" if p else ""}{c}</div>', dark=True)
+    return sec(f'<div class="omni-intro">{"<span class=\"omni-kicker\">"+e(kicker)+"</span>" if kicker else ""}<h1>{e(h1)}</h1>{"<p>"+e(p)+"</p>" if p else ""}{c}</div>', dark=True)
 
 def button(link, text, style=''):
     return f'<div class="button-wrapper"><a class="button" href="{link}" data-style="{style}"><span>{e(text)}</span></a></div>'
@@ -296,7 +296,7 @@ def build_people():
             ('alumni', 'Alumni', al)]
     nav_order = ['professor', 'visiting-professor', 'phd', 'ms', 'alumni', 'researchers', 'staff']
     titles = {i: t for i, t, _ in tabs}
-    body = intro('People', 'The team', CFG['people_intro'])
+    body = intro('', 'Team EMC')
     nav = ''.join(f'<a href="#{i}">{titles[i]}</a>' for i in nav_order)
     body += f'<div class="emc-ptabs-wrap" id="emc-ptabs"><nav class="emc-ptabs" aria-label="People sections">{nav}</nav></div>\n'
     for k, (i, t, html_) in enumerate(tabs):
