@@ -16,4 +16,13 @@ window.EMC_SHEET = {
     patent: "Patent",
   },
   PROJECT_TABS: { ongoing: "Ongoing Project", finished: "Finished Project" },
+  /*
+    Gallery posts written on the website ("글쓰기" on the Gallery page).
+    Setup steps: tools/gallery-write/README.md. While CLIENT_ID or ENDPOINT is
+    empty, the write button stays hidden. Neither value is a secret.
+      TAB        spreadsheet tab the posts are stored in
+      CLIENT_ID  Google OAuth client ID of the sign-in button
+      ENDPOINT   address of the deployed Apps Script web app (ends with /exec)
+  */
+  GALLERY: { TAB: "Gallery", CLIENT_ID: "", ENDPOINT: "" },
 };

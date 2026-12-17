@@ -15,6 +15,10 @@ Publications 페이지는 방문할 때마다 구글 시트에서 실적을 읽�
 - Projects 페이지는 `Ongoing Project`, `Finished Project` 탭(열: Title, Sponsor, Start, End)을 읽습니다. 과제가 끝나면 행을 잘라서 `Finished Project` 탭 맨 위에 붙여 넣으면 됩니다.
 - 시트를 읽지 못하면 `data/publications.json`, `data/projects.json`(이전 시점 사본)을 대신 보여줍니다.
 
+## 갤러리 글쓰기
+
+Gallery 페이지에서 연구실 Google 계정으로 로그인해 글과 사진을 올릴 수 있습니다. 설정과 운영 방법은 [`tools/gallery-write/README.md`](tools/gallery-write/README.md)에 있습니다. 설정 전에는 글쓰기 버튼이 보이지 않습니다.
+
 ## 그 밖의 내용 고치기
 
 | 내용 | 파일 |

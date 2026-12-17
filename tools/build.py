@@ -332,9 +332,16 @@ def build_gallery():
     def render(items, label):
         cards = ''.join(f'<a href="/gallery/{g["id"]}/"><span class="th">{"<img src=\""+e(g["thumb"])+"\" alt=\"\" loading=\"lazy\">" if g.get("thumb") else PLACEHOLDER}</span><span class="dt">{e(g["date"])} · {len(g["images"])} photos</span><span class="tt">{e(g["title"])}</span></a>' for g in items)
         return f'<div class="emc-gal">{cards}</div>'
-    body += sec(year_layout(GAL, render, 2021))
-    page('gallery', 'Gallery', body)
+    # #emc-gal-write gets the "글쓰기" button, and posts written on the website are
+    # added to the grid, by assets/js/gallery.js (see tools/gallery-write/README.md).
+    gal_js = '<script src="/assets/js/sheet-config.js"></script><script src="/assets/js/gallery.js"></script>'
+    body += sec('<div id="emc-gal-write" class="emc-gal-write"></div>' + year_layout(GAL, render, 2021))
+    page('gallery', 'Gallery', body, scripts=gal_js)
     post_pages(GAL, 'gallery', 'Gallery', 'Gallery')
+    # One shared page for posts stored in the Google Sheet: /gallery/post/?id=...
+    shell = intro('Gallery', 'Gallery', crumbs='<a href="/gallery/">Gallery</a>')
+    shell += sec('<div class="emc-post" id="emc-gal-post"><p class="emc-empty">Loading…</p></div><noscript><p>This post needs JavaScript. <a href="/gallery/">Back to the gallery</a></p></noscript>', size='page')
+    page('gallery/post', 'Gallery', shell, scripts=gal_js)
 
 def build_contact():
     P = PEOPLE['professor']
