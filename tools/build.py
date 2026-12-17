@@ -288,7 +288,7 @@ def build_people():
     vp = PEOPLE.get('visiting_professors') or []
     vhtml = ''.join(prof_block(v, v.get('photo'), i == 0) for i, v in enumerate(vp)) or '<p class="omni-meta">To be updated.</p>'
     tabs = [('professor', 'Professor', prof_block(PEOPLE['professor'], CFG['professor_photo'])),
-            ('visiting-professor', 'Visiting Professor', vhtml),
+            ('visiting-professor', 'Invited Professor', vhtml),
             ('phd', 'Ph.D. Candidates', cards('Ph.D. Candidates')),
             ('ms', 'M.S. Candidates', cards('M.S. Candidates')),
             ('researchers', 'Researchers', cards('Researchers')),
