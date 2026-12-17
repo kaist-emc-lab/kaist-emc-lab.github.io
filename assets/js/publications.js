@@ -70,9 +70,19 @@
     const d = (r) => String(key === "patent" ? r.filed || r.registered || "" : r.date || "").replace(/\D/g, "");
     return rows.slice().sort((a, b) => (yearOf(b) || 0) - (yearOf(a) || 0) || n(b) - n(a) || d(b).localeCompare(d(a)));
   }
+  // KIEES conference sites that exist (<year><season>.kiees.or.kr); the venue name links to that conference's programme page.
+  const KIEES = ["2021summer", "2021winter", "2022summer", "2023summer", "2023winter", "2024summer", "2024winter", "2024fall", "2025summer", "2025winter", "2026summer", "2026winter"];
+  function programLink(r) {
+    const v = String(r.venue || "").replace(/\s/g, "");
+    if (!v.includes("한국전자파학회") || /워크|생체/.test(v)) return "";
+    const season = v.includes("하계") ? "summer" : v.includes("동계") ? "winter" : v.includes("추계") ? "fall" : "";
+    const host = yearOf(r) + season;
+    return season && KIEES.includes(host) ? `https://${host}.kiees.or.kr/html/?pmode=program` : "";
+  }
   function pubItem(r, i, total) {
     const bits = [];
-    if (r.venue) bits.push(`<em>${esc(r.venue)}</em>`);
+    const prog = programLink(r);
+    if (r.venue) bits.push(prog ? `<a href="${prog}" target="_blank" rel="noopener" title="Conference programme"><em>${esc(r.venue)}</em></a>` : `<em>${esc(r.venue)}</em>`);
     const vi = [r.volume && `vol. ${esc(r.volume)}`, r.issue && `no. ${esc(r.issue)}`, r.pages && `pp. ${esc(r.pages)}`].filter(Boolean).join(", ");
     if (vi) bits.push(vi);
     if (r.location) bits.push(esc(r.location));
