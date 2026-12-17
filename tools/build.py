@@ -315,8 +315,12 @@ def build_publications():
 # ---------------------------------------------------------------- projects
 def build_projects():
     def lst(items, i): return f'<ol class="emc-proj" id="{i}">' + ''.join(f'<li><span><b>{e(p["title"])}</b><br><span class="sp">{e(p["sponsor"])}</span></span><span class="pd">{e(p["start"])} ~ {e(p["end"])}</span></li>' for p in items) + '</ol>'
+    # On-going list: projects whose start date is still in the future are held back
+    # (same rule as assets/js/projects.js); the daily rebuild lets them appear on their start date.
+    today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).strftime('%Y.%m.%d')
+    ongoing = [p for p in PROJ['ongoing'] if not re.match(r'^\d{4}\.\d{2}\.\d{2}$', p['start']) or p['start'] <= today]
     body = intro('Projects', 'Funded research projects', 'On-going and finished projects with industry and government partners.')
-    body += sec(f'<div class="omni-left"><h2 style="margin:0 0 16px">On-going projects <small class="emc-count" id="proj-ongoing-n">{len(PROJ["ongoing"])}</small></h2></div>{lst(PROJ["ongoing"], "proj-ongoing")}')
+    body += sec(f'<div class="omni-left"><h2 style="margin:0 0 16px">On-going projects <small class="emc-count" id="proj-ongoing-n">{len(ongoing)}</small></h2></div>{lst(ongoing, "proj-ongoing")}')
     body += sec(f'<div class="omni-left"><h2 style="margin:0 0 16px">Finished projects <small class="emc-count" id="proj-finished-n">{len(PROJ["finished"])}</small></h2></div>{lst(PROJ["finished"], "proj-finished")}', tone='soft')
     pl = ''.join((f'<a href="{e(p["link"])}" target="_blank" rel="noopener">' if p['link'] else '<span>') + f'<img src="{e(p["img"])}" alt="Partner logo" loading="lazy">' + ('</a>' if p['link'] else '</span>') for p in MISC['partners'] if p['img'])
     body += sec(f'<div class="omni-left"><h2 style="margin:0 0 20px">Research alliance</h2></div><div class="emc-partners">{pl}</div>')
