@@ -31,6 +31,13 @@ def page(path, title, body, desc='', scripts=''):
 <meta property="og:title" content="{e(full)}">
 <meta property="og:description" content="{e(desc or CFG['description'])}">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="{e(CFG['name'])}">
+<meta property="og:url" content="https://emc.kaist.ac.kr/{path + '/' if path else ''}">
+<meta property="og:image" content="https://emc.kaist.ac.kr/assets/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://emc.kaist.ac.kr/assets/img/og-image.png">
 <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
 <link rel="icon" type="image/png" sizes="512x512" href="/assets/img/favicon.png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
