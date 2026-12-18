@@ -196,7 +196,7 @@ def build_home():
     body += sec(f'<div class="omni-section-head"><h2>Latest news</h2><a class="omni-more" href="/news/">All news →</a></div><div class="omni-news-cards">{nc}</div>', tone='soft')
     body += sec(f'''<div class="omni-section-head"><div><h2>Publications</h2><p>Research output of the lab since 2010.</p></div><a class="omni-more" href="/publications/">All publications →</a></div>
 <div class="emc-stats">{sh}</div><ol class="emc-pub-list" id="home-pubs" style="margin-top:26px">{lp}</ol>''')
-    body += sec(f'<div class="omni-join"><h3>Joining the lab</h3><p>{e(CFG["recruit_en"])} <a href="/contact/">How to reach us</a>.</p></div>', size='tight')
+    body += sec(f'<div class="omni-join"><h3>Joining the lab</h3><p>{e(CFG["recruit_en"])}<br><a href="/contact/" style="white-space:nowrap">How to reach us</a>.</p></div>', size='tight')
     if CFG.get('banner_on', True):
         depts = ' / '.join(e(d) for d in CFG.get('recruit_depts', []))
         body = f'''<div class="emc-banner" id="emc-banner" role="dialog" aria-modal="true" aria-labelledby="emc-banner-title" hidden>
