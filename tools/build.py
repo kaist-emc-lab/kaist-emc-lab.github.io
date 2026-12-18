@@ -340,7 +340,7 @@ def build_projects():
     ongoing = [p for p in PROJ['ongoing'] if not re.match(r'^\d{4}\.\d{2}\.\d{2}$', p['start']) or p['start'] <= today]
     body = intro('Projects', 'Funded research projects', 'On-going and finished projects with industry and government partners.')
     body += sec(f'<div class="omni-left"><h2 style="margin:0 0 16px">On-going projects <small class="emc-count" id="proj-ongoing-n">{len(ongoing)}</small></h2></div>{lst(ongoing, "proj-ongoing")}')
-    body += sec(f'<div class="omni-left"><h2 style="margin:0 0 16px">Finished projects <small class="emc-count" id="proj-finished-n">{len(PROJ["finished"])}</small></h2></div>{lst(PROJ["finished"], "proj-finished")}', tone='soft')
+    body += sec(f'<details class="emc-fold"><summary><h2>Finished projects <small class="emc-count" id="proj-finished-n">{len(PROJ["finished"])}</small></h2><span class="emc-fold-hint" aria-hidden="true"></span></summary>{lst(PROJ["finished"], "proj-finished")}</details>', tone='soft')
     pl = ''.join((f'<a href="{e(p["link"])}" target="_blank" rel="noopener">' if p['link'] else '<span>') + f'<img src="{e(p["img"])}" alt="Partner logo" loading="lazy">' + ('</a>' if p['link'] else '</span>') for p in MISC['partners'] if p['img'])
     body += sec(f'<div class="omni-left"><h2 style="margin:0 0 20px">Research alliance</h2></div><div class="emc-partners">{pl}</div>')
     page('projects', 'Projects', body, scripts='<script src="/assets/js/sheet-config.js"></script><script src="/assets/js/projects.js"></script>')
