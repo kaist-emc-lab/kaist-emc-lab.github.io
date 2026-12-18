@@ -192,10 +192,10 @@ def build_home():
     sh = ''.join(f'<a class="emc-stat" href="/publications/#{k}"><b data-count="{k}">{len(PUBS[k])}</b><span>{t}</span></a>' for k, t in stats)
     latest = PUBS['international_journal'][:4]
     lp = ''.join(f'<li class="emc-pub"><span class="emc-pub-no">{e(r["year"])}</span><div><span class="emc-pub-title">{e(r["title"])}</span><div class="emc-pub-meta">{e(r["authors"])}</div>{"<div class=\"emc-pub-meta emc-pub-venue\"><em>"+e(r["venue"])+"</em></div>" if r["venue"] else ""}</div></li>' for r in latest)
+    nc = ''.join(f'<a class="omni-news-card" href="/news/{n["id"]}/" data-date="{n["date"]}"><span class="omni-news-img">{"<img src=\"" + e(n["thumb"]) + "\" alt=\"\" loading=\"lazy\">" if n.get("thumb") else PLACEHOLDER}</span><span class="omni-news-meta"><span>{my(n["date"])}</span><span class="omni-pill">{cat(n["title"])}</span></span><span class="omni-news-title">{e(n["title"])}</span><span class="omni-news-more">Read more →</span></a>' for n in NEWS[:3])
+    body += sec(f'<div class="omni-section-head"><h2>Latest news</h2><a class="omni-more" href="/news/">All news →</a></div><div class="omni-news-cards">{nc}</div>', tone='soft')
     body += sec(f'''<div class="omni-section-head"><div><h2>Publications</h2><p>Research output of the lab since 2010.</p></div><a class="omni-more" href="/publications/">All publications →</a></div>
 <div class="emc-stats">{sh}</div><ol class="emc-pub-list" id="home-pubs" style="margin-top:26px">{lp}</ol>''')
-    nc = ''.join(f'<a class="omni-news-card" href="/news/{n["id"]}/" data-date="{n["date"]}"><span class="omni-news-meta"><span>{my(n["date"])}</span><span class="omni-pill">{cat(n["title"])}</span></span><span class="omni-news-title">{e(n["title"])}</span><span class="omni-news-more">Read more →</span></a>' for n in NEWS[:3])
-    body += sec(f'<div class="omni-section-head"><h2>Latest news</h2><a class="omni-more" href="/news/">All news →</a></div><div class="omni-news-cards">{nc}</div>', tone='soft')
     body += sec(f'<div class="omni-join"><h3>Joining the lab</h3><p>{e(CFG["recruit_en"])} <a href="/contact/">How to reach us</a>.</p></div>', size='tight')
     if CFG.get('banner_on', True):
         depts = ' / '.join(e(d) for d in CFG.get('recruit_depts', []))
@@ -340,7 +340,7 @@ def build_projects():
     ongoing = [p for p in PROJ['ongoing'] if not re.match(r'^\d{4}\.\d{2}\.\d{2}$', p['start']) or p['start'] <= today]
     body = intro('Projects', 'Funded research projects', 'On-going and finished projects with industry and government partners.')
     body += sec(f'<div class="omni-left"><h2 style="margin:0 0 16px">On-going projects <small class="emc-count" id="proj-ongoing-n">{len(ongoing)}</small></h2></div>{lst(ongoing, "proj-ongoing")}')
-    body += sec(f'<div class="omni-left"><h2 style="margin:0 0 16px">Finished projects <small class="emc-count" id="proj-finished-n">{len(PROJ["finished"])}</small></h2></div>{lst(PROJ["finished"], "proj-finished")}', tone='soft')
+    body += sec(f'<details class="emc-fold"><summary><h2>Finished projects <small class="emc-count" id="proj-finished-n">{len(PROJ["finished"])}</small></h2><span class="emc-fold-hint" aria-hidden="true"></span></summary>{lst(PROJ["finished"], "proj-finished")}</details>', tone='soft')
     pl = ''.join((f'<a href="{e(p["link"])}" target="_blank" rel="noopener">' if p['link'] else '<span>') + f'<img src="{e(p["img"])}" alt="Partner logo" loading="lazy">' + ('</a>' if p['link'] else '</span>') for p in MISC['partners'] if p['img'])
     body += sec(f'<div class="omni-left"><h2 style="margin:0 0 20px">Research alliance</h2></div><div class="emc-partners">{pl}</div>')
     page('projects', 'Projects', body, scripts='<script src="/assets/js/sheet-config.js"></script><script src="/assets/js/projects.js"></script>')

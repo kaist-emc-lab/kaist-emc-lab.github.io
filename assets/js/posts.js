@@ -86,11 +86,12 @@
   }
   async function homeNews() {
     const box = document.querySelector(".omni-news-cards"); if (!box) return;
+    const PH = '<span class="emc-ph"><img src="/assets/img/emc-logo.png" alt=""></span>';
     (await load("news")).reverse().forEach((p) => {
       if (baked("news", p.id)) return;
       const cards = [...box.children], before = cards.find((x) => (x.dataset.date || "") <= p.date);
       if (!before) return;
-      box.insertBefore(fromHtml(`<a class="omni-news-card" href="${url("news", p.id)}" data-date="${p.date}"><span class="omni-news-meta"><span>${MON[+p.date.slice(5, 7) - 1]} ${p.date.slice(0, 4)}</span><span class="omni-pill">${cat(p.title)}</span></span><span class="omni-news-title">${esc(p.title)}</span><span class="omni-news-more">Read more →</span></a>`), before);
+      box.insertBefore(fromHtml(`<a class="omni-news-card" href="${url("news", p.id)}" data-date="${p.date}"><span class="omni-news-img">${p.images[0] ? `<img src="${esc(img(p.images[0], 800))}" alt="" loading="lazy">` : PH}</span><span class="omni-news-meta"><span>${MON[+p.date.slice(5, 7) - 1]} ${p.date.slice(0, 4)}</span><span class="omni-pill">${cat(p.title)}</span></span><span class="omni-news-title">${esc(p.title)}</span><span class="omni-news-more">Read more →</span></a>`), before);
       box.lastElementChild.remove();
     });
   }
