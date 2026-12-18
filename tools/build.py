@@ -272,8 +272,8 @@ def member_card(m, role, pending=False):
     # research interests: one bulleted line each
     area = '<span class="emc-member-area emc-bullets">' + ''.join(f'<span>{e(a)}</span>' for a in research) + '</span>' if research else ''
     # a note such as "Student Representative" goes on its own line so that it is never broken in the middle
-    # (a Korean note is short enough to stay beside the degree in smaller letters)
-    if m.get('degree') and m.get('note') and re.search('[가-힣]', m['note']): role_html = f'<span class="emc-role-line">{e(m["degree"])} · <span class="emc-role-ko">{e(m["note"])}</span></span>'
+    # (a Korean note is sized so that it fits the card on that one line)
+    if m.get('degree') and m.get('note') and re.search('[가-힣]', m['note']): role_html = f'{e(m["degree"])}<span class="emc-role-note emc-role-ko">{e(m["note"])}</span>'
     elif m.get('degree') and m.get('note'): role_html = f'{e(m["degree"])}<span class="emc-role-note">{e(m["note"])}</span>'
     else: role_html = e(role)
     return f'<div class="omni-member emc-member"><span class="omni-member-photo">{photo}</span><span class="omni-member-name">{e(m["name"])}</span><span class="omni-member-role">{role_html}</span>{mail}{area}</div>'
