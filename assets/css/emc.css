@@ -261,3 +261,6 @@ a.omni-news-card:hover .omni-news-img img{transform:scale(1.03)}
 .emc-fold>summary:hover h2{color:var(--omni-accent)}
 .emc-fold>summary:focus-visible{outline:2px solid var(--omni-accent);outline-offset:4px}
 .emc-fold[open]>summary{margin-bottom:10px}
+.emc-member{container-type:inline-size}
+.emc-role-line{display:block;white-space:nowrap}
+.emc-role-ko{font-size:10.5px;font-size:min(12.5px,calc((100cqw - 62px)/12));letter-spacing:-.02em}

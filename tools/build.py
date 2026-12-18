@@ -269,11 +269,12 @@ def member_card(m, role, pending=False):
     photo = f'<img src="{e(m["photo"])}" alt="Portrait of {e(m["name"])}" loading="lazy">' if m.get('photo') else f'<span class="omni-initials">{initials(m["name"])}</span>'
     mail = mail_btn(m['email'], 'emc-copy emc-member-mail') if m.get('email') else ''
     research = m.get('research') or (['Currently being discussed'] if pending else [])
-    # research interests: one bulleted line each (the placeholder for new students has no bullet)
-    if m.get('research'): area = '<span class="emc-member-area emc-bullets">' + ''.join(f'<span>{e(a)}</span>' for a in research) + '</span>'
-    else: area = f'<span class="emc-member-area">{"<br>".join(e(a) for a in research)}</span>' if research else ''
+    # research interests: one bulleted line each
+    area = '<span class="emc-member-area emc-bullets">' + ''.join(f'<span>{e(a)}</span>' for a in research) + '</span>' if research else ''
     # a note such as "Student Representative" goes on its own line so that it is never broken in the middle
-    if m.get('degree') and m.get('note'): role_html = f'{e(m["degree"])}<span class="emc-role-note">{e(m["note"])}</span>'
+    # (a Korean note is short enough to stay beside the degree in smaller letters)
+    if m.get('degree') and m.get('note') and re.search('[가-힣]', m['note']): role_html = f'<span class="emc-role-line">{e(m["degree"])} · <span class="emc-role-ko">{e(m["note"])}</span></span>'
+    elif m.get('degree') and m.get('note'): role_html = f'{e(m["degree"])}<span class="emc-role-note">{e(m["note"])}</span>'
     else: role_html = e(role)
     return f'<div class="omni-member emc-member"><span class="omni-member-photo">{photo}</span><span class="omni-member-name">{e(m["name"])}</span><span class="omni-member-role">{role_html}</span>{mail}{area}</div>'
 
