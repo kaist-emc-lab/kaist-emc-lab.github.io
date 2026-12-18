@@ -238,6 +238,6 @@ button,input,select,textarea{font-family:inherit}
 @media (max-width:700px){.emc-postnav{grid-template-columns:1fr}.emc-pn-empty{display:none}.emc-pn-list{order:3;justify-content:center;padding:12px 20px}.emc-pn.next{text-align:left;align-items:flex-start}}
 .emc-pub-meta.emc-pub-venue{margin-top:2px}
 /* people cards: research interests as a short bulleted list */
-.emc-bullets>span{display:block;position:relative;padding-left:.85em}
-.emc-bullets>span:before{content:"\2022";position:absolute;left:0;color:var(--omni-accent)}
+.emc-bullets>span{display:block;position:relative;padding-left:.7em}
+.emc-bullets>span:before{content:"";position:absolute;left:.08em;top:.62em;width:.22em;height:.22em;border-radius:50%;background:currentColor}
 .emc-role-note{display:block;white-space:nowrap}
