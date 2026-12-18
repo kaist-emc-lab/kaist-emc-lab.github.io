@@ -88,7 +88,9 @@
     if (r.location) bits.push(esc(r.location));
     if (r.date) bits.push(esc(r.date)); else if (r.year) bits.push(esc(r.year));
     const badge = r.note ? ` <span class="emc-badge">${esc(r.note)}</span>` : "";
-    const title = r.link ? `<a class="emc-pub-title" href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.title)}</a>` : `<span class="emc-pub-title">${esc(r.title)}</span>`;
+    // Only web addresses become links, so a sheet cell can never put a "javascript:" address on the page.
+    const link = /^https?:\/\//i.test(r.link || "") ? r.link : "";
+    const title = link ? `<a class="emc-pub-title" href="${esc(link)}" target="_blank" rel="noopener">${esc(r.title)}</a>` : `<span class="emc-pub-title">${esc(r.title)}</span>`;
     return `<li class="emc-pub"><span class="emc-pub-no">${esc(r.no ? Math.round(parseFloat(r.no)) || r.no : total - i)}</span><div>${title}${badge}${r.authors ? `<div class="emc-pub-meta">${esc(r.authors)}</div>` : ""}${bits.length ? `<div class="emc-pub-meta emc-pub-venue">${bits.join(" · ")}</div>` : ""}</div></li>`;
   }
   function patentTable(rows) {
