@@ -192,10 +192,10 @@ def build_home():
     sh = ''.join(f'<a class="emc-stat" href="/publications/#{k}"><b data-count="{k}">{len(PUBS[k])}</b><span>{t}</span></a>' for k, t in stats)
     latest = PUBS['international_journal'][:4]
     lp = ''.join(f'<li class="emc-pub"><span class="emc-pub-no">{e(r["year"])}</span><div><span class="emc-pub-title">{e(r["title"])}</span><div class="emc-pub-meta">{e(r["authors"])}</div>{"<div class=\"emc-pub-meta emc-pub-venue\"><em>"+e(r["venue"])+"</em></div>" if r["venue"] else ""}</div></li>' for r in latest)
+    nc = ''.join(f'<a class="omni-news-card" href="/news/{n["id"]}/" data-date="{n["date"]}"><span class="omni-news-img">{"<img src=\"" + e(n["thumb"]) + "\" alt=\"\" loading=\"lazy\">" if n.get("thumb") else PLACEHOLDER}</span><span class="omni-news-meta"><span>{my(n["date"])}</span><span class="omni-pill">{cat(n["title"])}</span></span><span class="omni-news-title">{e(n["title"])}</span><span class="omni-news-more">Read more →</span></a>' for n in NEWS[:3])
+    body += sec(f'<div class="omni-section-head"><h2>Latest news</h2><a class="omni-more" href="/news/">All news →</a></div><div class="omni-news-cards">{nc}</div>', tone='soft')
     body += sec(f'''<div class="omni-section-head"><div><h2>Publications</h2><p>Research output of the lab since 2010.</p></div><a class="omni-more" href="/publications/">All publications →</a></div>
 <div class="emc-stats">{sh}</div><ol class="emc-pub-list" id="home-pubs" style="margin-top:26px">{lp}</ol>''')
-    nc = ''.join(f'<a class="omni-news-card" href="/news/{n["id"]}/" data-date="{n["date"]}"><span class="omni-news-meta"><span>{my(n["date"])}</span><span class="omni-pill">{cat(n["title"])}</span></span><span class="omni-news-title">{e(n["title"])}</span><span class="omni-news-more">Read more →</span></a>' for n in NEWS[:3])
-    body += sec(f'<div class="omni-section-head"><h2>Latest news</h2><a class="omni-more" href="/news/">All news →</a></div><div class="omni-news-cards">{nc}</div>', tone='soft')
     body += sec(f'<div class="omni-join"><h3>Joining the lab</h3><p>{e(CFG["recruit_en"])} <a href="/contact/">How to reach us</a>.</p></div>', size='tight')
     if CFG.get('banner_on', True):
         depts = ' / '.join(e(d) for d in CFG.get('recruit_depts', []))
