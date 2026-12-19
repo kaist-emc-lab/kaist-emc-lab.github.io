@@ -79,18 +79,59 @@ function listPosts(board) {
     .map(function (r) { return { id: r[0], date: r[1], title: r[2], images: r[4] ? r[4].split(',').length : 0 }; });
 }
 
+/** Trash photo files, but only ones that live in the homepage photo folder. */
+function trashPhotos_(ids) {
+  const folderId = folder_().getId();
+  ids.forEach(function (fid) {
+    try {
+      const f = DriveApp.getFileById(fid);
+      const parents = f.getParents();
+      while (parents.hasNext()) { if (parents.next().getId() === folderId) { f.setTrashed(true); break; } }
+    } catch (e) {}
+  });
+}
+
+function ids_(cell) {
+  return String(cell || '').split(',').map(function (s) { return s.trim(); }).filter(Boolean);
+}
+
+function findRow_(sh, id) {
+  const last = sh.getLastRow();
+  if (last < 2) return null;
+  const rows = sh.getRange(2, 1, last - 1, HEAD.length).getDisplayValues();
+  for (var i = 0; i < rows.length; i++) if (rows[i][0] === String(id)) return { row: i + 2, values: rows[i] };
+  return null;
+}
+
+/** One post, for the edit form. */
+function getPost(board, id) {
+  const hit = findRow_(sheet_(board), id);
+  if (!hit) throw new Error('글을 찾을 수 없습니다.');
+  const r = hit.values;
+  return { board: board, id: r[0], date: r[1], title: r[2], body: r[3], images: ids_(r[4]) };
+}
+
+/** Save an edited post in place. Photos dropped from the post are moved to the Drive trash. */
+function updatePost(p) {
+  const title = String(p.title || '').trim();
+  const date = String(p.date || '').trim();
+  if (!title) throw new Error('제목을 입력해 주세요.');
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error('날짜 형식이 올바르지 않습니다.');
+  const sh = sheet_(p.board);
+  const hit = findRow_(sh, p.id);
+  if (!hit) throw new Error('글을 찾을 수 없습니다.');
+  const before = ids_(hit.values[4]);
+  const after = (p.images || []).map(String).map(function (x) { return x.trim(); }).filter(Boolean);
+  sh.getRange(hit.row, 2, 1, 4).setNumberFormat('@').setValues([[date, title, String(p.body || '').trim(), after.join(', ')]]);
+  trashPhotos_(before.filter(function (x) { return after.indexOf(x) < 0 && !/^https?:/.test(x); }));
+  return String(p.id);
+}
+
 function deletePost(board, id) {
   const sh = sheet_(board);
-  const last = sh.getLastRow();
-  if (last < 2) return false;
-  const rows = sh.getRange(2, 1, last - 1, HEAD.length).getDisplayValues();
-  for (var i = 0; i < rows.length; i++) {
-    if (rows[i][0] === String(id)) {
-      rows[i][4].split(',').map(function (s) { return s.trim(); }).filter(function (s) { return s && !/^https?:/.test(s); })
-        .forEach(function (fid) { try { DriveApp.getFileById(fid).setTrashed(true); } catch (e) {} });
-      sh.deleteRow(i + 2);
-      return true;
-    }
-  }
-  return false;
+  const hit = findRow_(sh, id);
+  if (!hit) return false;
+  trashPhotos_(ids_(hit.values[4]).filter(function (x) { return !/^https?:/.test(x); }));
+  sh.deleteRow(hit.row);
+  return true;
 }
