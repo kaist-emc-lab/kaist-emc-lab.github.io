@@ -23,6 +23,9 @@
   .thumbs img{width:86px;height:86px;object-fit:cover;border-radius:8px;border:1px solid #e2e8f0}
   button.primary{margin-top:20px;width:100%;font:inherit;font-size:16px;font-weight:700;padding:13px;border:0;border-radius:10px;background:#0d5bb5;color:#fff;cursor:pointer}
   button.primary:disabled{background:#94a3b8;cursor:default}
+  button.plain{margin-top:8px;width:100%;font:inherit;font-size:14px;padding:10px;border:1px solid #cbd5e1;border-radius:10px;background:#fff;cursor:pointer}
+  .card.editing{border-color:#0d5bb5;box-shadow:0 0 0 3px #e8f1fc}
+  td.x button+button{margin-left:6px}
   #msg{margin-top:12px;font-size:14px;min-height:20px}
   #msg.ok{color:#15803d}#msg.err{color:#b91c1c}
   .hint{font-size:12.5px;color:#64748b;margin-top:6px}
@@ -38,7 +41,7 @@
 <header>EMC Lab 글쓰기<small>News · Gallery</small></header>
 <main>
   <div class="card">
-    <h2>새 글 올리기</h2>
+    <h2 id="formtitle">새 글 올리기</h2>
     <div class="seg">
       <label><input type="radio" name="board" value="news" checked><span>News</span></label>
       <label><input type="radio" name="board" value="gallery"><span>Gallery</span></label>
@@ -46,10 +49,11 @@
     <label for="date">날짜</label><input type="date" id="date">
     <label for="title">제목</label><input type="text" id="title" maxlength="200">
     <label for="body">내용</label><textarea id="body" placeholder="빈 줄로 문단을 나눕니다."></textarea>
-    <label for="files">사진 (여러 장 선택 가능)</label><input type="file" id="files" accept="image/*" multiple>
-    <div class="hint">사진은 긴 변 1600px로 줄여서 올라가며, 선택한 순서대로 표시됩니다. 첫 번째 사진이 썸네일이 됩니다.</div>
+    <label for="files">사진 — 복사한 사진을 <b>Ctrl+V</b>로 붙여넣거나, 파일을 이 창에 끌어다 놓으세요</label><input type="file" id="files" accept="image/*" multiple>
+    <div class="hint">여러 번 붙여넣으면 계속 추가됩니다. 추가한 순서대로 표시되고 첫 번째 사진이 썸네일이 됩니다. 사진을 누르면 뺄 수 있습니다. 사진은 긴 변 1600px로 줄여서 올라갑니다.</div>
     <div class="thumbs" id="thumbs"></div>
     <button class="primary" id="go">올리기</button>
+    <button class="plain" id="cancel" hidden>수정 취소</button>
     <div id="msg"></div>
   </div>
   <div class="card">
@@ -64,7 +68,10 @@
   const run = (fn, ...args) => new Promise((ok, no) => google.script.run.withSuccessHandler(ok).withFailureHandler(no)[fn](...args));
   const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
   $('date').value = today;
-  let shrunk = [];
+  let shrunk = [];          // 새로 추가한 사진
+  let kept = [];            // 수정 중인 글에 원래 있던 사진 (드라이브 파일 ID)
+  let editing = null;       // 수정 중인 글 { board, id }
+  const photo = (v) => (/^https?:/.test(v) ? v : 'https://lh3.googleusercontent.com/d/' + encodeURIComponent(v) + '=w200');
 
   async function shrink(file) {
     const bmp = await createImageBitmap(file);
@@ -73,38 +80,92 @@
     const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(bmp, 0, 0, c.width, c.height);
     return { name: file.name.replace(/\.[^.]+$/, '') + '.jpg', data: c.toDataURL('image/jpeg', 0.85) };
   }
-  $('files').addEventListener('change', async () => {
-    $('thumbs').innerHTML = ''; shrunk = [];
-    for (const f of $('files').files) { try { const x = await shrink(f); shrunk.push(x); const i = new Image(); i.src = x.data; $('thumbs').appendChild(i); } catch (e) { say('읽을 수 없는 사진: ' + f.name, 'err'); } }
-  });
+  $('files').addEventListener('change', async () => { await addImages($('files').files); $('files').value = ''; });
   function say(t, cls) { $('msg').textContent = t; $('msg').className = cls || ''; }
 
+  /* ---- 사진 붙여넣기(Ctrl+V) · 끌어다 놓기 ---- */
+  let pasteNo = 0;
+  async function addImages(files) {
+    let n = 0;
+    for (const f of files) {
+      if (!/^image\//.test(f.type)) continue;
+      try {
+        const x = await shrink(f);
+        if (/^image\.[a-z]+$/i.test(f.name || 'image.png')) x.name = 'paste-' + (++pasteNo) + '.jpg';   // 붙여넣은 사진은 이름이 모두 image.png 라서 번호를 붙임
+        shrunk.push(x);
+        const i = new Image(); i.src = x.data; i.title = '누르면 이 사진을 뺍니다'; i.style.cursor = 'pointer';
+        i.addEventListener('click', () => { const k = shrunk.indexOf(x); if (k >= 0) shrunk.splice(k, 1); i.remove(); });
+        $('thumbs').appendChild(i); n++;
+      } catch (e) { say('읽을 수 없는 사진: ' + (f.name || ''), 'err'); }
+    }
+    if (n) say('사진 ' + n + '장 추가 (모두 ' + (kept.length + shrunk.length) + '장). 사진을 누르면 뺄 수 있습니다.', 'ok');
+  }
+  document.addEventListener('paste', (ev) => {
+    const cd = ev.clipboardData; if (!cd) return;
+    const imgs = [...cd.files].filter((f) => /^image\//.test(f.type)); if (!imgs.length) return;
+    // 글 칸에 글자를 붙여넣는 경우(엑셀·워드 복사는 그림도 같이 들어 있음)는 글자 붙여넣기를 그대로 둔다
+    if (cd.getData('text/plain') && /^(INPUT|TEXTAREA)$/.test(ev.target.tagName)) return;
+    ev.preventDefault(); addImages(imgs);
+  });
+  document.addEventListener('dragover', (ev) => { if ([...(ev.dataTransfer?.types || [])].includes('Files')) ev.preventDefault(); });
+  document.addEventListener('drop', (ev) => { const fs = [...(ev.dataTransfer?.files || [])]; if (!fs.length) return; ev.preventDefault(); addImages(fs); });
+
+  function resetForm() {
+    editing = null; kept = []; shrunk = [];
+    $('title').value = ''; $('body').value = ''; $('files').value = ''; $('thumbs').innerHTML = ''; $('date').value = today;
+    $('formtitle').textContent = '새 글 올리기'; $('go').textContent = '올리기'; $('cancel').hidden = true;
+    $('formtitle').closest('.card').classList.remove('editing');
+    document.querySelectorAll('input[name=board]').forEach((r) => (r.disabled = false));
+  }
+  $('cancel').addEventListener('click', () => { resetForm(); say(''); });
+
   $('go').addEventListener('click', async () => {
-    const p = { board: board(), date: $('date').value, title: $('title').value.trim(), body: $('body').value.trim(), id: Math.random().toString(36).slice(2, 10), images: [] };
+    const p = { board: editing ? editing.board : board(), date: $('date').value, title: $('title').value.trim(), body: $('body').value.trim(),
+      id: editing ? editing.id : Math.random().toString(36).slice(2, 10), images: kept.slice() };
     if (!p.title) return say('제목을 입력해 주세요.', 'err');
     if (!p.date) return say('날짜를 선택해 주세요.', 'err');
     $('go').disabled = true;
     try {
       for (let i = 0; i < shrunk.length; i++) { say(`사진 올리는 중… (${i + 1}/${shrunk.length})`); p.images.push(await run('uploadImage', p.id, shrunk[i].name, shrunk[i].data)); }
-      say('글 저장 중…'); await run('createPost', p);
-      say('올렸습니다. 홈페이지에는 1~2분 안에 반영됩니다.', 'ok');
-      $('title').value = ''; $('body').value = ''; $('files').value = ''; $('thumbs').innerHTML = ''; shrunk = [];
+      say('글 저장 중…'); await run(editing ? 'updatePost' : 'createPost', p);
+      const done = editing ? '수정했습니다.' : '올렸습니다.';
+      resetForm(); say(done + ' 홈페이지에는 1~2분 안에 반영됩니다.', 'ok');
       load();
     } catch (e) { say('실패: ' + (e.message || e), 'err'); }
     $('go').disabled = false;
   });
 
+  async function startEdit(b, id) {
+    say('글 불러오는 중…');
+    try {
+      const p = await run('getPost', b, id);
+      resetForm(); editing = { board: b, id: p.id }; kept = p.images.slice();
+      $('date').value = p.date; $('title').value = p.title; $('body').value = p.body;
+      kept.forEach((v) => {
+        const i = new Image(); i.src = photo(v); i.title = '누르면 이 사진을 뺍니다'; i.style.cursor = 'pointer';
+        i.addEventListener('click', () => { const k = kept.indexOf(v); if (k >= 0) kept.splice(k, 1); i.remove(); });
+        $('thumbs').appendChild(i);
+      });
+      $('formtitle').textContent = '글 수정하기'; $('go').textContent = '수정 저장'; $('cancel').hidden = false;
+      $('formtitle').closest('.card').classList.add('editing');
+      document.querySelectorAll('input[name=board]').forEach((r) => (r.disabled = true));
+      say('수정할 내용을 고친 뒤 "수정 저장"을 누르세요. 사진은 눌러서 빼거나 새로 붙여넣을 수 있습니다.');
+      $('formtitle').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } catch (e) { say('실패: ' + (e.message || e), 'err'); }
+  }
+
   async function load() {
     const b = board(); $('which').textContent = '· ' + (b === 'news' ? 'News' : 'Gallery');
     try {
       const rows = await run('listPosts', b);
-      $('list').innerHTML = rows.length ? rows.map((r) => `<tr><td class="d">${esc(r.date)}</td><td>${esc(r.title)}${r.images ? ` <span style="color:#64748b">· 사진 ${r.images}</span>` : ''}</td><td class="x"><button data-id="${esc(r.id)}">삭제</button></td></tr>`).join('') : '<tr><td>아직 글이 없습니다.</td></tr>';
+      $('list').innerHTML = rows.length ? rows.map((r) => `<tr><td class="d">${esc(r.date)}</td><td>${esc(r.title)}${r.images ? ` <span style="color:#64748b">· 사진 ${r.images}</span>` : ''}</td><td class="x"><button data-edit="${esc(r.id)}">수정</button><button data-id="${esc(r.id)}">삭제</button></td></tr>`).join('') : '<tr><td>아직 글이 없습니다.</td></tr>';
     } catch (e) { $('list').innerHTML = '<tr><td>목록을 불러오지 못했습니다.</td></tr>'; }
   }
   $('list').addEventListener('click', async (ev) => {
+    const ed = ev.target.closest('button[data-edit]'); if (ed) return startEdit(board(), ed.dataset.edit);
     const b = ev.target.closest('button[data-id]'); if (!b) return;
     if (!b.classList.contains('sure')) { b.classList.add('sure'); b.textContent = '정말 삭제'; setTimeout(() => { b.classList.remove('sure'); b.textContent = '삭제'; }, 4000); return; }
-    b.disabled = true; try { await run('deletePost', board(), b.dataset.id); } catch (e) {} load();
+    b.disabled = true; try { await run('deletePost', board(), b.dataset.id); if (editing && editing.id === b.dataset.id) resetForm(); } catch (e) {} load();
   });
   document.querySelectorAll('input[name=board]').forEach((r) => r.addEventListener('change', load));
   load();
