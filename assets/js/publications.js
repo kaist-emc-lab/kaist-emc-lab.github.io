@@ -114,12 +114,21 @@
     const CUT = 2020, label = (y) => (!y ? "Other" : +y <= CUT ? `${CUT} and earlier` : y), slug = (l) => l.split(" ")[0];
     let active = KEYS.includes(location.hash.slice(1)) ? location.hash.slice(1) : KEYS[0];
     tabs.innerHTML = KEYS.map((k) => `<button type="button" role="tab" data-key="${k}">${LABELS[k]}<small>${(data[k] || []).length}</small></button>`).join("");
-    function render() {
-      tabs.querySelectorAll("button").forEach((b) => b.setAttribute("aria-selected", b.dataset.key === active));
-      const q = search.value.trim().toLowerCase();
+    // Search: every word typed must appear somewhere in the entry (title, authors, venue, year ...),
+    // in any order; punctuation and letter case are ignored, so "lee jinwook" finds "Jinwook Lee".
+    const norm = (t) => String(t).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+    const hay = new WeakMap();
+    const text = (r) => { if (!hay.has(r)) hay.set(r, " " + norm(Object.values(r).join(" ")) + " "); return hay.get(r); };
+    const hit = (r, words) => words.every((w) => text(r).includes(w));
+    function render(ev) {
+      const words = norm(search.value).split(" ").filter(Boolean), q = words.length > 0;
+      // While searching, each tab shows how many of its entries match; typing moves to the first tab that has any.
+      const found = {}; KEYS.forEach((k) => (found[k] = q ? (data[k] || []).filter((r) => hit(r, words)).length : (data[k] || []).length));
+      if (q && ev && ev.type === "input" && !found[active]) { const k = KEYS.find((x) => found[x]); if (k) { active = k; history.replaceState(null, "", "#" + active); } }
+      tabs.querySelectorAll("button").forEach((b) => { b.setAttribute("aria-selected", b.dataset.key === active); b.querySelector("small").textContent = found[b.dataset.key]; b.classList.toggle("emc-tab-none", q && !found[b.dataset.key]); });
       let rows = sortRows(data[active] || [], active);
       const total = rows.length;
-      rows = rows.map((r, i) => [r, i]).filter(([r]) => !q || Object.values(r).join(" ").toLowerCase().includes(q));
+      rows = rows.map((r, i) => [r, i]).filter(([r]) => !q || hit(r, words));
       const groups = new Map();
       rows.forEach((x) => { const y = label(yearOf(x[0])); if (!groups.has(y)) groups.set(y, []); groups.get(y).push(x); });
       years.innerHTML = '<span class="omni-label">Year</span>' + [...groups.keys()].map((y) => `<a href="#year-${slug(y)}">${y}</a>`).join("");
