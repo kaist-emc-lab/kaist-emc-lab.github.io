@@ -155,9 +155,16 @@ def post_pages(items, base, kicker, back):
             return f'<a class="emc-pn {cls}" href="/{base}/{q["id"]}/"><span class="emc-pn-label">{label}</span><span class="emc-pn-title">{e(q["title"])}</span></a>'
         navh = f'<nav class="emc-postnav" aria-label="More posts">{navcard(prev, "prev", "Previous")}<a class="emc-pn-list" href="/{base}/">List</a>{navcard(nxt, "next", "Next")}</nav>'
         body = intro(f'{kicker} · {p["date"]}', p['title'], crumbs=f'<a href="/{base}/">{back}</a> / {e(p["date"])}')
-        body += sec(f'<div class="emc-post">{paras}{links}{"<div class=\"emc-post-imgs\">"+imgs+"</div>" if imgs else ""}</div>', size='page')
+        # Sheet posts carry what was copied at the last sync, so assets/js/posts.js can show an edit
+        # made in the write page straight away instead of after the next nightly sync.
+        live = scripts = ''
+        if p.get('source') == 'sheet':
+            baked = json.dumps({'title': p['title'], 'date': p['date'], 'lines': p['paragraphs'], 'images': p.get('sheet_images', [])}, ensure_ascii=False).replace('</', '<\\/')
+            live = f' data-live="{base}:{e(p["id"])}"'
+            scripts = f'<script type="application/json" id="emc-baked">{baked}</script>' + POST_JS
+        body += sec(f'<div class="emc-post"{live}>{paras}{links}{"<div class=\"emc-post-imgs\">"+imgs+"</div>" if imgs else ""}</div>', size='page')
         body += sec(navh, size='page')
-        page(f'{base}/{p["id"]}', p['title'], body, desc=' '.join(p['paragraphs'])[:160])
+        page(f'{base}/{p["id"]}', p['title'], body, desc=' '.join(p['paragraphs'])[:160], scripts=scripts)
 
 POST_JS = '<script src="/assets/js/sheet-config.js"></script><script src="/assets/js/posts.js"></script>'
 WRITE = '<p class="emc-write-row"><a id="emc-write" class="emc-write" hidden target="_blank" rel="noopener">글쓰기 (관리자)</a></p>'
