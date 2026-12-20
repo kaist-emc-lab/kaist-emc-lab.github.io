@@ -69,7 +69,7 @@
 
   async function newsList() {
     (await load("news")).reverse().forEach((p) => {
-      if (baked("news", p.id)) return;
+      if (baked("news", p.id)) return retitle("news", p);
       const list = group(p.date.slice(0, 4), '<ol class="omni-news-list"></ol>'); if (!list) return;
       const inYear = +p.date.slice(0, 4) > CUT;
       const th = p.images[0] ? `<img src="${esc(img(p.images[0], 400))}" alt="" loading="lazy">` : (document.querySelector(".emc-ph") || { outerHTML: "" }).outerHTML;
@@ -78,7 +78,7 @@
   }
   async function galleryList() {
     (await load("gallery")).reverse().forEach((p) => {
-      if (baked("gallery", p.id)) return;
+      if (baked("gallery", p.id)) return retitle("gallery", p);
       const list = group(p.date.slice(0, 4), '<div class="emc-gal"></div>'); if (!list) return;
       const th = p.images[0] ? `<img src="${esc(img(p.images[0], 600))}" alt="" loading="lazy">` : (document.querySelector(".emc-ph") || { outerHTML: "" }).outerHTML;
       place(list, fromHtml(`<a href="${url("gallery", p.id)}" data-date="${p.date}"><span class="th">${th}</span><span class="dt">${p.date} · ${p.images.length} photos</span><span class="tt">${esc(p.title)}</span></a>`), p.date);
@@ -88,7 +88,7 @@
     const box = document.querySelector(".omni-news-cards"); if (!box) return;
     const PH = '<span class="emc-ph"><img src="/assets/img/emc-logo.png" alt=""></span>';
     (await load("news")).reverse().forEach((p) => {
-      if (baked("news", p.id)) return;
+      if (baked("news", p.id)) return retitle("news", p);
       const cards = [...box.children], before = cards.find((x) => (x.dataset.date || "") <= p.date);
       if (!before) return;
       box.insertBefore(fromHtml(`<a class="omni-news-card" href="${url("news", p.id)}" data-date="${p.date}"><span class="omni-news-img">${p.images[0] ? `<img src="${esc(img(p.images[0], 800))}" alt="" loading="lazy">` : PH}</span><span class="omni-news-meta"><span>${MON[+p.date.slice(5, 7) - 1]} ${p.date.slice(0, 4)}</span><span class="omni-pill">${cat(p.title)}</span></span><span class="omni-news-title">${esc(p.title)}</span><span class="omni-news-more">Read more →</span></a>`), before);
@@ -128,8 +128,42 @@
     if (a && CFG.WRITE_URL) { a.href = CFG.WRITE_URL; a.hidden = false; }
   }
 
+  /* ---------- posts already copied into the site: show later edits at once ---------- */
+  const lines = (t) => String(t).split("\n").map((x) => x.trim()).filter(Boolean);
+  const same = (a, b) => a.length === b.length && a.every((x, i) => x === b[i]);
+  // On a copied post's own page: if the sheet row has changed since the nightly copy, show the sheet's version.
+  async function refresh(el) {
+    const [board, id] = el.dataset.live.split(":");
+    let was; try { was = JSON.parse(document.getElementById("emc-baked").textContent); } catch (e) { return; }
+    const p = (await load(board)).find((x) => x.id === id); if (!p) return;
+    const now = lines(p.body), name = board === "news" ? "News" : "Gallery";
+    if (p.title !== was.title || p.date !== was.date) {
+      document.title = `${p.title} | KAIST EMC Lab`;
+      const h1 = document.querySelector(".omni-intro h1"); if (h1) h1.textContent = p.title;
+      const k = document.querySelector(".omni-intro .omni-kicker"); if (k) k.textContent = `${name} · ${p.date}`;
+      const cr = document.querySelector(".omni-crumbs"); if (cr) cr.innerHTML = `<a href="/${board}/">${name}</a> / ${p.date}`;
+    }
+    if (!same(now, was.lines)) {
+      el.querySelectorAll(":scope > p").forEach((x) => x.remove());
+      el.insertAdjacentHTML("afterbegin", now.map((t) => `<p>${esc(t).replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>')}</p>`).join(""));
+    }
+    if (!same(p.images, was.images)) {
+      const old = el.querySelector(".emc-post-imgs"); if (old) old.remove();
+      if (p.images.length) el.insertAdjacentHTML("beforeend", `<div class="emc-post-imgs">${p.images.map((v) => `<a href="${esc(img(v, 2400))}" target="_blank" rel="noopener"><img src="${esc(img(v, 1600))}" alt="${esc(p.title)}" loading="lazy"></a>`).join("")}</div>`);
+    }
+  }
+  // In lists: a copied post keeps its place, but an edited title shows at once.
+  function retitle(board, p) {
+    document.querySelectorAll(`a[href="/${board}/${encodeURIComponent(p.id)}/"]`).forEach((a) => {
+      const t = a.matches(".omni-news-title") ? a : a.querySelector(".tt, .omni-news-title");
+      if (t && t.textContent !== p.title) t.textContent = p.title;
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     writeLink();
+    const live = document.querySelector("[data-live]");
+    if (live) { refresh(live); return; }
     const dyn = document.getElementById("emc-dyn-post");
     if (dyn) { single(dyn); window.addEventListener("hashchange", () => single(dyn)); return; }
     const kind = document.body.dataset.posts || (document.querySelector("[data-posts]") || { dataset: {} }).dataset.posts;
