@@ -349,7 +349,10 @@ def build_projects():
     body = intro('Projects', 'Funded research projects', 'On-going and finished projects with industry and government partners.')
     body += sec(f'<div class="omni-left"><h2 style="margin:0 0 16px">On-going projects <small class="emc-count" id="proj-ongoing-n">{len(ongoing)}</small></h2></div>{lst(ongoing, "proj-ongoing")}')
     body += sec(f'<details class="emc-fold"><summary><h2>Finished projects <small class="emc-count" id="proj-finished-n">{len(PROJ["finished"])}</small></h2><span class="emc-fold-hint" aria-hidden="true"></span></summary>{lst(PROJ["finished"], "proj-finished")}</details>', tone='soft')
-    pl = ''.join((f'<a href="{e(p["link"])}" target="_blank" rel="noopener">' if p['link'] else '<span>') + f'<img src="{e(p["img"])}" alt="Partner logo" loading="lazy">' + ('</a>' if p['link'] else '</span>') for p in MISC['partners'] if p['img'])
+    def partner(p):
+        inner = f'<img src="{e(p["img"])}" alt="{e(p.get("name") or "Partner logo")}" loading="lazy">' if p.get('img') else f'<b class="emc-partner-name">{e(p["name"])}</b>'
+        return (f'<a href="{e(p["link"])}" target="_blank" rel="noopener" title="{e(p.get("name", ""))}">' if p.get('link') else '<span>') + inner + ('</a>' if p.get('link') else '</span>')
+    pl = ''.join(partner(p) for p in MISC['partners'] if p.get('img') or p.get('name'))
     body += sec(f'<div class="omni-left"><h2 style="margin:0 0 20px">Research alliance</h2></div><div class="emc-partners">{pl}</div>')
     page('projects', 'Projects', body, scripts='<script src="/assets/js/sheet-config.js"></script><script src="/assets/js/projects.js"></script>')
 
