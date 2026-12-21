@@ -81,11 +81,6 @@
    "link": "https://www.korail.com/"
   },
   {
-   "name": "Synopsys",
-   "img": "/assets/img/partners/synopsys.png",
-   "link": "https://www.synopsys.com/"
-  },
-  {
    "name": "COILS",
    "img": "/files/files/thumbnails/746/011/350x120.crop.jpg",
    "link": ""
@@ -200,6 +195,11 @@
    "name": "Amotech",
    "img": "/files/files/thumbnails/203/008/350x120.crop.jpg",
    "link": "http://www.amotech.co.kr/wp/"
+  },
+  {
+   "name": "Synopsys",
+   "img": "/assets/img/partners/synopsys.png",
+   "link": "https://www.synopsys.com/"
   }
  ]
 }
