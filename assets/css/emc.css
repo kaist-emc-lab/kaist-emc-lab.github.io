@@ -264,3 +264,5 @@ a.omni-news-card:hover .omni-news-img img{transform:scale(1.03)}
 .emc-member{container-type:inline-size}
 .emc-role-ko{font-size:13px;font-size:min(1em,calc(100cqw/12.6));letter-spacing:-.02em}
 .emc-tab-none{opacity:.45}
+.emc-partners a{text-decoration:none}
+.emc-partner-name{font-family:var(--heading);font-size:15px;font-weight:700;line-height:1.25;text-align:center;color:#1f2937;letter-spacing:.01em}

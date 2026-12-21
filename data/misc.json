@@ -1,100 +1,99 @@
 {
  "partners": [
   {
+   "name": "Samsung Electronics",
    "img": "/files/files/thumbnails/372/008/350x120.crop.jpg",
    "link": "https://www.samsung.com/semiconductor/kr/"
   },
   {
-   "img": "/files/files/thumbnails/371/008/350x120.crop.jpg",
-   "link": "https://www.etri.re.kr/intro.html"
-  },
-  {
-   "img": "/files/files/thumbnails/370/008/350x120.crop.jpg",
-   "link": "https://www.add.re.kr/kps"
-  },
-  {
-   "img": "/files/files/thumbnails/369/008/350x120.crop.jpg",
-   "link": "https://www.hyundai.com/kr/ko/e"
-  },
-  {
-   "img": "/files/files/thumbnails/368/008/350x120.crop.jpg",
-   "link": "https://home.kepco.co.kr/kepco/main.do"
-  },
-  {
+   "name": "SK hynix",
    "img": "/files/files/thumbnails/367/008/350x120.crop.jpg",
    "link": "https://www.skhynix.com/"
   },
   {
-   "img": "/files/files/thumbnails/366/008/350x120.crop.jpg",
-   "link": "https://www.lge.co.kr/"
+   "name": "Hyundai Motor",
+   "img": "/files/files/thumbnails/369/008/350x120.crop.jpg",
+   "link": "https://www.hyundai.com/kr/ko/e"
   },
   {
+   "name": "LG Innotek",
+   "img": "",
+   "link": "https://www.lginnotek.com/"
+  },
+  {
+   "name": "Korea Electric Terminal (KET)",
+   "img": "",
+   "link": "https://www.ket.com/"
+  },
+  {
+   "name": "Hanon Systems",
+   "img": "/files/files/thumbnails/197/008/350x120.crop.jpg",
+   "link": "https://www.hanonsystems.com/KR"
+  },
+  {
+   "name": "Korea Aerospace Industries (KAI)",
+   "img": "",
+   "link": "https://www.koreaaero.com/"
+  },
+  {
+   "name": "Huwin",
    "img": "/files/files/thumbnails/358/008/350x120.crop.jpg",
    "link": "https://www.huwin.co.kr/kr/index.php"
   },
   {
-   "img": "/files/files/thumbnails/254/008/350x120.crop.jpg",
-   "link": "https://www.rra.go.kr/ko/index.do"
+   "name": "IITP",
+   "img": "",
+   "link": "https://www.iitp.kr/"
   },
   {
-   "img": "/files/files/thumbnails/250/008/350x120.crop.jpg",
-   "link": "https://www.nrf.re.kr/index"
+   "name": "ADD",
+   "img": "/files/files/thumbnails/370/008/350x120.crop.jpg",
+   "link": "https://www.add.re.kr/kps"
   },
   {
-   "img": "/files/files/thumbnails/746/011/350x120.crop.jpg",
-   "link": ""
+   "name": "KEIT",
+   "img": "",
+   "link": "https://www.keit.re.kr/"
   },
   {
-   "img": "/files/files/thumbnails/243/008/350x120.crop.jpg",
-   "link": "https://emclab.mst.edu/"
+   "name": "ETRI",
+   "img": "/files/files/thumbnails/371/008/350x120.crop.jpg",
+   "link": "https://www.etri.re.kr/intro.html"
   },
   {
+   "name": "NSR",
    "img": "/files/files/thumbnails/248/008/350x120.crop.jpg",
    "link": "https://nsr.kird.re.kr/main.do"
   },
   {
-   "img": "/files/files/thumbnails/237/008/350x120.crop.jpg",
-   "link": "https://www.lignex1.com/web/kor/main.do"
+   "name": "NRF",
+   "img": "/files/files/thumbnails/250/008/350x120.crop.jpg",
+   "link": "https://www.nrf.re.kr/index"
   },
   {
-   "img": "/files/files/thumbnails/134/009/350x120.crop.jpg",
-   "link": "https://cpstech.co.kr/"
+   "name": "RRA",
+   "img": "/files/files/thumbnails/254/008/350x120.crop.jpg",
+   "link": "https://www.rra.go.kr/ko/index.do"
   },
   {
-   "img": "/files/files/thumbnails/234/008/350x120.crop.jpg",
-   "link": "https://www.hhi.co.kr/"
+   "name": "KORAIL",
+   "img": "",
+   "link": "https://www.korail.com/"
   },
   {
-   "img": "/files/files/thumbnails/231/008/350x120.crop.jpg",
-   "link": "https://www.khu.ac.kr/kor/main/index.do"
+   "name": "Synopsys",
+   "img": "",
+   "link": "https://www.synopsys.com/"
   },
   {
-   "img": "/files/files/thumbnails/227/008/350x120.crop.jpg",
-   "link": "https://sites.google.com/view/aelab"
+   "name": "COILS",
+   "img": "/files/files/thumbnails/746/011/350x120.crop.jpg",
+   "link": ""
   },
   {
-   "img": "/files/files/thumbnails/223/008/350x120.crop.jpg",
-   "link": "http://ftglobal.co.kr/"
-  },
-  {
-   "img": "/files/files/thumbnails/216/008/350x120.crop.jpg",
-   "link": "http://teraenergy.co.kr/"
-  },
-  {
-   "img": "/files/files/thumbnails/214/008/350x120.crop.jpg",
-   "link": "https://ssu.ac.kr/"
-  },
-  {
-   "img": "/files/files/thumbnails/208/008/350x120.crop.jpg",
-   "link": "https://ferrarispower.com/"
-  },
-  {
-   "img": "/files/files/thumbnails/203/008/350x120.crop.jpg",
-   "link": "http://www.amotech.co.kr/wp/"
-  },
-  {
-   "img": "/files/files/thumbnails/197/008/350x120.crop.jpg",
-   "link": "https://www.hanonsystems.com/KR"
+   "name": "Missouri S&T EMC Lab",
+   "img": "/files/files/thumbnails/243/008/350x120.crop.jpg",
+   "link": "https://emclab.mst.edu/"
   }
  ],
  "cad": [
@@ -139,6 +138,68 @@
   {
    "code": "MO500",
    "title": "Introduction to Mobility Systems"
+  }
+ ],
+ "partners_removed": [
+  {
+   "name": "KEPCO",
+   "img": "/files/files/thumbnails/368/008/350x120.crop.jpg",
+   "link": "https://home.kepco.co.kr/kepco/main.do"
+  },
+  {
+   "name": "LG Electronics",
+   "img": "/files/files/thumbnails/366/008/350x120.crop.jpg",
+   "link": "https://www.lge.co.kr/"
+  },
+  {
+   "name": "LIG Nex1",
+   "img": "/files/files/thumbnails/237/008/350x120.crop.jpg",
+   "link": "https://www.lignex1.com/web/kor/main.do"
+  },
+  {
+   "name": "CPS Tech",
+   "img": "/files/files/thumbnails/134/009/350x120.crop.jpg",
+   "link": "https://cpstech.co.kr/"
+  },
+  {
+   "name": "HD Hyundai Heavy Industries",
+   "img": "/files/files/thumbnails/234/008/350x120.crop.jpg",
+   "link": "https://www.hhi.co.kr/"
+  },
+  {
+   "name": "Kyung Hee University",
+   "img": "/files/files/thumbnails/231/008/350x120.crop.jpg",
+   "link": "https://www.khu.ac.kr/kor/main/index.do"
+  },
+  {
+   "name": "Yeungnam University",
+   "img": "/files/files/thumbnails/227/008/350x120.crop.jpg",
+   "link": "https://sites.google.com/view/aelab"
+  },
+  {
+   "name": "FT Global",
+   "img": "/files/files/thumbnails/223/008/350x120.crop.jpg",
+   "link": "http://ftglobal.co.kr/"
+  },
+  {
+   "name": "Tera Energy",
+   "img": "/files/files/thumbnails/216/008/350x120.crop.jpg",
+   "link": "http://teraenergy.co.kr/"
+  },
+  {
+   "name": "Soongsil University",
+   "img": "/files/files/thumbnails/214/008/350x120.crop.jpg",
+   "link": "https://ssu.ac.kr/"
+  },
+  {
+   "name": "Ferraris Power",
+   "img": "/files/files/thumbnails/208/008/350x120.crop.jpg",
+   "link": "https://ferrarispower.com/"
+  },
+  {
+   "name": "Amotech",
+   "img": "/files/files/thumbnails/203/008/350x120.crop.jpg",
+   "link": "http://www.amotech.co.kr/wp/"
   }
  ]
 }
