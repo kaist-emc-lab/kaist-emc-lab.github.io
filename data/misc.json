@@ -17,12 +17,12 @@
   },
   {
    "name": "LG Innotek",
-   "img": "",
-   "link": "https://www.lginnotek.com/"
+   "img": "/assets/img/partners/lg-innotek.png",
+   "link": "https://www.lginnotek.com/main/main.do"
   },
   {
    "name": "Korea Electric Terminal (KET)",
-   "img": "",
+   "img": "/assets/img/partners/ket.png",
    "link": "https://www.ket.com/"
   },
   {
@@ -32,7 +32,7 @@
   },
   {
    "name": "Korea Aerospace Industries (KAI)",
-   "img": "",
+   "img": "/assets/img/partners/kai.png",
    "link": "https://www.koreaaero.com/"
   },
   {
@@ -82,7 +82,7 @@
   },
   {
    "name": "Synopsys",
-   "img": "",
+   "img": "/assets/img/partners/synopsys.png",
    "link": "https://www.synopsys.com/"
   },
   {
