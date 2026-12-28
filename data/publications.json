@@ -6782,6 +6782,18 @@
  ],
  "patent": [
   {
+   "inventors": "안승영, 박준혁, 박동렬, 최강민",
+   "country": "KR",
+   "application_no": "10-2026-0215343",
+   "registration_no": "10-3067530",
+   "title": "전계강도 데이터 전처리 방법 및 장치",
+   "assignee": "한국과학기술원",
+   "filed": "2026.11.02",
+   "registered": "2026.12.18",
+   "status": "등록",
+   "firm": "제일특허법인"
+  },
+  {
    "inventors": "안승영, 김제독, 안장용",
    "country": "US",
    "application_no": "10/313,432",
