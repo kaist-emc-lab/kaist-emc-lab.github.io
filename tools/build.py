@@ -378,7 +378,7 @@ def build_gallery():
     def render(items, label):
         cards = ''.join(f'<a href="/gallery/{g["id"]}/" data-date="{g["date"]}"><span class="th">{"<img src=\""+e(g["thumb"])+"\" alt=\"\" loading=\"lazy\">" if g.get("thumb") else PLACEHOLDER}</span><span class="dt">{e(g["date"])} · {len(g["images"])} photos</span><span class="tt">{e(g["title"])}</span></a>' for g in items)
         return f'<div class="emc-gal">{cards}</div>'
-    body += sec(f'<div data-posts="gallery">{year_layout(GAL, render, 2021)}</div>' + WRITE)
+    body += sec(WRITE.replace('emc-write-row', 'emc-write-row emc-write-top') + f'<div data-posts="gallery">{year_layout(GAL, render, 2021)}</div>')
     page('gallery', 'Gallery', body, scripts=POST_JS)
     dyn_post('gallery', 'Gallery')
     post_pages(GAL, 'gallery', 'Gallery', 'Gallery')

@@ -51,6 +51,7 @@
       const wrap = document.querySelector(".omni-pub-layout > div:last-child"), nav = document.querySelector(".omni-year-nav");
       if (!wrap || !nav) return null;
       h = document.createElement("h2"); h.id = "y-" + key; h.className = "omni-year"; h.textContent = label;
+      if (wrap.querySelector("h2.emc-yfold")) foldable(h, false);
       const hs = [...wrap.querySelectorAll("h2.omni-year")], before = hs.find((x) => (parseInt(x.id.slice(2), 10) || 0) < +key);
       const box = document.createElement("div"); box.innerHTML = listHtml; const list = box.firstChild;
       wrap.insertBefore(h, before || null); wrap.insertBefore(list, before || null);
@@ -69,7 +70,7 @@
 
   async function newsList() {
     (await load("news")).reverse().forEach((p) => {
-      if (baked("news", p.id)) return retitle("news", p);
+      if (baked("news", p.id)) { retitle("news", p); return redate("news", p); }
       const list = group(p.date.slice(0, 4), '<ol class="omni-news-list"></ol>'); if (!list) return;
       const inYear = +p.date.slice(0, 4) > CUT;
       const th = p.images[0] ? `<img src="${esc(img(p.images[0], 400))}" alt="" loading="lazy">` : (document.querySelector(".emc-ph") || { outerHTML: "" }).outerHTML;
@@ -78,7 +79,7 @@
   }
   async function galleryList() {
     (await load("gallery")).reverse().forEach((p) => {
-      if (baked("gallery", p.id)) return retitle("gallery", p);
+      if (baked("gallery", p.id)) { retitle("gallery", p); return redate("gallery", p); }
       const list = group(p.date.slice(0, 4), '<div class="emc-gal"></div>'); if (!list) return;
       const th = p.images[0] ? `<img src="${esc(img(p.images[0], 600))}" alt="" loading="lazy">` : (document.querySelector(".emc-ph") || { outerHTML: "" }).outerHTML;
       place(list, fromHtml(`<a href="${url("gallery", p.id)}" data-date="${p.date}"><span class="th">${th}</span><span class="dt">${p.date} · ${p.images.length} photos</span><span class="tt">${esc(p.title)}</span></a>`), p.date);
@@ -160,6 +161,39 @@
     });
   }
 
+  // ...and an edited date moves it to the right year and place at once.
+  function redate(board, p) {
+    const sel = `a[href="/${board}/${encodeURIComponent(p.id)}/"]`;
+    const node = board === "gallery" ? document.querySelector(".emc-gal > " + sel) : (document.querySelector("ol.omni-news-list " + sel) || { closest: () => null }).closest("li");
+    if (!node || !node.dataset.date || node.dataset.date === p.date) return;
+    const list = group(p.date.slice(0, 4), board === "gallery" ? '<div class="emc-gal"></div>' : '<ol class="omni-news-list"></ol>'); if (!list) return;
+    if (board === "gallery") { const d = node.querySelector(".dt"); if (d) d.textContent = d.textContent.replace(node.dataset.date, p.date); }
+    else { const d = node.querySelector(".omni-news-date"); if (d) d.textContent = +p.date.slice(0, 4) > CUT ? md(p.date) : md(p.date) + ", " + p.date.slice(0, 4); }
+    node.dataset.date = p.date; node.remove(); place(list, node, p.date);
+  }
+
+  /* ---------- gallery: years open and close ---------- */
+  function foldable(h, closed) {
+    h.classList.add("emc-yfold"); h.classList.toggle("closed", closed);
+    h.setAttribute("role", "button"); h.tabIndex = 0; h.setAttribute("aria-expanded", String(!closed));
+  }
+  function setFold(h, closed) { h.classList.toggle("closed", closed); h.setAttribute("aria-expanded", String(!closed)); }
+  function foldYears() {
+    const hs = [...document.querySelectorAll('[data-posts="gallery"] h2.omni-year')];
+    if (!hs.length) return;
+    hs.forEach((h, i) => foldable(h, i > 0));          // newest year stays open
+    const openHash = () => { const t = document.getElementById(location.hash.slice(1)); if (t && t.matches("h2.emc-yfold")) setFold(t, false); };
+    document.addEventListener("click", (ev) => {
+      const h = ev.target.closest("h2.emc-yfold"); if (h) return setFold(h, !h.classList.contains("closed"));
+      const a = ev.target.closest(".omni-year-nav a");
+      if (a) { const t = document.getElementById(a.getAttribute("href").slice(1)); if (t && t.matches("h2.emc-yfold")) setFold(t, false); }
+    });
+    document.addEventListener("keydown", (ev) => {
+      if ((ev.key === "Enter" || ev.key === " ") && ev.target.matches && ev.target.matches("h2.emc-yfold")) { ev.preventDefault(); setFold(ev.target, !ev.target.classList.contains("closed")); }
+    });
+    window.addEventListener("hashchange", openHash); openHash();
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     writeLink();
     const live = document.querySelector("[data-live]");
@@ -167,6 +201,6 @@
     const dyn = document.getElementById("emc-dyn-post");
     if (dyn) { single(dyn); window.addEventListener("hashchange", () => single(dyn)); return; }
     const kind = document.body.dataset.posts || (document.querySelector("[data-posts]") || { dataset: {} }).dataset.posts;
-    if (kind === "news") newsList(); else if (kind === "gallery") galleryList(); else homeNews();
+    if (kind === "news") newsList(); else if (kind === "gallery") { foldYears(); galleryList(); } else homeNews();
   });
 })();
